@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/abordage/schemas/main/schemas/awesome-repositories/awesome-repositories.schema.json
+$schema: https://raw.githubusercontent.com/abordage/schemas/main/schemas/awesome-repositories/awesome-repositories.schema.json
+
+categories:
+  - name: App Platforms
+    repos:
+      - url: https://github.com/coollabsio/coolify
+  - name: DNS
+    repos:
+      - url: https://github.com/pi-hole/pi-hole
+  - name: File Sync
+    repos:
+      - url: https://github.com/syncthing/syncthing
+  - name: Home Automation
+    repos:
+      - url: https://github.com/home-assistant/core
+  - name: Media Servers
+    repos:
+      - url: https://github.com/jellyfin/jellyfin
+  - name: Model Servers
+    repos:
+      - url: https://github.com/ollama/ollama
+  - name: Notes
+    repos:
+      - url: https://github.com/usememos/memos
+  - name: Password Managers
+    repos:
+      - url: https://github.com/dani-garcia/vaultwarden
+  - name: Photos
+    repos:
+      - url: https://github.com/immich-app/immich
+  - name: Status Pages
+    repos:
+      - url: https://github.com/louislam/uptime-kuma
