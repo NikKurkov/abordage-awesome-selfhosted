@@ -164,7 +164,9 @@ categories:
           - url: https://github.com/kubero-dev/kubero
             description: "Panel for apps on Kubernetes"
           - url: https://github.com/hackclub/orchard
+            description: "Deploys apps from Git to your server"
           - url: https://github.com/goktugcy/everyos
+            description: "Web panel for the host, containers, and backups"
       - name: Provisioning
         repos:
           - url: https://github.com/GhostWriters/DockSTARTer
@@ -213,6 +215,7 @@ categories:
       - url: https://github.com/Ray-D-Song/web-archive
       - url: https://github.com/hamsterbase/hamsterbase
       - url: https://github.com/Own-Data-Privateer/hoardy-web
+        description: "Archives pages you have visited"
   - name: Automation
     repos:
       - url: https://github.com/activepieces/activepieces
@@ -252,7 +255,9 @@ categories:
       - url: https://github.com/openspug/spug
         description: "Operations panel for hosts and deploys"
       - url: https://github.com/hassancs91/PyRun
+        description: "Runs and schedules Python scripts"
       - url: https://github.com/ptweezy/cronstable
+        description: "Job scheduler with history and retries"
   - name: Backup
     repos:
       - url: https://github.com/duplicati/duplicati
@@ -263,8 +268,11 @@ categories:
       - url: https://github.com/borgbackup/borg
         description: "Deduplicating backup program"
       - url: https://github.com/jonhadfield/soba
+        description: "Encrypted backups of Git repositories"
       - url: https://github.com/Darkdragon14/VolumeVault
+        description: "Backs up Docker volumes and host paths"
       - url: https://github.com/rhoopr/kei
+        description: "Local copies of cloud photos and videos"
   - name: Blogging
     repos:
       - url: https://github.com/antville/antville
@@ -286,6 +294,7 @@ categories:
         description: "Short posts, like a personal status page"
       - url: https://github.com/typecho/typecho
       - url: https://github.com/talen8/FlecBlog
+        description: "Blog engine with posts and comments"
   - name: Booking
     repos:
       - url: https://github.com/alextselegidis/easyappointments
@@ -313,8 +322,11 @@ categories:
       - url: https://github.com/olivierlambert/calrs
         description: "Booking calendar for appointments"
       - url: https://github.com/classiebit/eventmie
+        description: "Events and tickets on your own site"
       - url: https://github.com/karanshukla/openresto
+        description: "Table booking for restaurants"
       - url: https://github.com/byceps/byceps
+        description: "LAN party site with tickets and seating"
   - name: Bookmarks
     repos:
       - url: https://github.com/AlexSciFier/neonlink
@@ -339,6 +351,7 @@ categories:
         description: "Read-later app for articles"
       - url: https://github.com/goniszewski/grimoire
       - url: https://github.com/bouncepaw/betula
+        description: "Federated bookmark manager"
   - name: Calendar
     repos:
       - url: https://github.com/intri-in/manage-my-damn-life-nextjs
@@ -352,6 +365,7 @@ categories:
       - url: https://github.com/tchapi/davis
         description: "CalDAV and CardDAV server with an admin UI"
       - url: https://github.com/sysoppl/Calendar-CE
+        description: "Calendar and tasks with CalDAV"
   - name: CMS
     subcategories:
       - name: Sites
@@ -406,6 +420,7 @@ categories:
           - url: https://github.com/emdash-cms/emdash
             description: "TypeScript CMS based on Astro"
           - url: https://github.com/buildingopen/openpage
+            description: "Website builder you host yourself"
       - name: Headless
         repos:
           - url: https://github.com/Cockpit-HQ/Cockpit
@@ -488,6 +503,7 @@ categories:
       - url: https://github.com/Blair2004/NexoPOS
         description: "Point of sale for a shop"
       - url: https://github.com/mindstellar/shopclass
+        description: "Classifieds and marketplace"
   - name: Communication
     subcategories:
       - name: Email Suites
@@ -519,7 +535,9 @@ categories:
             description: "Mail server with newsletters"
           - url: https://github.com/Jinnrry/PMail
           - url: https://github.com/deeztek/Hermes-Secure-Email-Gateway
+            description: "Mail server and secure gateway"
           - url: https://github.com/chenyuwebwawa/OpenMail
+            description: "Mail server with SMTP, IMAP, and webmail"
       - name: Mail Archives
         repos:
           - url: https://github.com/jsuto/piler
@@ -550,6 +568,7 @@ categories:
           - url: https://github.com/weechat/weechat
           - url: https://github.com/znc/znc
           - url: https://github.com/amiantos/lurker
+            description: "IRC bouncer and client"
       - name: Mail Transfer
         repos:
           - url: https://github.com/corecode/dma
@@ -569,6 +588,7 @@ categories:
             description: "Manager for email campaigns and newsletters"
           - url: https://github.com/sympa-community/sympa
           - url: https://github.com/dcodesdev/LetterSpace
+            description: "Newsletters for your own list"
       - name: Chat
         repos:
           - url: https://github.com/conversejs/converse.js
@@ -602,6 +622,7 @@ categories:
           - url: https://github.com/zulip/zulip
             description: "Team chat organized by topics"
           - url: https://github.com/TheZwiss/backspace
+            description: "Chat server with voice and video"
       - name: Notifications
         repos:
           - url: https://github.com/binwiederhier/ntfy
@@ -615,6 +636,7 @@ categories:
             description: "Receive your important notifications immediately, over Matrix"
           - url: https://github.com/appleboy/gorush
           - url: https://github.com/devkitshq/notifkit
+            description: "Notification gateway for email, SMS, and push"
       - name: Live Chat
         repos:
           - url: https://github.com/baptisteArno/typebot.io
@@ -819,6 +841,7 @@ categories:
       - url: https://github.com/causefx/Organizr
       - url: https://github.com/Coyenn/iso
       - url: https://github.com/soulteary/flare
+        description: "Start page and bookmark dashboard"
   - name: Databases
     repos:
       - url: https://github.com/baserow/baserow
@@ -853,6 +876,7 @@ categories:
       - url: https://github.com/outerbase/studio
         description: "Database studio in the browser"
       - url: https://github.com/databasifylabs/databasify
+        description: "Panel for running your own databases"
   - name: Design
     repos:
       - url: https://github.com/lovasoa/whitebophir
@@ -906,6 +930,7 @@ categories:
             description: "CI engine for pipelines from your repositories"
           - url: https://github.com/jenkinsci/jenkins
           - url: https://github.com/huangchengsir/pipewright
+            description: "CI and deploy in one binary"
       - name: Editors
         repos:
           - url: https://github.com/Atheos/Atheos
@@ -1013,6 +1038,7 @@ categories:
           - url: https://github.com/redmine/redmine
             description: "Issue tracker with projects and wikis"
           - url: https://github.com/siteping/siteping
+            description: "Visual feedback on a site for the team"
       - name: Testing
         repos:
           - url: https://github.com/judge0/judge0
@@ -1073,8 +1099,11 @@ categories:
           - url: https://github.com/Mozzo1000/booklogr
             description: "Service to keep track of your personal library"
           - url: https://github.com/dubyte/dir2opds
+            description: "OPDS catalog from a folder of books"
           - url: https://github.com/Sudashiii/Sake
+            description: "Ebook library with KOReader sync"
           - url: https://github.com/vanadium23/kompanion
+            description: "Reading progress server for KOReader"
       - name: Comics
         repos:
           - url: https://github.com/MylarComics/mylar3
@@ -1092,7 +1121,9 @@ categories:
             description: "Server for comics, manga, and books"
           - url: https://github.com/C9Glax/tranga
           - url: https://github.com/AngeloSha/uchiyomi
+            description: "Manga and webtoon library server"
           - url: https://github.com/metalogico/issued
+            description: "Comic library that follows your folders"
       - name: Library Systems
         repos:
           - url: https://github.com/evergreen-library-system/Evergreen
@@ -1138,6 +1169,7 @@ categories:
       - url: https://github.com/KincaidYang/whois
         description: "Whois lookup for domains, IP addresses, and ASNs"
       - url: https://github.com/nwesterhausen/domain-monitor
+        description: "Watches WHOIS records for your domains"
   - name: Feed Readers
     repos:
       - url: https://github.com/wallabag/wallabag
@@ -1175,6 +1207,7 @@ categories:
         description: "Web reader for RSS and Atom feeds"
       - url: https://github.com/shouya/rss-funnel
       - url: https://github.com/kue02/Krss
+        description: "RSS reader in one binary"
   - name: Files
     subcategories:
       - name: File Managers
@@ -1201,6 +1234,7 @@ categories:
           - url: https://github.com/zer0tonin/Mikochi
           - url: https://github.com/gtsteffaniak/filebrowser
           - url: https://github.com/sixem/ivfi-php
+            description: "File browser with image galleries"
       - name: Hosting
         repos:
           - url: https://github.com/bewcloud/bewcloud
@@ -1251,6 +1285,7 @@ categories:
           - url: https://github.com/autobrr/qui
             description: "Web UI for qBittorrent"
           - url: https://github.com/BioHazard786/warpdrop
+            description: "Peer-to-peer file drop over WebRTC"
       - name: Sync
         repos:
           - url: https://github.com/bcpierce00/unison
@@ -1301,6 +1336,7 @@ categories:
             description: "Secure file and link sharing platform built with Next.js, Prisma"
           - url: https://github.com/SnapDrop/snapdrop
           - url: https://github.com/damian-krychowski/plikshare
+            description: "File sharing on disk or S3"
   - name: Games
     subcategories:
       - name: Panels
@@ -1325,7 +1361,9 @@ categories:
           - url: https://github.com/pyrohost/pyrodactyl
             description: "Panel for game servers"
           - url: https://github.com/anefzaoui/minecraft-server-manager
+            description: "Control panel for Minecraft servers"
           - url: https://github.com/fpsacha/zomboid-control-panel
+            description: "Control panel for a Zomboid server"
       - name: Libraries
         repos:
           - url: https://github.com/a1ex4/ownfoil
@@ -1342,7 +1380,9 @@ categories:
             description: "Game library for PC and older consoles"
           - url: https://github.com/rommapp/romm
           - url: https://github.com/sam1am/backlogia
+            description: "Catalog of your game library"
           - url: https://github.com/Maikboarder/Playerr
+            description: "Game collection manager"
       - name: Titles
         repos:
           - url: https://github.com/abrenaut/posio
@@ -1391,7 +1431,9 @@ categories:
         description: "Files, pages, and threads for a team"
       - url: https://github.com/agorakit/agorakit
       - url: https://github.com/smgdkngt/dobase
+        description: "Team suite for mail, docs, chat, and files"
       - url: https://github.com/eigen-is/eigen
+        description: "Mail, files, docs, and calendar you host"
   - name: Health
     repos:
       - url: https://github.com/babybuddy/babybuddy
@@ -1414,7 +1456,9 @@ categories:
       - url: https://github.com/Cawlumm/lyftr
         description: "Log for workouts and progress"
       - url: https://github.com/ovumcy/ovumcy-web
+        description: "Menstrual cycle tracker"
       - url: https://github.com/TraceApps/lifttrace
+        description: "Workout log for weightlifting"
   - name: Home Automation
     repos:
       - url: https://github.com/arendst/Tasmota
@@ -1450,6 +1494,7 @@ categories:
       - url: https://github.com/esphome/esphome
         description: "Firmware builder for ESP devices"
       - url: https://github.com/maverick1982/esp32-nut
+        description: "NUT server for a UPS on ESP32"
   - name: Human Resources
     repos:
       - url: https://github.com/chiefonboarding/ChiefOnboarding
@@ -1464,6 +1509,7 @@ categories:
       - url: https://github.com/hitobito/hitobito
         description: "Membership management for clubs and associations"
       - url: https://github.com/lantingzhang1119/cohort-harbor
+        description: "Employee onboarding and policy checks"
   - name: Identity
     repos:
       - url: https://github.com/mozilla/fxa
@@ -1506,7 +1552,9 @@ categories:
       - url: https://github.com/DumbWareio/DumbAssets
       - url: https://github.com/lmmendes/attic
       - url: https://github.com/dadaloop82/EverShelf
+        description: "Pantry tracker with expiry dates"
       - url: https://github.com/Inventoros/Inventoros
+        description: "Warehouse inventory"
   - name: Knowledge
     repos:
       - url: https://github.com/elabftw/elabftw
@@ -1558,6 +1606,7 @@ categories:
       - url: https://github.com/OpenOLAT/OpenOLAT
       - url: https://github.com/moodle/moodle
       - url: https://github.com/Selleo/mentingo
+        description: "Learning platform you host yourself"
   - name: Manufacturing
     repos:
       - url: https://github.com/cncjs/cncjs
@@ -1573,6 +1622,7 @@ categories:
         description: "Production schedule for a manufacturing team"
       - url: https://github.com/Klipper3d/klipper
       - url: https://github.com/t0nyz0/BambuBoard
+        description: "Status board for Bambu 3D printers"
   - name: Maps
     repos:
       - url: https://github.com/GIScience/openrouteservice
@@ -1590,6 +1640,7 @@ categories:
       - url: https://github.com/osm-search/Nominatim
       - url: https://github.com/Project-OSRM/osrm-backend
       - url: https://github.com/open-geocode-rs/open-geocode
+        description: "Geocoder you run yourself"
   - name: Travel
     repos:
       - url: https://github.com/Freika/dawarich
@@ -1606,6 +1657,7 @@ categories:
       - url: https://github.com/pbogre/jetlog
       - url: https://github.com/rohitkumbhar/surmai
       - url: https://github.com/affromero/flight-finder
+        description: "Tracks flight, hotel, and rental prices"
   - name: Media
     subcategories:
       - name: Music
@@ -1651,6 +1703,7 @@ categories:
             description: "Music recommendations from your library"
           - url: https://github.com/jeffvli/feishin
           - url: https://github.com/ParsonLabs/parson
+            description: "Music server for a folder of files"
       - name: Podcasts
         repos:
           - url: https://github.com/madeofpendletonwool/PinePods
@@ -1719,6 +1772,7 @@ categories:
           - url: https://github.com/Evil0ctal/Douyin_TikTok_Download_API
             description: "API for Douyin and TikTok downloads"
           - url: https://github.com/loveisbl1nd/linksift
+            description: "Web downloader built on yt-dlp"
       - name: Watchlists
         repos:
           - url: https://github.com/ignisda/ryot
@@ -1761,6 +1815,7 @@ categories:
           - url: https://github.com/streamaserver/streama
             description: "Media server for your own videos"
           - url: https://github.com/robinp7720/Oblecto
+            description: "Media server for your own library"
       - name: Photos
         repos:
           - url: https://github.com/bpatrik/pigallery2
@@ -1797,6 +1852,7 @@ categories:
           - url: https://github.com/meme-search/meme-search
             description: "Searchable index of a meme image collection"
           - url: https://github.com/dougdonohoe/ddphotos
+            description: "Static photo galleries"
           - url: https://github.com/monbooru/monbooru
       - name: Video
         repos:
@@ -1880,8 +1936,11 @@ categories:
           - url: https://github.com/tianshiyeben/wgcloud
             description: "Dashboard for host and service metrics"
           - url: https://github.com/karlo-ks/Infradeck
+            description: "Host, container, and uptime monitoring"
           - url: https://github.com/XingLingQAQ/UptimePolaris
+            description: "Uptime checks and a status page"
           - url: https://github.com/caglaryalcin/OmniSight
+            description: "One status page for many services"
   - name: Money
     subcategories:
       - name: Budget
@@ -1926,6 +1985,7 @@ categories:
             description: "Personal finance tracker with reports"
           - url: https://github.com/k3nd0x/piglet
           - url: https://github.com/Smile-QWQ/SubTracker
+            description: "Subscription tracker with reminders"
       - name: Billing
         repos:
           - url: https://github.com/bigcapitalhq/bigcapital
@@ -1950,7 +2010,9 @@ categories:
           - url: https://github.com/vas3k/TaxHacker
             description: "Tracks invoices and taxes"
           - url: https://github.com/pigontech/inkvoice
+            description: "Invoices and expenses for freelancers"
           - url: https://github.com/Panelica/pnlcs
+            description: "Hosting billing and a client portal"
       - name: Crypto
         repos:
           - url: https://github.com/bitcart/bitcart
@@ -1991,7 +2053,9 @@ categories:
       - url: https://github.com/aceberg/WatchYourLAN
         description: "Scans the LAN and lists devices"
       - url: https://github.com/xoriin/NetMap
+        description: "Map of devices on your network"
       - url: https://github.com/291-Group/LAN-Sheriff
+        description: "Shows which servers your LAN talks to"
   - name: Notes
     repos:
       - url: https://github.com/albertasaftei/plumio
@@ -2022,7 +2086,9 @@ categories:
       - url: https://github.com/streetwriters/notesnook
         description: "Notes encrypted on the client"
       - url: https://github.com/lyfie-org/papyra
+        description: "Notes stored as Markdown files"
       - url: https://github.com/bretzel-app/crumbs
+        description: "Short notes on your own server"
   - name: Office
     repos:
       - url: https://github.com/overleaf/overleaf
@@ -2056,8 +2122,11 @@ categories:
           - url: https://github.com/keeweb/keeweb
           - url: https://github.com/lesspass/lesspass
           - url: https://github.com/passwordcockpit/passwordcockpit
+            description: "Team password manager"
           - url: https://github.com/Liso-Vault/liso
+            description: "Password manager you host yourself"
           - url: https://github.com/pinkpixel-dev/keyper
+            description: "Shared credential manager"
       - name: Secrets
         repos:
           - url: https://github.com/Luzifer/ots
@@ -2100,6 +2169,7 @@ categories:
       - url: https://github.com/szabodanika/microbin
         description: "Pastebin and file drop"
       - url: https://github.com/Zhoros/SuperBin
+        description: "Pastebin with file sharing"
   - name: Polls
     subcategories:
       - name: Surveys
@@ -2151,6 +2221,7 @@ categories:
       - url: https://github.com/reaper47/recipya
         description: "Recipe manager for a household"
       - url: https://github.com/MadeInPierre/cuicuit
+        description: "Recipes and a meal plan"
   - name: Remote Access
     repos:
       - url: https://github.com/m1k1o/neko
@@ -2193,7 +2264,9 @@ categories:
       - url: https://github.com/hwdsl2/setup-ipsec-vpn
         description: "Installer for an IPsec VPN server"
       - url: https://github.com/Azumi67/WG_Panel
+        description: "Panel for WireGuard and AmneziaWG"
       - url: https://github.com/Priyanshu-1622/skiff
+        description: "SSH session manager"
   - name: Search
     subcategories:
       - name: Engines
@@ -2248,7 +2321,9 @@ categories:
       - url: https://github.com/owasp-modsecurity/ModSecurity
         description: "Web application firewall engine"
       - url: https://github.com/andreicscs/HoneyWire
+        description: "Honeypot platform"
       - url: https://github.com/fabriziosalmi/wildbox
+        description: "SIEM and web application firewall"
   - name: Tasks
     subcategories:
       - name: Personal
@@ -2283,6 +2358,7 @@ categories:
           - url: https://github.com/daya0576/beaverhabits
           - url: https://github.com/headcounter/shabitica
           - url: https://github.com/super-productivity/plainspace
+            description: "Shared tasks, notes, and polls"
       - name: Boards
         repos:
           - url: https://github.com/kanbn/kan
@@ -2334,6 +2410,7 @@ categories:
       - url: https://github.com/GothenburgBitFactory/timewarrior
         description: "Command-line time tracker"
       - url: https://github.com/Rtarun3606k/TakaTime
+        description: "Editor time tracking on your server"
   - name: URL Shorteners
     repos:
       - url: https://github.com/yourselfhosted/slash
@@ -2348,6 +2425,7 @@ categories:
       - url: https://github.com/YOURLS/YOURLS
         description: "URL shortener in PHP"
       - url: https://github.com/flyfish-dev/shortlink
+        description: "Short links and QR codes"
   - name: Utilities
     repos:
       - url: https://github.com/emanuelef/daily-stars-explorer
@@ -2388,6 +2466,7 @@ categories:
       - url: https://github.com/recurser/string-is
         description: "Small text tools for developers, in the browser"
       - url: https://github.com/luizbizzio/local-https
+        description: "Local HTTPS and a private root CA"
   - name: Vehicles
     repos:
       - url: https://github.com/evcc-io/evcc
@@ -2417,6 +2496,7 @@ categories:
       - url: https://github.com/roryclear/clearcam
         description: "Camera recorder with detection"
       - url: https://github.com/Deibler/openskycam
+        description: "Sky camera recorder and search"
   - name: Weather
     repos:
       - url: https://github.com/open-meteo/open-meteo
@@ -2452,8 +2532,11 @@ categories:
           - url: https://github.com/rathole-org/rathole
             description: "Reverse proxy tunnel for NAT traversal"
           - url: https://github.com/Jipok/Jauth
+            description: "Reverse proxy with Telegram and SSH login"
           - url: https://github.com/darksworm/doormouse
+            description: "Reverse proxy that wakes a host"
           - url: https://github.com/mostafa-wahied/autoxpose
+            description: "DNS and proxy routes from Docker labels"
       - name: Forward Proxies
         repos:
           - url: https://github.com/FlareSolverr/FlareSolverr
@@ -2474,6 +2557,7 @@ categories:
           - url: https://github.com/MHSanaei/3x-ui
             description: "Panel for Xray proxy inbounds"
           - url: https://github.com/halitsever/girici-web-proxy
+            description: "Web proxy through your own server"
   - name: Wikis
     repos:
       - url: https://github.com/django-wiki/django-wiki
@@ -2504,6 +2588,7 @@ categories:
       - url: https://github.com/phachon/mm-wiki
         description: "Team wiki with users and pages"
       - url: https://github.com/zcag/tela
+        description: "Team wiki in Markdown"
   - name: Wishlists
     repos:
       - url: https://github.com/aunefyren/poenskelisten
