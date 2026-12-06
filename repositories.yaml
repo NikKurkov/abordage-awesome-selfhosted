@@ -326,14 +326,21 @@ categories:
           - url: https://github.com/halo-dev/halo
             description: "Site builder for blogs, docs, and shops"
           - url: https://github.com/drupal/drupal
+            description: "Content management system for websites"
           - url: https://github.com/django-cms/django-cms
+            description: "Enterprise CMS on Django"
           - url: https://github.com/OrchardCMS/OrchardCore
+            description: "Modular CMS on ASP.NET Core"
           - url: https://github.com/stephenmcd/mezzanine
           - url: https://github.com/sulu/sulu
+            description: "Content management system on Symfony"
           - url: https://github.com/forkcms/forkcms
           - url: https://github.com/processwire/processwire
+            description: "CMS with an API for custom sites"
           - url: https://github.com/liferay/liferay-portal
+            description: "Java portal and content platform"
           - url: https://github.com/emdash-cms/emdash
+            description: "TypeScript CMS based on Astro"
       - name: Headless
         repos:
           - url: https://github.com/Cockpit-HQ/Cockpit
@@ -346,11 +353,16 @@ categories:
             description: "Headless CMS with an API for your content"
           - url: https://github.com/thomas4019/expressa
           - url: https://github.com/decaporg/decap-cms
+            description: "Git-based CMS for static sites"
           - url: https://github.com/tinacms/tinacms
+            description: "Git-based CMS with visual editing"
           - url: https://github.com/hunvreus/pagescms
+            description: "Editor for content stored in Git"
           - url: https://github.com/Thinkmill/keystatic
+            description: "Git-based CMS with a TypeScript API"
           - url: https://github.com/ponzu-cms/ponzu
           - url: https://github.com/webiny/webiny-js
+            description: "Serverless CMS and application framework"
       - name: Flat-file
         repos:
           - url: https://github.com/bludit/bludit
