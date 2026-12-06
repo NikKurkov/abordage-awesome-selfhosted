@@ -5,137 +5,221 @@ categories:
   - name: Agriculture
     repos:
       - url: https://github.com/csa-admin-org/csa-admin
+        description: "Members and deliveries for a food community"
       - url: https://github.com/foodcoops/foodsoft
+        description: "Orders and stock for a member-run food coop"
       - url: https://github.com/foodcoopshop/foodcoopshop
       - url: https://github.com/juntagrico/juntagrico
+        description: "Members, shares, and deliveries for a vegetable cooperative"
       - url: https://github.com/martinhrvn/hive-pal
+        description: "Tracks hives, apiaries, and inspections"
       - url: https://github.com/openfoodfoundation/openfoodnetwork
+        description: "Marketplace for local food producers"
       - url: https://github.com/OpenOlitor/openolitor-server
       - url: https://github.com/teikei/teikei
+        description: "Map of community-supported farms"
   - name: AI
     repos:
       - url: https://github.com/agenta-ai/agenta
+        description: "Workspace for building and evaluating agents"
       - url: https://github.com/av/harbor
+        description: "CLI that starts a local stack of LLM tools"
       - url: https://github.com/defilantech/LLMKube
+        description: "Runs language models on a Kubernetes GPU cluster"
       - url: https://github.com/infiniflow/ragflow
+        description: "Retrieval-augmented generation over your documents"
       - url: https://github.com/ItzCrazyKns/Vane
       - url: https://github.com/khoj-ai/khoj
+        description: "Meet Pipali - our AI coworker that runs on your computer"
       - url: https://github.com/langflow-ai/langflow
+        description: "Visual builder for AI agents and workflows"
       - url: https://github.com/LearningCircuit/local-deep-research
+        description: "AI-powered research assistant for deep, agentic"
       - url: https://github.com/LibreChat-AI/LibreChat
+        description: "Chat UI for many models, with agents and tools"
       - url: https://github.com/Mintplex-Labs/anything-llm
+        description: "Chat with your documents, for several users"
       - url: https://github.com/mudler/LocalAI
+        description: "OpenAI-compatible API for models on your hardware"
       - url: https://github.com/ollama/ollama
+        description: "Runs open language models on your own machine"
       - url: https://github.com/onyx-dot-app/onyx
+        description: "AI Platform - AI Chat with advanced features that works"
       - url: https://github.com/pablocaeg/sloptotal
+        description: "AI text detector and ChatGPT detector: 23 engines, one calibrated"
       - url: https://github.com/vllm-project/vllm
+        description: "High-throughput and memory-efficient inference and serving engine"
   - name: Analytics
     repos:
       - url: https://github.com/allinurl/goaccess
+        description: "Web log analyzer with a live report"
       - url: https://github.com/apache/druid
       - url: https://github.com/apache/superset
+        description: "Explores data and builds charts"
       - url: https://github.com/aptabase/aptabase
+        description: "Analytics for mobile, desktop, and web apps"
       - url: https://github.com/arp242/goatcounter
       - url: https://github.com/Countly/countly-server
+        description: "Product analytics you host and own"
       - url: https://github.com/d8a-tech/d8a
+        description: "Warehouse-native Analytics compatible with Google Analytics and Matomo"
       - url: https://github.com/emanuelef/daily-stars-explorer
+        description: "Charts how a repository's stars grow"
       - url: https://github.com/explodingcamera/liwan
       - url: https://github.com/getredash/redash
+        description: "Make Your Company Data Driven"
       - url: https://github.com/gitroomhq/postiz-app
       - url: https://github.com/HitKeep/hitkeep
+        description: "100%, AI-native web analytics with cookieless tracking, open exports"
       - url: https://github.com/jortilles/EDA
+        description: "Analytics and dashboards for non-technical users"
       - url: https://github.com/Litlyx/litlyx
+        description: "Web analytics without cookies"
       - url: https://github.com/lutzroeder/netron
+        description: "Viewer for neural network model files"
       - url: https://github.com/matomo-org/matomo
+        description: "Web analytics you host yourself"
       - url: https://github.com/metabase/metabase
+        description: "Ask questions about company data and chart the answers"
       - url: https://github.com/middlewarehq/middleware
       - url: https://github.com/offen/offen
       - url: https://github.com/orangecoloured/analog
       - url: https://github.com/plausible/analytics
+        description: "Web analytics without cookies"
       - url: https://github.com/prismelabs/analytics
+        description: "Web analytics that does not use cookies"
       - url: https://github.com/rybbit-io/rybbit
+        description: "Rybbit - and privacy-friendly alternative to Google Analytics"
       - url: https://github.com/Socioboard-developers/Socioboard-5.0
       - url: https://github.com/Swetrix/selfhosting
+        description: "Docker Compose setup for Swetrix analytics"
       - url: https://github.com/taleshape-com/shaper
       - url: https://github.com/umami-software/umami
+        description: "Web analytics without cookies"
       - url: https://github.com/usefathom/fathom
       - url: https://github.com/usertour/usertour
+        description: "Tours and checklists inside a web app"
   - name: App Platforms
     repos:
       - url: https://github.com/caprover/caprover
       - url: https://github.com/coollabsio/coolify
+        description: "Platform for deploying apps on your own servers"
       - url: https://github.com/Dokploy/dokploy
       - url: https://github.com/GhostWriters/DockSTARTer
+        description: "Menu that sets up apps in Docker"
       - url: https://github.com/Higangssh/homebutler
+        description: "Summarizes what changed on your server"
       - url: https://github.com/ibizaman/selfhostblocks
+        description: "Modular server management based on NixOS modules"
       - url: https://github.com/karimz1/imgcompress
+        description: "Compresses images and removes backgrounds"
       - url: https://github.com/louislam/dockge
+        description: "Manager for Docker Compose stacks"
       - url: https://github.com/m1k1o/neko
       - url: https://github.com/majodev/google-webfonts-helper
+        description: "Hassle-Free Way to Self-Host Google Fonts"
       - url: https://github.com/mother-of-all-self-hosting/mash-playbook
+        description: "Ansible playbook that installs services"
       - url: https://github.com/parse-community/parse-server
       - url: https://github.com/portainer/portainer
       - url: https://github.com/sandstorm-io/sandstorm
+        description: "Server that runs apps in isolated grains"
       - url: https://github.com/supabase/supabase
+        description: "Postgres database with auth, storage, and APIs"
       - url: https://github.com/syncloud/platform
       - url: https://github.com/teleclimber/Dropserver
+        description: "Platform for small personal web apps"
       - url: https://github.com/websoft9/websoft9
+        description: "Applications self-hosting and DevOps platform"
   - name: Archiving
     repos:
       - url: https://github.com/ArchiveBox/ArchiveBox
+        description: "Saves web pages and their assets"
       - url: https://github.com/archivesspace/archivesspace
       - url: https://github.com/ckan/ckan
+        description: "Catalog and portal for open data"
       - url: https://github.com/collectiveaccess/providence
       - url: https://github.com/jsuto/piler
       - url: https://github.com/LogicLabs-OU/OpenArchiver
+        description: "Archives and searches mail from several providers"
       - url: https://github.com/omeka/omeka-s
+        description: "Publishes digital collections, with linked data"
       - url: https://github.com/paperless-ngx/paperless-ngx
+        description: "Turns scans into a searchable document archive"
       - url: https://github.com/papra-hq/papra
       - url: https://github.com/rustmailer/bichon
+        description: "Archives mail and makes it searchable"
       - url: https://github.com/s1t5/mail-archiver
+        description: "Archives, searches, and exports email"
       - url: https://github.com/wabarc/wayback
+        description: "Saves pages to web archives and plays them back"
       - url: https://github.com/wallabag/wallabag
+        description: "Application for saving web pages: Save and classify articles"
       - url: https://github.com/Zibbp/ganymede
+        description: "Archives Twitch streams, with chat"
   - name: Automation
     repos:
       - url: https://github.com/activepieces/activepieces
+        description: "Workflow automation that connects your services"
       - url: https://github.com/apache/airflow
+        description: "Schedules and monitors data pipelines"
       - url: https://github.com/automatisch/automatisch
+        description: "Business automation tool that lets you connect different"
       - url: https://github.com/chiefonboarding/ChiefOnboarding
+        description: "Free and employee onboarding platform"
       - url: https://github.com/cvhariharan/flowctl
       - url: https://github.com/Cybrarist/Discount-Bandit
+        description: "Price tracker for shops, with alerts"
       - url: https://github.com/dagucloud/dagu
+        description: "Workflow runner for scripts, SSH, and containers"
       - url: https://github.com/dgtlmoon/changedetection.io
+        description: "Alerts when a web page changes"
       - url: https://github.com/dmunozv04/iSponsorBlockTV
       - url: https://github.com/fccview/cronmaster
+        description: "Web UI for cron jobs, with live logs"
       - url: https://github.com/flohoss/gocron
+        description: "Task scheduler built with Go and Vue.js that allows users to specify"
       - url: https://github.com/healthchecks/healthchecks
+        description: "Alerts when a cron job misses its ping"
       - url: https://github.com/huginn/huginn
+        description: "Create agents that monitor and act on your behalf"
       - url: https://github.com/jhuckaby/Cronicle
+        description: "Distributed task scheduler and runner with a web based UI"
       - url: https://github.com/kestra-io/kestra
+        description: "Orchestrates workflows from events and schedules"
       - url: https://github.com/kibitzr/kibitzr
       - url: https://github.com/leon-ai/leon
       - url: https://github.com/MylarComics/mylar3
       - url: https://github.com/OliveTin/OliveTin
+        description: "Web buttons that run shell commands you defined"
       - url: https://github.com/orangecoding/fredy
+        description: "Watches European housing sites and sends alerts"
       - url: https://github.com/ovh/utask
+        description: "Runs operational tasks from YAML definitions"
       - url: https://github.com/pyload/pyload
       - url: https://github.com/semaphoreui/semaphore
+        description: "Web UI for Ansible, Terraform, and PowerShell"
       - url: https://github.com/sergree/matchering
       - url: https://github.com/StackStorm/st2
+        description: "StackStorm (aka \"IFTTT for Ops\") is event-driven automation"
       - url: https://github.com/TheNickOfTime/handbrake-web
+        description: "Platform to use HandBrake on your headless devices"
       - url: https://github.com/TheWicklowWolf/BookBounty
       - url: https://github.com/windmill-labs/windmill
+        description: "Code-first platform for workflows, apps and AI agents"
   - name: Backup
     repos:
       - url: https://github.com/duplicati/duplicati
       - url: https://github.com/garethgeorge/backrest
       - url: https://github.com/kopia/kopia
+        description: "Backup tool with encryption and incremental copies"
       - url: https://github.com/restic/restic
   - name: Blogging
     repos:
       - url: https://github.com/antville/antville
+        description: "Blog host for many sites"
       - url: https://github.com/flatpressblog/flatpress
+        description: "Blog engine in PHP, with no database"
       - url: https://github.com/havenweb/haven
       - url: https://github.com/idno/idno
       - url: https://github.com/mataroablog/mataroa
@@ -143,74 +227,114 @@ categories:
       - url: https://github.com/rikhuijzer/bloglite
       - url: https://github.com/s9y/serendipity
       - url: https://github.com/TryGhost/Ghost
+        description: "Independent technology for publishing, memberships, subscriptions"
       - url: https://github.com/writefreely/writefreely
+        description: "Publishing site for writers, in Markdown"
       - url: https://github.com/xenocrat/chyrp-lite
   - name: Booking
     repos:
       - url: https://github.com/alextselegidis/easyappointments
+        description: "Appointment scheduling on your own server"
       - url: https://github.com/alfio-event/alf.io
+        description: "Alf.io - The ticket reservation system for conferences, trade"
       - url: https://github.com/calcom/cal.diy
       - url: https://github.com/chobbledotcom/tickets
+        description: "Sells tickets without a per-ticket fee"
       - url: https://github.com/HiEventsDev/hi.events
+        description: "Event pages and ticket sales"
       - url: https://github.com/LibreBooking/librebooking
+        description: "Schedules rooms and shared resources"
       - url: https://github.com/lukevella/rallly
+        description: "Polls to find a time that works for a group"
       - url: https://github.com/OpenSlides/OpenSlides
       - url: https://github.com/Qloapps/QloApps
+        description: "Free and hotel management and reservation system to take a hotel"
       - url: https://github.com/seatsurfing/seatsurfing
+        description: "Desk and room booking for an office"
   - name: Bookmarks
     repos:
       - url: https://github.com/AlexSciFier/neonlink
       - url: https://github.com/beromir/Servas
       - url: https://github.com/denho/faved
+        description: "Bookmark manager for large private collections"
       - url: https://github.com/go-shiori/shiori
       - url: https://github.com/jarun/Buku
       - url: https://github.com/jonschoning/espial
       - url: https://github.com/karakeep-app/karakeep
+        description: "Saves links, notes, images, and PDFs"
       - url: https://github.com/Kovah/LinkAce
+        description: "Bookmark archive you can organize and share"
       - url: https://github.com/linkwarden/linkwarden
+        description: "Shared bookmarks, with notes and saved copies"
       - url: https://github.com/mozilla/fxa
       - url: https://github.com/shaarli/Shaarli
+        description: "Personal bookmarking service"
       - url: https://github.com/sissbruecker/linkding
+        description: "Bookmark manager with a small interface"
       - url: https://github.com/yourselfhosted/slash
+        description: "Shortens and organizes links"
   - name: Books
     repos:
       - url: https://github.com/bayang/jelu
       - url: https://github.com/booklore-app/booklore
+        description: "Multi-user library for ebooks"
   - name: Calendar
     repos:
       - url: https://github.com/intri-in/manage-my-damn-life-nextjs
+        description: "Web UI for CalDAV tasks and calendars"
       - url: https://github.com/jelmer/xandikos
       - url: https://github.com/Kozea/Radicale
       - url: https://github.com/ridafkih/keeper.sh
+        description: "Copies events between calendars"
       - url: https://github.com/sabre-io/Baikal
       - url: https://github.com/sabre-io/dav
       - url: https://github.com/tchapi/davis
+        description: "CalDAV and CardDAV server with an admin UI"
   - name: Collections
     repos:
       - url: https://github.com/benjaminjonard/koillection
+        description: "Catalog for collections of any kind"
   - name: Commerce
     repos:
       - url: https://github.com/aimeos/aimeos
+        description: "Online shop and marketplace on Laravel"
       - url: https://github.com/bagisto/bagisto
+        description: "E-commerce and marketplace platform on Laravel"
       - url: https://github.com/coreshop/CoreShop
       - url: https://github.com/evershopcommerce/evershop
       - url: https://github.com/gp247-official/s-cart
+        description: "Online store on Laravel"
       - url: https://github.com/magento/magento2
+        description: "E-commerce platform for an online store"
       - url: https://github.com/medusajs/medusa
+        description: "Commerce platform you can extend"
       - url: https://github.com/opencart/opencart
+        description: "Online store"
       - url: https://github.com/opensourcepos/opensourcepos
+        description: "Point of Sale is a web based point of sale application"
       - url: https://github.com/PrestaShop/PrestaShop
+        description: "Online store for merchants and customers"
       - url: https://github.com/pretix/pretix
+        description: "Ticket shop for conferences and concerts"
       - url: https://github.com/revive-adserver/revive-adserver
+        description: "Ad server for publishers"
       - url: https://github.com/saleor/saleor
       - url: https://github.com/shopware/shopware
+        description: "Online store for merchants"
       - url: https://github.com/shurco/mycart
+        description: "MyCart - shopping cart in 1 file with card and cryptocurrency payment"
       - url: https://github.com/solidusio/solidus
+        description: "E-commerce framework on Rails"
       - url: https://github.com/spree/spree
+        description: "Headless commerce platform with a REST API"
       - url: https://github.com/Sylius/Sylius
+        description: "E-commerce framework on Symfony"
       - url: https://github.com/thelia/thelia
+        description: "E-commerce framework"
       - url: https://github.com/vendurehq/vendure
+        description: "Headless commerce platform built with TypeScript, NestJS, React"
       - url: https://github.com/woocommerce/woocommerce
+        description: "Online store on WordPress"
   - name: Communication
     subcategories:
       - name: Email Suites
@@ -218,106 +342,153 @@ categories:
           - url: https://github.com/anonaddy/anonaddy
           - url: https://github.com/debops/debops
           - url: https://github.com/docker-mailserver/docker-mailserver
+            description: "Mail server in Docker, configured by files"
           - url: https://github.com/foxcpp/maddy
           - url: https://github.com/iredmail/iRedMail
+            description: "Mail server for Linux and BSD"
           - url: https://github.com/mail-in-a-box/mailinabox
+            description: "Mail server and webmail for one domain"
           - url: https://github.com/mailcow/mailcow-dockerized
           - url: https://github.com/Mailu/Mailu
           - url: https://github.com/mjl-/mox
+            description: "Mail server aimed at small, quiet deployments"
           - url: https://github.com/modoboa/modoboa
           - url: https://github.com/postalserver/postal
+            description: "Mail delivery for websites, on your servers"
           - url: https://github.com/simple-login/app
           - url: https://github.com/stalwartlabs/stalwart
+            description: "Mail and collaboration server"
           - url: https://github.com/zone-eu/wildduck
       - name: General
         repos:
           - url: https://github.com/conversejs/converse.js
           - url: https://github.com/dovecot/core
           - url: https://github.com/mguessan/davmail
+            description: "DavMail POP/IMAP/SMTP/CalDAV/CardDAV/LDAP Exchange and Office 365"
       - name: IRC
         repos:
           - url: https://github.com/ergochat/ergo
           - url: https://github.com/glowing-bear/glowing-bear
           - url: https://github.com/inspircd/inspircd
+            description: "Internet Relay Chat (IRCv3) server for UNIX-like and Windows"
           - url: https://github.com/kiwiirc/kiwiirc
           - url: https://github.com/ngircd/ngircd
           - url: https://github.com/quassel/quassel
           - url: https://github.com/robustirc/robustirc
+            description: "RobustIRC - an IRC network without netsplits, implemented in Go"
           - url: https://github.com/thelounge/thelounge
           - url: https://github.com/unrealircd/unrealircd
+            description: "IRC server for chat networks"
           - url: https://github.com/weechat/weechat
           - url: https://github.com/znc/znc
       - name: Mail Transfer
         repos:
           - url: https://github.com/corecode/dma
+            description: "Small mail transfer agent for home and office"
           - url: https://github.com/haraka/Haraka
           - url: https://github.com/OpenSMTPD/OpenSMTPD
+            description: "This is official OpenSMTPD Portable repository"
       - name: Mailing Lists
         repos:
           - url: https://github.com/dittofeed/dittofeed
+            description: "Sends email, SMS, and other customer messages"
           - url: https://github.com/knadh/listmonk
+            description: "High performance, newsletter and mailing list manager"
           - url: https://github.com/mautic/mautic
           - url: https://github.com/pentacent/keila
           - url: https://github.com/phpList/phplist3
+            description: "Manager for email campaigns and newsletters"
           - url: https://github.com/sympa-community/sympa
       - name: Messaging
         repos:
           - url: https://github.com/42wim/matterbridge
           - url: https://github.com/anycable/anycable
+            description: "Realtime server for reliable two-way communication to power-up any"
           - url: https://github.com/balzack/databag
           - url: https://github.com/baptisteArno/typebot.io
+            description: "Chatbot builder you design in the browser"
           - url: https://github.com/binwiederhier/ntfy
           - url: https://github.com/caronc/apprise
+            description: "Sends notifications to many services"
           - url: https://github.com/centrifugal/centrifugo
+            description: "Realtime messaging server for application clients"
           - url: https://github.com/element-hq/element-web
           - url: https://github.com/element-hq/synapse
           - url: https://github.com/fluxerapp/fluxer
+            description: "Free and instant messaging and VoIP chat app built for friends"
           - url: https://github.com/globaleaks/globaleaks-whistleblowing-software
+            description: "Platform for anonymous reports"
           - url: https://github.com/gotify/server
+            description: "Server for sending and receiving messages in real-time per WebSocket"
           - url: https://github.com/hyphanet/fred
           - url: https://github.com/jeremyckahn/chitchatter
+            description: "Secure peer-to-peer chat that is serverless, decentralized"
           - url: https://github.com/LiveHelperChat/livehelperchat
+            description: "Live chat widget for a website"
           - url: https://github.com/lovasoa/whitebophir
+            description: "Shared whiteboard in the browser"
           - url: https://github.com/Luzifer/ots
+            description: "One-Time-Secret sharing platform with a symmetric 256bit AES encryption"
           - url: https://github.com/matrix-construct/tuwunel
           - url: https://github.com/mattermost/mattermost
+            description: "Team chat for an organization"
           - url: https://github.com/mumble-voip/mumble
+            description: "Low-latency voice chat"
           - url: https://github.com/notifo-io/notifo
           - url: https://github.com/novuhq/novu
           - url: https://github.com/onetimesecret/onetimesecret
+            description: "Link that shows a secret once, then deletes it"
           - url: https://github.com/pushbits/server
+            description: "Receive your important notifications immediately, over Matrix"
           - url: https://github.com/RetroShare/RetroShare
           - url: https://github.com/rmyndharis/OpenWA
           - url: https://github.com/RocketChat/Rocket.Chat
+            description: "Team chat with bridges to other networks"
           - url: https://github.com/SAMA-Communications/sama-server
+            description: "SAMA - but Advanced Messaging Alternative chat server"
           - url: https://github.com/screego/server
           - url: https://github.com/simplex-chat/simplex-chat
+            description: "SimpleX - the first messaging network operating without"
           - url: https://github.com/smallwat3r/shhh
+            description: "Share sensitive info without leaving a trace in your chat logs"
           - url: https://github.com/SpectrumIM/spectrum2
           - url: https://github.com/stoatchat/self-hosted
           - url: https://github.com/Tiledesk/tiledesk
+            description: "Live chat and chatbots for a website"
           - url: https://github.com/tinode/chat
+            description: "Instant messaging server with a JSON API"
           - url: https://github.com/TokTok/c-toxcore
           - url: https://github.com/zulip/zulip
+            description: "Team chat organized by topics"
       - name: SIP
         repos:
           - url: https://github.com/asterisk/asterisk
           - url: https://github.com/BelledonneCommunications/flexisip
+            description: "SIP proxy and push gateway for VoIP"
           - url: https://github.com/fonoster/routr
           - url: https://github.com/fusionpbx/fusionpbx
+            description: "Web UI for a multi-tenant phone system"
           - url: https://github.com/kamailio/kamailio
+            description: "SIP server for voice over IP"
           - url: https://github.com/OpenSIPS/opensips
+            description: "SIP server for voice over IP"
           - url: https://github.com/signalwire/freeswitch
+            description: "Telecom stack for voice and video calls"
           - url: https://github.com/sipcapture/homer
       - name: Social
         repos:
           - url: https://github.com/apache/answer
+            description: "Question-and-answer site for a team or community"
           - url: https://github.com/ArtalkJS/Artalk
+            description: "Comment system for a blog or website"
           - url: https://github.com/buddypress/BuddyPress
+            description: "Social features for a WordPress site"
           - url: https://github.com/carlnewton/habitat
+            description: "Free and social platform for local communities"
           - url: https://github.com/codidact/qpixel
           - url: https://github.com/coralproject/talk
           - url: https://github.com/debiki/talkyard
+            description: "Forum with chat and comments"
           - url: https://github.com/diaspora/diaspora
           - url: https://github.com/discourse/discourse
           - url: https://github.com/Elgg/Elgg
@@ -325,57 +496,79 @@ categories:
           - url: https://github.com/flarum/flarum
           - url: https://github.com/friendica/friendica
           - url: https://github.com/humhub/humhub
+            description: "Social network for a company or community"
           - url: https://github.com/importantimport/hatsu
+            description: "ActivityPub bridge for a static site"
           - url: https://github.com/isso-comments/isso
           - url: https://github.com/jaywink/socialhome
           - url: https://github.com/LemmyNet/lemmy
           - url: https://github.com/loomio/loomio
           - url: https://github.com/mastodon/mastodon
           - url: https://github.com/misskey-dev/misskey
+            description: "Federated social network"
           - url: https://github.com/movim/movim
           - url: https://github.com/mybb/mybb
           - url: https://github.com/NodeBB/NodeBB
           - url: https://github.com/NuSkooler/enigma-bbs
           - url: https://github.com/opensource-socialnetwork/opensource-socialnetwork
+            description: "Social Network (OSSN) is a social"
           - url: https://github.com/phpbb/phpbb
+            description: "Bulletin board for a web community"
           - url: https://github.com/pixelfed/pixelfed
           - url: https://github.com/rafalp/Misago
+            description: "Forum application"
           - url: https://github.com/redlib-org/redlib
           - url: https://github.com/SimpleMachines/SMF
+            description: "Forum software for a web community"
           - url: https://github.com/umputun/remark42
       - name: Video Calls
         repos:
           - url: https://github.com/bigbluebutton/bigbluebutton
+            description: "Virtual classroom for live teaching"
           - url: https://github.com/jech/galene
           - url: https://github.com/jitsi/jitsi-meet
+            description: "Video meetings in the browser"
           - url: https://github.com/jitsi/jitsi-videobridge
+            description: "WebRTC video router for meetings"
           - url: https://github.com/meetecho/janus-gateway
           - url: https://github.com/miroslavpejic85/mirotalk
+            description: "Peer-to-peer video calls in the browser"
           - url: https://github.com/miroslavpejic85/mirotalkc2c
+            description: "One-to-one video calls in the browser"
           - url: https://github.com/miroslavpejic85/mirotalksfu
+            description: "WebRTC video conferencing platform for real-time"
           - url: https://github.com/mynaparrot/plugNmeet-server
+            description: "Video conferencing on LiveKit"
       - name: Webmail
         repos:
           - url: https://github.com/cypht-org/cypht
+            description: "All your email, from all your accounts, in one place"
           - url: https://github.com/roundcube/roundcubemail
           - url: https://github.com/the-djmaze/snappymail
       - name: XMPP Servers
         repos:
           - url: https://github.com/esl/MongooseIM
+            description: "XMPP server for instant messaging"
           - url: https://github.com/igniterealtime/Openfire
+            description: "XMPP server licensed under the Apache License"
           - url: https://github.com/processone/ejabberd
+            description: "XMPP server for instant messaging"
           - url: https://github.com/snikket-im/snikket-server
           - url: https://github.com/tigase/tigase-server
+            description: "Highly optimized, extremely modular and very flexible XMPP/Jabber"
   - name: Conferences
     repos:
       - url: https://github.com/CatoTH/antragsgruen
+        description: "Motions and amendments for meetings"
       - url: https://github.com/indico/indico
+        description: "Event management for conferences and meetings"
       - url: https://github.com/openSUSE/osem
       - url: https://github.com/pretalx/pretalx
   - name: Content Management
     repos:
       - url: https://github.com/Alfresco/alfresco-community-repo
       - url: https://github.com/apostrophecms/apostrophe
+        description: "Content management framework for Node.js"
       - url: https://github.com/backdrop/backdrop
       - url: https://github.com/bludit/bludit
       - url: https://github.com/bolt/core
@@ -385,59 +578,89 @@ categories:
       - url: https://github.com/CouchCMS/CouchCMS
       - url: https://github.com/danpros/htmly
       - url: https://github.com/elabftw/elabftw
+        description: "Most popular electronic lab notebook for research labs"
       - url: https://github.com/getgrav/grav
+        description: "Flat-file CMS"
       - url: https://github.com/givanz/Vvveb
+        description: "CMS for websites, blogs, and shops"
       - url: https://github.com/joomla/joomla-cms
       - url: https://github.com/keystonejs/keystone
+        description: "Headless CMS for Node.js, with a GraphQL API"
       - url: https://github.com/LaWebcapsule/d9
       - url: https://github.com/lin-snow/Ech0
+        description: "Short posts, like a personal status page"
       - url: https://github.com/marcantondahmen/automad
       - url: https://github.com/modxcms/revolution
       - url: https://github.com/omeka/Omeka
+        description: "Publishes digital collections for museums and archives"
       - url: https://github.com/payloadcms/payload
+        description: "Fullstack Next.js framework, giving you instant backend"
       - url: https://github.com/pimcore/pimcore
+        description: "Product data, assets, and web content"
       - url: https://github.com/publify/publify
       - url: https://github.com/Pushword/Pushword
+        description: "CMS for sites written in Markdown and Twig"
       - url: https://github.com/redaxo/core
       - url: https://github.com/Squidex/squidex
       - url: https://github.com/strapi/strapi
+        description: "Headless CMS with an API for your content"
       - url: https://github.com/superdesk/superdesk
+        description: "Newsroom system for writing and publishing stories"
       - url: https://github.com/textpattern/textpattern
+        description: "Content management system"
       - url: https://github.com/thomas4019/expressa
       - url: https://github.com/typemill/typemill
+        description: "Flat-file CMS for websites and ebooks"
       - url: https://github.com/TYPO3/typo3
+        description: "Content management system in PHP"
       - url: https://github.com/umbraco/Umbraco-CMS
+        description: ".NET content management system for websites"
       - url: https://github.com/wagtail/wagtail
+        description: "Content management system on Django"
       - url: https://github.com/wintercms/winter
+        description: "CMS on the Laravel framework"
       - url: https://github.com/WonderCMS/wondercms
+        description: "Flat-file CMS in a handful of PHP files"
       - url: https://github.com/WordPress/WordPress
+        description: "Content management system for websites and blogs"
   - name: CRM
     repos:
       - url: https://github.com/cortezaproject/corteza
       - url: https://github.com/DjangoCRM/django-crm
+        description: "CRM with tasks, email, and analytics"
       - url: https://github.com/Dolibarr/dolibarr
+        description: "Dolibarr ERP CRM is a software package to manage your company"
       - url: https://github.com/espocrm/espocrm
       - url: https://github.com/Intermesh/groupoffice
       - url: https://github.com/krayin/laravel-crm
+        description: "Krayin CRM is Free & CRM Built with Laravel for Customer, Lead"
       - url: https://github.com/monicahq/monica
+        description: "Personal CRM for relationships and notes"
       - url: https://github.com/relaticle/relaticle
+        description: "CRM your AI agents can read and update: companies, people"
       - url: https://github.com/SuiteCRM/SuiteCRM
       - url: https://github.com/twentyhq/twenty
   - name: Dashboards
     repos:
       - url: https://github.com/adinhodovic/compass
+        description: "Landing page for services and dashboards"
       - url: https://github.com/arran4/gobookmarks
       - url: https://github.com/gethomepage/homepage
+        description: "Dashboard of apps, configured in YAML"
       - url: https://github.com/glanceapp/glance
       - url: https://github.com/homarr-labs/homarr
+        description: "Dashboard of your apps, arranged by drag and drop"
       - url: https://github.com/homer-dashboard/homer
       - url: https://github.com/hywax/mafl
       - url: https://github.com/ignisda/ryot
       - url: https://github.com/knrdl/hubleys-dashboard
       - url: https://github.com/kodehat/portkey
+        description: "Start page that lists links and small custom pages"
       - url: https://github.com/LinkStackOrg/LinkStack
+        description: "Page of links, like a self-run Linktree"
       - url: https://github.com/linuxserver/Heimdall
       - url: https://github.com/lissy93/dashy
+        description: "Personal dashboard built for you"
       - url: https://github.com/notclickable-jordan/starbase-80
       - url: https://github.com/sethcottle/littlelink
       - url: https://github.com/tomershvueli/homepage
@@ -447,49 +670,72 @@ categories:
   - name: Databases
     repos:
       - url: https://github.com/baserow/baserow
+        description: "Database you build in the browser, without code"
       - url: https://github.com/bytebase/bytebase
+        description: "Reviews and controls changes to your databases"
       - url: https://github.com/chartbrew/chartbrew
+        description: "Charts connected directly to your databases"
       - url: https://github.com/chartdb/chartdb
+        description: "Database diagram editor in the browser"
       - url: https://github.com/cin12211/orca-q
       - url: https://github.com/datannur/datannur
       - url: https://github.com/dbeaver/cloudbeaver
       - url: https://github.com/drawdb-io/drawdb
+        description: "Database diagram editor and SQL generator"
       - url: https://github.com/evidence-dev/evidence
+        description: "Reports and charts from SQL queries"
       - url: https://github.com/libredb/libredb-studio
+        description: "Database client for several engines, in the browser"
       - url: https://github.com/limbas/limbas
       - url: https://github.com/mathesar-foundation/mathesar
+        description: "Spreadsheet-like interface that lets users of all"
       - url: https://github.com/securitybunker/databunker
       - url: https://github.com/simonw/datasette
       - url: https://github.com/stackrender/stackrender
+        description: "Draws a database schema and generates SQL"
       - url: https://github.com/teableio/teable
       - url: https://github.com/tigerbeetle/tigerbeetle
+        description: "Financial transactions database designed for mission"
       - url: https://github.com/vrana/adminer
   - name: Design
     repos:
       - url: https://github.com/excalidraw/excalidraw
       - url: https://github.com/penpot/penpot
+        description: "Design and prototype tool for product teams"
   - name: Development
     subcategories:
       - name: API
         repos:
           - url: https://github.com/apioo/fusio
           - url: https://github.com/capricont/aastro
+            description: "Extensible API Gateway written in Go"
           - url: https://github.com/comet-ml/opik
+            description: "Traces and evaluates LLM applications"
           - url: https://github.com/dreamfactorysoftware/dreamfactory
+            description: "API layer in front of your databases"
           - url: https://github.com/ENTERPILOT/GoModel
+            description: "Gateway in front of several LLM providers"
           - url: https://github.com/erudika/para
+            description: "Multitenant backend for storing and querying objects"
           - url: https://github.com/exogee-technology/graphweaver
           - url: https://github.com/hasura/graphql-engine
+            description: "GraphQL API in front of your databases"
           - url: https://github.com/hoppscotch/hoppscotch
+            description: "API client that runs in the browser"
           - url: https://github.com/Kong/kong
           - url: https://github.com/luraproject/lura
+            description: "Framework for assembling an API gateway"
           - url: https://github.com/svix/svix-webhooks
           - url: https://github.com/TykTechnologies/tyk
+            description: "API and AI Gateway supporting REST, GraphQL, TCP, gRPC and MCP"
       - name: CI
         repos:
           - url: https://github.com/concourse/concourse
+            description: "CI system that runs pipelines from your repos"
           - url: https://github.com/harness/harness
+            description: "Git hosting and CI on your own server"
           - url: https://github.com/woodpecker-ci/woodpecker
+            description: "CI engine for pipelines from your repositories"
       - name: Editors
         repos:
           - url: https://github.com/Atheos/Atheos
@@ -499,64 +745,103 @@ categories:
           - url: https://github.com/eclipse-che/che
           - url: https://github.com/gethopp/hopp
           - url: https://github.com/judge0/judge0
+            description: "Sandboxed execution of submitted code"
           - url: https://github.com/jupyterhub/jupyterhub
           - url: https://github.com/jupyterlab/jupyterlab
           - url: https://github.com/langfuse/langfuse
+            description: "Traces and evaluates LLM applications"
           - url: https://github.com/live-codes/livecodes
           - url: https://github.com/lowdefy/lowdefy
+            description: "Builds internal apps from YAML"
           - url: https://github.com/rapidforge-io/rapidforge
+            description: "Hosts webhooks, APIs, and scheduled scripts"
           - url: https://github.com/rstudio/rstudio
       - name: Feature Flags
         repos:
           - url: https://github.com/featbit/featbit
+            description: "Enterprise-grade feature flag platform that you can self-host"
           - url: https://github.com/flagsmith/flagsmith
+            description: "Feature flags and remote configuration"
           - url: https://github.com/flipt-io/flipt
           - url: https://github.com/posthog/posthog
+            description: "Leading platform for building self-driving products"
           - url: https://github.com/Ryware/nona-config
+            description: "Feature flags and remote configuration"
           - url: https://github.com/thomaspoignant/go-feature-flag
+            description: "Feature flags evaluated inside your application"
           - url: https://github.com/Unleash/unleash
       - name: Localization
         repos:
           - url: https://github.com/ever-co/ever-traduora
+            description: "Translation manager for app strings"
           - url: https://github.com/Lessify/localess
+            description: "Translation management tool and content management system"
           - url: https://github.com/mirego/accent
+            description: "First developer-oriented translation tool"
           - url: https://github.com/tolgee/tolgee-platform
+            description: "Translation manager with in-context editing"
           - url: https://github.com/WeblateOrg/weblate
+            description: "Translation platform built around Git"
       - name: Low Code
         repos:
           - url: https://github.com/appsmithorg/appsmith
+            description: "Builds admin panels and internal tools"
           - url: https://github.com/appwrite/appwrite
+            description: "Backend for auth, databases, and storage"
           - url: https://github.com/halo-dev/halo
+            description: "Site builder for blogs, docs, and shops"
           - url: https://github.com/mnfst/llm-gateway
           - url: https://github.com/saltcorn/saltcorn
           - url: https://github.com/sqlpage/SQLPage
+            description: "Web pages, forms, and charts written in SQL"
           - url: https://github.com/ToolJet/ToolJet
+            description: "Builds internal tools and admin panels"
           - url: https://github.com/trailbaseio/trailbase
+            description: "Backend for auth and data, as one executable"
       - name: Project Management
         repos:
           - url: https://github.com/3xpyth0n/ideon
+            description: "Your project is scattered across too many tools"
           - url: https://github.com/b310-digital/mindwendel
+            description: "Team brainstorming board with anonymous voting"
           - url: https://github.com/easysoft/zentaopms
+            description: "Agile(scrum) project management system/tool, Free Upgrade"
           - url: https://github.com/garlic-signage/garlic-hub
+            description: "Digital Signage Software - Device and Content Management"
           - url: https://github.com/GerritCodeReview/gerrit
+            description: "Code review for Git, with inline comments"
           - url: https://github.com/gitbucket/gitbucket
+            description: "Git platform powered by Scala with easy installation, high"
           - url: https://github.com/go-gitea/gitea
+            description: "Git hosting on your own server"
           - url: https://github.com/gogs/gogs
           - url: https://github.com/hcengineering/platform
+            description: "Project management, docs, and chat in one workspace"
           - url: https://github.com/KL-Psychological-Methodology/ESMira
+            description: "Runs longitudinal studies on participants' phones"
           - url: https://github.com/leantime/leantime
+            description: "Goals focused project management system for non-project managers"
           - url: https://github.com/makeplane/plane
+            description: "Issue tracker for a software team"
           - url: https://github.com/mcarbonne/minimal-git-server
+            description: "Originally inspired by This tool lets you run a minimal"
           - url: https://github.com/nirix/traq
           - url: https://github.com/octobox/octobox
           - url: https://github.com/opf/openproject
+            description: "Project management for teams and organizations"
           - url: https://github.com/Paca-AI/paca
+            description: "Project board where people and agents share tasks"
           - url: https://github.com/RARgames/4gaBoards
+            description: "Kanban boards for tasks"
           - url: https://github.com/reviewboard/reviewboard
+            description: "Code and document review"
           - url: https://github.com/scm-manager/scm-manager
+            description: "Way to share and manage your Git, Mercurial and Subversion"
           - url: https://github.com/theonedev/onedev
           - url: https://github.com/titraio/titra
+            description: "Time tracking for freelancers and small teams"
           - url: https://github.com/usekaneo/kaneo
+            description: "Project management that doesn't become the project"
       - name: Testing
         repos:
           - url: https://github.com/bencherdev/bencher
@@ -565,9 +850,11 @@ categories:
   - name: DNS
     repos:
       - url: https://github.com/0xERR0R/blocky
+        description: "DNS proxy and ad blocker for the local network"
       - url: https://github.com/AdguardTeam/AdGuardHome
       - url: https://github.com/pi-hole/pi-hole
       - url: https://github.com/razvandimescu/numa
+        description: "DNS resolver with ad blocking and local names"
       - url: https://github.com/tanrax/maza-ad-blocking
       - url: https://github.com/TechnitiumSoftware/DnsServer
   - name: Documents
@@ -575,180 +862,263 @@ categories:
       - name: Digital Libraries
         repos:
           - url: https://github.com/DSpace/DSpace
+            description: "(Official) The DSpace digital asset management system that powers"
           - url: https://github.com/eprints/eprints3.4
           - url: https://github.com/fcrepo/fcrepo
           - url: https://github.com/inveniosoftware/invenio-app-rdm
           - url: https://github.com/Islandora/islandora
           - url: https://github.com/samvera/hyrax
+            description: "Institutional repository for libraries"
       - name: E-books
         repos:
           - url: https://github.com/Atsumeru-xyz/Atsumeru
           - url: https://github.com/bndct-devops/tome
+            description: "Ebook library server with built-in reader, KOReader sync, OPDS feed"
           - url: https://github.com/Casvt/Kapowarr
+            description: "Comic library in the style of the arr apps"
           - url: https://github.com/crocodilestick/Calibre-Web-Automated
+            description: "Calibre-Web with automated library tasks"
           - url: https://github.com/FabianRolfMatthiasNoll/MyMangaDB
+            description: "Manga collection manager with automatic metadata"
           - url: https://github.com/gotson/komga
+            description: "Server for comics, manga, and magazines"
           - url: https://github.com/grimmory-tools/grimmory
+            description: "Library for ebooks, comics, and audiobooks"
           - url: https://github.com/janeczku/calibre-web
+            description: "Browser for ebooks in a Calibre library"
           - url: https://github.com/jarynclouatre/bindery
+            description: "Converts ebooks and comics dropped into a folder"
           - url: https://github.com/Kareadita/Kavita
+            description: "Server for comics, manga, and books"
           - url: https://github.com/kiwix/kiwix-tools
           - url: https://github.com/kovidgoyal/calibre
+            description: "Manages, converts, and catalogs ebooks"
           - url: https://github.com/Mozzo1000/booklogr
+            description: "Service to keep track of your personal library"
           - url: https://github.com/stumpapp/stump
+            description: "Server for comics, manga, and books"
       - name: Library Systems
         repos:
           - url: https://github.com/evergreen-library-system/Evergreen
           - url: https://github.com/Koha-Community/Koha
+            description: "Free software integrated library system (ILS)"
           - url: https://github.com/rero/rero-ils
       - name: Management
         repos:
           - url: https://github.com/24eme/signaturepdf
+            description: "Free web software for signing PDF (alone or with others) and also"
           - url: https://github.com/alam00000/bentopdf
           - url: https://github.com/documenso/documenso
           - url: https://github.com/docusealco/docuseal
+            description: "Collects signatures on PDF documents"
           - url: https://github.com/eikek/docspell
+            description: "Organizes documents and extracts their text"
           - url: https://github.com/gman-au/bottle-rocket-server
+            description: "Turns Rocketbook scans into notes"
           - url: https://github.com/gotenberg/gotenberg
+            description: "Developer-friendly API for converting many document formats"
           - url: https://github.com/jonashellmann/everydocs-core
+            description: "Document Management System for private use with basic"
           - url: https://github.com/mkucej/i-librarian-free
           - url: https://github.com/opensignlabs/opensign
           - url: https://github.com/papermerge/papermerge-core
           - url: https://github.com/simpledms/simpledms
           - url: https://github.com/snapotter-hq/SnapOtter
+            description: "Tools for PDFs, images, video, and audio"
           - url: https://github.com/Stirling-Tools/Stirling-PDF
+            description: "PDF tools that run in the browser"
   - name: Domains
     repos:
       - url: https://github.com/lissy93/domain-locker
+        description: "Tracker for the domain names you own"
   - name: Feed Readers
     repos:
       - url: https://github.com/0x2E/fusion
       - url: https://github.com/Athou/commafeed
       - url: https://github.com/babybuddy/babybuddy
+        description: "Buddy to help caregivers track sleep, feedings, diaper changes"
       - url: https://github.com/DIYgod/RSSHub
       - url: https://github.com/fossar/selfoss
       - url: https://github.com/FreshRSS/FreshRSS
       - url: https://github.com/georgemandis/bubo-rss
       - url: https://github.com/jaesivsm/JARR
       - url: https://github.com/johnwarne/upvote-rss
+        description: "Generate rich RSS feeds from Reddit, Hacker News, Lemmy, Mbin"
       - url: https://github.com/LeedRSS/Leed
+        description: "Minimal RSS and Atom reader"
       - url: https://github.com/lemon24/reader
       - url: https://github.com/miniflux/v2
       - url: https://github.com/ncarlier/readflow
+        description: "Saves articles to read later, including offline"
       - url: https://github.com/nkanaev/yarr
       - url: https://github.com/pietheinstrengholt/rssmonster
+        description: "RSS reader with folders and search"
       - url: https://github.com/RSS-Bridge/rss-bridge
       - url: https://github.com/rss2email/rss2email
       - url: https://github.com/samuelclay/NewsBlur
+        description: "Personal news reader that brings people together to talk about"
       - url: https://github.com/slurdge/goeland
       - url: https://github.com/stringer-rss/stringer
       - url: https://github.com/TheBigRoomXXL/tinyfeed
+        description: "Builds a static HTML page from RSS feeds"
       - url: https://github.com/Tiendil/feeds.fun
       - url: https://github.com/tontof/kriss_feed
       - url: https://github.com/tt-rss/tt-rss
+        description: "Web reader for RSS and Atom feeds"
   - name: Files
     subcategories:
       - name: File Managers
         repos:
           - url: https://github.com/9001/copyparty
+            description: "File server with resumable uploads and WebDAV"
           - url: https://github.com/DirectoryLister/DirectoryLister
+            description: "Directory Lister is the way to expose the contents"
           - url: https://github.com/error311/FileRise
+            description: "Web file manager with WebDAV and sharing"
           - url: https://github.com/filegator/filegator
           - url: https://github.com/mickael-kerjean/filestash
+            description: "Web file manager for many storage backends"
           - url: https://github.com/misterunknown/ifm
           - url: https://github.com/oupala/apaxy
           - url: https://github.com/prasathmani/tinyfilemanager
+            description: "Single-file PHP file manager"
           - url: https://github.com/svenstaro/miniserve
+            description: "Serves files and directories over HTTP"
           - url: https://github.com/Sync-in/server
+            description: "File storage, sync, and sharing"
           - url: https://github.com/tagspaces/tagspaces
+            description: "File manager that organizes by tags"
           - url: https://github.com/zer0tonin/Mikochi
       - name: Hosting
         repos:
           - url: https://github.com/bewcloud/bewcloud
+            description: "Simpler alternative to Nextcloud and ownCloud"
           - url: https://github.com/cloudreve/cloudreve
+            description: "File management and sharing system, supports multiple storage"
           - url: https://github.com/haiwen/seafile
+            description: "File sync and sharing, with custom file properties"
           - url: https://github.com/heyputer/puter
           - url: https://github.com/nextcloud/server
           - url: https://github.com/opencloud-eu/opencloud
+            description: "Platform for file management, sharing and collaboration"
           - url: https://github.com/owncloud/core
           - url: https://github.com/pydio/cells
       - name: Object Storage
         repos:
           - url: https://github.com/afreidah/s3-orchestrator
+            description: "Storage orchestration layer presenting many S3/blob providers"
           - url: https://github.com/ceph/ceph
           - url: https://github.com/gluster/glusterfs
           - url: https://github.com/goharbor/harbor
+            description: "Container registry with scanning and access control"
           - url: https://github.com/project-zot/zot
+            description: "OCI container registry"
           - url: https://github.com/rustfs/rustfs
+            description: "Distributed object storage with an S3 API"
           - url: https://github.com/scality/cloudserver
+            description: "Object storage with an S3 API"
           - url: https://github.com/seaweedfs/seaweedfs
+            description: "Distributed storage with an S3 API and a file system"
       - name: Peer-to-Peer
         repos:
           - url: https://github.com/bitmagnet-io/bitmagnet
+            description: "BitTorrent indexer and DHT crawler"
           - url: https://github.com/david-bai00/PrivyDrop
           - url: https://github.com/qbittorrent/qBittorrent
           - url: https://github.com/slskd/slskd
+            description: "Client-server application for the Soulseek file sharing network"
           - url: https://github.com/transmission/transmission
           - url: https://github.com/webtor-io/self-hosted
+            description: "Streams a torrent in the browser"
           - url: https://github.com/webtorrent/bittorrent-tracker
+            description: "BitTorrent tracker (client & server) implementation"
       - name: Sync
         repos:
           - url: https://github.com/bcpierce00/unison
           - url: https://github.com/Kinto/kinto
+            description: "Generic JSON document store with sharing and synchronisation"
           - url: https://github.com/Peergos/Peergos
           - url: https://github.com/Sathvik-Rao/ClipCascade
+            description: "Syncs the clipboard across your devices"
           - url: https://github.com/syncthing/syncthing
       - name: Upload
         repos:
           - url: https://github.com/andrii-kryvoviaz/slink
+            description: "Image hosting and sharing platform with private links"
           - url: https://github.com/axeloz/filesharing
           - url: https://github.com/chibisafe/chibisafe
           - url: https://github.com/Depado/goploader
+            description: "Easy file sharing with server-side encryption, curl/httpie/wget"
           - url: https://github.com/diced/zipline
+            description: "File upload server, compatible with ShareX"
           - url: https://github.com/dutchcoders/transfer.sh
           - url: https://github.com/eikek/sharry
           - url: https://github.com/FlintSH/Flare
+            description: "File sharing with expiry"
           - url: https://github.com/Forceu/gokapi
+            description: "File sharing with expiry and encryption"
           - url: https://github.com/hariharjeevan/cheezypizza
+            description: "Browser-to-browser file transfer over WebRTC"
           - url: https://github.com/HaschekSolutions/pictshare
+            description: "Image host with resizing"
           - url: https://github.com/ihexxa/quickshare
+            description: "Quick and file sharing between different devices, built with Go"
           - url: https://github.com/jhaals/yopass
           - url: https://github.com/keven1024/015
+            description: "Temporary file sharing platform"
           - url: https://github.com/nokonoko/uguu
+            description: "Temporary file host, with no account required"
           - url: https://github.com/onionshare/onionshare
+            description: "Shares files over Tor"
           - url: https://github.com/projectsend/projectsend
+            description: "Share files with your clients, from your own server"
           - url: https://github.com/psi-4ward/psitransfer
           - url: https://github.com/root-gg/plik
           - url: https://github.com/safebucket/safebucket
           - url: https://github.com/sE2EEnd/sE2EEnd
           - url: https://github.com/SergiX44/XBackBone
           - url: https://github.com/shingrus/1time.io
+            description: "One-time links for secrets and files"
           - url: https://github.com/smp46/pingvin-share-x
+            description: "File sharing with expiring links"
           - url: https://github.com/Tanq16/local-content-share
+            description: "Shares files on the local network"
           - url: https://github.com/TobySuch/Shifter
           - url: https://github.com/tonyantony300/dashbeam
           - url: https://github.com/TuroYT/snowshare
+            description: "Secure file and link sharing platform built with Next.js, Prisma"
   - name: Games
     subcategories:
       - name: Admin
         repos:
           - url: https://github.com/a1ex4/ownfoil
+            description: "Nintendo Switch library manager and shop"
           - url: https://github.com/Accessory/minus_games
           - url: https://github.com/calagopus/panel
+            description: "Game server management panel built in Rust"
           - url: https://github.com/Chnapy/PKVault
           - url: https://github.com/Drop-OSS/drop
           - url: https://github.com/easy-wi/developer
           - url: https://github.com/gameap/gameap
+            description: "Free and game server management panel"
           - url: https://github.com/GameServerManagers/LinuxGSM
+            description: "Installs and runs game servers from the shell"
           - url: https://github.com/gameyfin/gameyfin
           - url: https://github.com/gaseous-project/gaseous-server
+            description: "ROM library with a browser emulator"
           - url: https://github.com/JMBeresford/retrom
+            description: "Game library for emulation, played from one server"
           - url: https://github.com/lancachenet/monolithic
+            description: "Monolithic lancache service capable of caching all CDNs"
           - url: https://github.com/macarooni-man/auto-mcs
           - url: https://github.com/pelican/panel
+            description: "Panel for running game servers"
           - url: https://github.com/pterodactyl/panel
+            description: "Panel for running game servers"
           - url: https://github.com/pufferpanel/pufferpanel
+            description: "Game server management panel, designed for both small"
           - url: https://github.com/RiDDiX/RetroArr
+            description: "Game library for PC and older consoles"
           - url: https://github.com/rommapp/romm
           - url: https://github.com/sbpp/sourcebans-pp
           - url: https://github.com/SunshineStream/Sunshine
@@ -760,75 +1130,109 @@ categories:
           - url: https://github.com/doublespeakgames/adarkroom
           - url: https://github.com/FuzzyGrim/Yamtrack
           - url: https://github.com/HabitRPG/habitica
+            description: "Habit tracker styled as a role-playing game"
           - url: https://github.com/HasangerGames/suroi
+            description: "2D battle royale game inspired by surviv.io"
           - url: https://github.com/lichess-org/lila
           - url: https://github.com/luanti-org/luanti
+            description: "Luanti (formerly Minetest) is an voxel game-creation platform"
           - url: https://github.com/multitheftauto/mtasa-blue
           - url: https://github.com/OpenTTD/OpenTTD
+            description: "Simulation game based upon Transport Tycoon Deluxe"
           - url: https://github.com/piqueserver/piqueserver
           - url: https://github.com/Ralex91/Razzia
           - url: https://github.com/redeclipse/base
           - url: https://github.com/scribble-rs/scribble.rs
+            description: "Free and privacy respecting pictionary game - Play"
           - url: https://github.com/TeamHypersomnia/Hypersomnia
+            description: "Multiplayer top-down shooter made from scratch in C++"
           - url: https://github.com/wesnoth/wesnoth
           - url: https://github.com/ZeroK-RTS/Zero-K
   - name: Genealogy
     repos:
       - url: https://github.com/fisharebest/webtrees
       - url: https://github.com/genea-app/genea-app
+        description: "Visually build and edit family trees online"
       - url: https://github.com/geneweb/geneweb
+        description: "Free (as in free speech) genealogy software with a web interface"
       - url: https://github.com/gramps-project/gramps-web-api
       - url: https://github.com/MGeurts/genealogy
+        description: "Free and family tree PHP application to record family members"
   - name: Groupware
     repos:
       - url: https://github.com/Alinto/sogo
+        description: "Very fast and scalable collaboration suite (groupware)"
       - url: https://github.com/apache/openmeetings
       - url: https://github.com/colanode/colanode
+        description: "Local-first workspace for team collaboration"
       - url: https://github.com/EGroupware/egroupware
+        description: "Groupware for calendars, mail, and files"
       - url: https://github.com/tine-groupware/tine
       - url: https://github.com/tracim/tracim
+        description: "Files, pages, and threads for a team"
   - name: Health
     repos:
       - url: https://github.com/cfu288/mere-medical
+        description: "Collects medical records from patient portals"
       - url: https://github.com/DIGI-UW/OpenELIS-Global-2
+        description: "Laboratory information system for clinics"
       - url: https://github.com/dreeveapp/dreeve
+        description: "Dashboard for sports and fitness files"
       - url: https://github.com/openemr/openemr
+        description: "Most popular electronic health records and medical practice"
       - url: https://github.com/SamR1/FitTrackee
+        description: "Log of runs, rides, and other outdoor activities"
       - url: https://github.com/TraceApps/nutritrace
+        description: "Nutrition log that stays on your server"
       - url: https://github.com/wger-project/wger
   - name: Home Automation
     repos:
       - url: https://github.com/arendst/Tasmota
+        description: "Local firmware for ESP8266 and ESP32 devices"
       - url: https://github.com/Dan-in-CA/SIP
       - url: https://github.com/domoticz/domoticz
+        description: "Home automation for sensors and switches"
       - url: https://github.com/emqx/emqx
+        description: "MQTT broker for IoT devices"
       - url: https://github.com/evcc-io/evcc
       - url: https://github.com/FlowFuse/flowfuse
       - url: https://github.com/GladysAssistant/Gladys
       - url: https://github.com/home-assistant/core
+        description: "Home automation that runs in your house"
       - url: https://github.com/homebridge/homebridge
       - url: https://github.com/ioBroker/ioBroker
       - url: https://github.com/javalikescript/lha
       - url: https://github.com/Koenkk/zigbee2mqtt
+        description: "Zigbee to MQTT bridge, get rid of your proprietary Zigbee"
       - url: https://github.com/node-red/node-red
       - url: https://github.com/openhab/openhab-core
       - url: https://github.com/openremote/core
+        description: "IoT platform for devices and rules"
       - url: https://github.com/solectrus/solectrus
+        description: "Photovoltaic dashboard for monitoring solar production"
       - url: https://github.com/thingsboard/thingsboard
+        description: "Device management and data collection for IoT"
       - url: https://github.com/WebThingsIO/gateway
+        description: "Gateway for home devices and rules"
       - url: https://github.com/WeSpeakEnglish/polluSensWeb
+        description: "Reads UART, I2C, and 1-Wire sensors in the browser"
       - url: https://github.com/zwave-js/zwave-js-ui
+        description: "Z-Wave control panel and MQTT gateway"
   - name: Human Resources
     repos:
       - url: https://github.com/Admidio/admidio
+        description: "Free user management system for websites of organizations and groups"
       - url: https://github.com/frappe/hrms
       - url: https://github.com/minthcm/minthcm
+        description: "Human resources platform"
   - name: Identity
     repos:
       - url: https://github.com/authelia/authelia
+        description: "Single sign-on and multi-factor portal for web apps"
       - url: https://github.com/goauthentik/authentik
       - url: https://github.com/kanidm/kanidm
       - url: https://github.com/keycloak/keycloak
+        description: "Identity and access management for applications"
       - url: https://github.com/lldap/lldap
       - url: https://github.com/zitadel/zitadel
   - name: Inventory
@@ -836,61 +1240,88 @@ categories:
       - url: https://github.com/CellarBoss/cellarboss
       - url: https://github.com/Donkie/Spoolman
       - url: https://github.com/Epic-Breakfast-Productions/OpenQuarterMaster
+        description: "Inventory manager for parts and stock"
       - url: https://github.com/grocy/grocy
+        description: "Groceries and household stock for a home"
       - url: https://github.com/inventree/InvenTree
       - url: https://github.com/julianpoy/recipesage
+        description: "Shared recipes, meal plans, and shopping lists"
       - url: https://github.com/Kyonew/DVinyl
+        description: "Collection management platform for collectors"
       - url: https://github.com/Part-DB/Part-DB-server
+        description: "Inventory for electronic parts"
       - url: https://github.com/sysadminsmedia/homebox
+        description: "Home inventory and organization"
   - name: Knowledge
     repos:
       - url: https://github.com/alephdata/aleph
+        description: "Search and browse documents and data; find the people and companies"
       - url: https://github.com/b310-digital/teammapper
+        description: "Shared mind maps for a team"
       - url: https://github.com/BookStackApp/BookStack
       - url: https://github.com/docat-org/docat
       - url: https://github.com/gamosoft/NoteDiscovery
       - url: https://github.com/marmotdata/marmot
+        description: "Knowledgehouse for your company"
       - url: https://github.com/michaelstaake/LibreKB
+        description: "Knowledge base in PHP and MySQL"
       - url: https://github.com/ontola/atomic-server
+        description: "Local-first workspace for documents, tables, and files"
       - url: https://github.com/siyuan-note/siyuan
+        description: "Knowledge workspace for notes and documents"
       - url: https://github.com/suitenumerique/docs
+        description: "Collaborative editor for a team's documents"
   - name: Language
     repos:
       - url: https://github.com/languagetool-org/languagetool
       - url: https://github.com/LibreTranslate/LibreTranslate
+        description: "Free and Machine Translation API"
   - name: Learning
     repos:
       - url: https://github.com/chamilo/chamilo-lms
+        description: "Learning platform for courses and classes"
       - url: https://github.com/DOMjudge/domjudge
       - url: https://github.com/GibbonEdu/core
+        description: "School management for teachers, students, and parents"
       - url: https://github.com/gunet/openeclass
       - url: https://github.com/ILIAS-eLearning/ILIAS
+        description: "GitHub repository for official ILIAS release branches"
       - url: https://github.com/inducer/relate
       - url: https://github.com/inertlabs/platform
       - url: https://github.com/INGInious/INGInious
+        description: "Secure and automated exercises assessment platform using your own"
       - url: https://github.com/instructure/canvas-lms
       - url: https://github.com/OpenOLAT/OpenOLAT
   - name: Manufacturing
     repos:
       - url: https://github.com/cncjs/cncjs
+        description: "Web-based interface for CNC milling controller running Grbl, Marlin"
       - url: https://github.com/fluidd-core/fluidd
       - url: https://github.com/LinuxCNC/linuxcnc
+        description: "Controls mills, lathes, and other machine tools"
       - url: https://github.com/mainsail-crew/mainsail
+        description: "Popular web interface for managing and controlling 3D"
       - url: https://github.com/manyfold3d/manyfold
       - url: https://github.com/OctoPrint/OctoPrint
   - name: Maps
     repos:
       - url: https://github.com/Freika/dawarich
+        description: "Location history in place of Google Timeline"
       - url: https://github.com/GIScience/openrouteservice
+        description: "Route planner api with plenty of features"
       - url: https://github.com/graphhopper/graphhopper
+        description: "Routing engine for distance and directions"
       - url: https://github.com/itskovacs/trip
       - url: https://github.com/johanohly/AirTrail
       - url: https://github.com/knrdl/bicimon
       - url: https://github.com/maptiler/tileserver-gl
+        description: "Vector and raster maps with GL styles"
       - url: https://github.com/nextgis/nextgisweb
+        description: "Web GIS for maps and geospatial data"
       - url: https://github.com/noandrea/geo2tz
       - url: https://github.com/onloc-app/onloc-api
       - url: https://github.com/open-wanderer/wanderer
+        description: "Trail catalogue that makes your GPS data searchable wanderer"
       - url: https://github.com/openstreetmap/openstreetmap-website
       - url: https://github.com/opentripplanner/OpenTripPlanner
       - url: https://github.com/osm-search/Nominatim
@@ -898,132 +1329,196 @@ categories:
       - url: https://github.com/Project-OSRM/osrm-backend
       - url: https://github.com/seanmorley15/AdventureLog
       - url: https://github.com/wavelog/wavelog
+        description: "Logbook for amateur radio contacts"
   - name: Media
     subcategories:
       - name: Audio
         repos:
           - url: https://github.com/advplyr/audiobookshelf
           - url: https://github.com/agersant/polaris
+            description: "Music streaming application, designed to let you enjoy your music"
           - url: https://github.com/ampache/ampache
+            description: "Web based audio/video streaming application and file manager"
           - url: https://github.com/AzuraCast/AzuraCast
+            description: "Web radio station, with a web UI"
           - url: https://github.com/beetbox/beets
           - url: https://github.com/benkaiser/stretto
           - url: https://github.com/blackcandy-org/blackcandy
           - url: https://github.com/clangen/musikcube
+            description: "Terminal music player and streaming server"
           - url: https://github.com/dpipstudio/botwave
           - url: https://github.com/epoupon/lms
+            description: "Music streaming software: access your music collection from anywhere"
           - url: https://github.com/FoxxMD/multi-scrobbler
           - url: https://github.com/IrosTheBeggar/mStream
           - url: https://github.com/izderadicka/audioserve
+            description: "Serves audiobooks from folders on disk"
           - url: https://github.com/koel/koel
           - url: https://github.com/LibreTime/libretime
           - url: https://github.com/lms-community/slimserver
+            description: "Server for Squeezebox and compatible players"
           - url: https://github.com/madeofpendletonwool/PinePods
+            description: "Podcast server for a household"
           - url: https://github.com/madiele/vod2pod-rss
+            description: "Vod2Pod-RSS converts a YouTube or Twitch channel into a podcast"
           - url: https://github.com/moode-player/moode
           - url: https://github.com/mopidy/mopidy
           - url: https://github.com/music-assistant/server
+            description: "Music library that plays to your speakers"
           - url: https://github.com/MusicPlayerDaemon/MPD
           - url: https://github.com/navidrome/navidrome
           - url: https://github.com/richardr1126/openreader
+            description: "Reads documents aloud, with highlighting"
           - url: https://github.com/sentriz/gonic
+            description: "Music streaming server / free-software subsonic server API"
           - url: https://github.com/snapcast/snapcast
           - url: https://github.com/spl0k/supysonic
           - url: https://github.com/swingmx/swingmusic
+            description: "Music player for audio files on disk"
       - name: Libraries
         repos:
           - url: https://github.com/alexta69/metube
+            description: "Video downloader for YouTube and other sites (web UI for yt-dlp)"
           - url: https://github.com/av1155/houndarr
+            description: "Searches the arr apps for missing media"
           - url: https://github.com/DialmasterOrg/Youtarr
+            description: "Downloads and organizes YouTube videos"
           - url: https://github.com/EgalitarianMonkey/hometube
+            description: "Friendly video downloader managing single video URL"
           - url: https://github.com/emlopezr/trackwatch
+            description: "Alerts when artists you follow release music"
           - url: https://github.com/FlareSolverr/FlareSolverr
           - url: https://github.com/franklioxygen/MyTube
+            description: "Downloads and plays video from several sites"
           - url: https://github.com/golmenero/ratelog
           - url: https://github.com/henriquesebastiao/downtify
+            description: "Music downloader with a built-in player"
           - url: https://github.com/hyeonsangjeon/youtube-dl-nas
+            description: "Download queue for video, audio, and subtitles"
           - url: https://github.com/imputnet/cobalt
           - url: https://github.com/Jackett/Jackett
           - url: https://github.com/kennethsible/mkvpriority
+            description: "Sets default audio and subtitle tracks in MKV files"
           - url: https://github.com/kieraneglin/pinchflat
           - url: https://github.com/lardbit/nefarious
           - url: https://github.com/Lidarr/Lidarr
           - url: https://github.com/lingarr-translate/lingarr
+            description: "Translates subtitle files to a chosen language"
           - url: https://github.com/meeb/tubesync
           - url: https://github.com/morpheus65535/bazarr
+            description: "Downloads subtitles for Sonarr and Radarr"
           - url: https://github.com/nbr23/youtube-dl-server
+            description: "Web UI that downloads YouTube videos to the server"
           - url: https://github.com/neosy/elengrab
+            description: "Downloads and plays video from many sites"
           - url: https://github.com/Ombi-app/Ombi
           - url: https://github.com/Prowlarr/Prowlarr
+            description: "Indexer manager for the arr apps"
           - url: https://github.com/pymedusa/Medusa
+            description: "Automatic Video Library Manager for TV Shows"
           - url: https://github.com/Radarr/Radarr
           - url: https://github.com/Reaparr/Reaparr
           - url: https://github.com/rfsbraz/deleterr
+            description: "Removes media that nobody has watched"
           - url: https://github.com/sabnzbd/sabnzbd
           - url: https://github.com/SamTV12345/PodFetch
           - url: https://github.com/sbondCo/Watcharr
+            description: "Watched list for all your content (movies, tv series, anime, games)"
           - url: https://github.com/seerr-team/seerr
+            description: "Media requests for Jellyfin, Plex, and Emby"
           - url: https://github.com/Sonarr/Sonarr
           - url: https://github.com/Tautulli/Tautulli
           - url: https://github.com/TheWicklowWolf/ChannelTube
+            description: "Download Video or Audio from YouTube channels on a schedule"
           - url: https://github.com/TheWicklowWolf/LidaTube
           - url: https://github.com/TheWicklowWolf/Lidify
+            description: "Music recommendations from your library"
           - url: https://github.com/Totonyus/ydl_api_ng
+            description: "API that downloads video with yt-dlp"
       - name: Multimedia
         repos:
           - url: https://github.com/Arthi-chaud/Meelo
           - url: https://github.com/bhj/KaraokeEternal
           - url: https://github.com/bluenviron/mediamtx
+            description: "Live media server for RTSP, RTMP, and WebRTC"
           - url: https://github.com/DDVTECH/mistserver
           - url: https://github.com/farfalleflickan/cmyflix
           - url: https://github.com/gerbera/gerbera
+            description: "UPnP media server for a home network"
           - url: https://github.com/jellyfin/jellyfin
           - url: https://github.com/MacWarrior/clipbucket-v5
           - url: https://github.com/MayaPosch/NymphCast
+            description: "Streams audio and video across rooms"
           - url: https://github.com/mcgeezy/relaytv
+            description: "Media hub for a TV attached to a Linux box"
           - url: https://github.com/MediaBrowser/Emby
           - url: https://github.com/pikvm/ustreamer
           - url: https://github.com/stashapp/stash
+            description: "Organizer for your porn, written in Go"
           - url: https://github.com/xbmc/xbmc
+            description: "Media player and library for local files"
           - url: https://github.com/zoriya/kyoo
       - name: Photos
         repos:
           - url: https://github.com/bpatrik/pigallery2
+            description: "Fast directory-first photo gallery website, with rich UI"
           - url: https://github.com/chevereto/chevereto
+            description: "Image and video sharing site"
           - url: https://github.com/damongolding/immich-kiosk
+            description: "Slideshow of photos from an Immich library"
           - url: https://github.com/ente/ente
           - url: https://github.com/gbbirkisson/spis
           - url: https://github.com/HoshinoSuzumi/chronoframe
+            description: "Personal gallery application with online photo management"
           - url: https://github.com/immich-app/immich
+            description: "Photo and video library"
           - url: https://github.com/LibrePhotos/librephotos
           - url: https://github.com/LycheeOrg/Lychee
+            description: "Photo gallery you manage in the browser"
           - url: https://github.com/Memtly/Memtly.Community
           - url: https://github.com/photoprism/photoprism
           - url: https://github.com/photoview/photoview
           - url: https://github.com/Piwigo/Piwigo
+            description: "Photo gallery for a large collection"
           - url: https://github.com/pulsejet/memories
+            description: "Photo timeline for a Nextcloud library"
           - url: https://github.com/RouHim/this-week-in-past
+            description: "Slideshow of photos from this week in past years"
           - url: https://github.com/SmilyOrg/photofield
+            description: "Non-invasive single-binary photo gallery with a focus on speed"
           - url: https://github.com/thumbor/thumbor
           - url: https://github.com/webreaper/damselfly
+            description: "Server-based Photograph Management app"
           - url: https://github.com/xemle/home-gallery
+            description: "Web gallery to view your photos and videos"
           - url: https://github.com/zenphoto/zenphoto
       - name: Video
         repos:
           - url: https://github.com/calzoneman/sync
           - url: https://github.com/Chocobozzz/PeerTube
+            description: "ActivityPub-federated video streaming platform using P2P"
           - url: https://github.com/datarhei/restreamer
+            description: "Restreamer is a complete streaming server solution"
           - url: https://github.com/hauxir/rapidbay
+            description: "Plays videos from torrents in the browser"
           - url: https://github.com/iib0011/omni-tools
+            description: "Collection of small tools in the browser"
           - url: https://github.com/iv-org/invidious
           - url: https://github.com/mediacms-io/mediacms
+            description: "Video and media library for a website"
           - url: https://github.com/MrRobotoGit/tiramisu
+            description: "Streams torrents into Plex and Jellyfin"
           - url: https://github.com/ossrs/srs
+            description: "Live media server for RTMP, WebRTC, and HLS"
           - url: https://github.com/OvenMediaLabs/OvenMediaEngine
+            description: "Live streaming server with low latency"
           - url: https://github.com/owncast/owncast
+            description: "Live video stream and chat for one broadcaster"
           - url: https://github.com/RblSb/SyncTube
+            description: "Watch a video together, with chat"
           - url: https://github.com/TecharoHQ/anubis
           - url: https://github.com/transmute-app/transmute
+            description: "Converts and compresses images, video, and audio"
           - url: https://github.com/tubearchivist/tubearchivist
   - name: Metrics
     repos:
@@ -1031,123 +1526,187 @@ categories:
       - url: https://github.com/Cacti/cacti
       - url: https://github.com/Checkmk/checkmk
       - url: https://github.com/google/cadvisor
+        description: "Collects resource usage of running containers"
       - url: https://github.com/grafana/grafana
+        description: "Dashboards and alerts for metrics you already store"
       - url: https://github.com/grafana/loki
       - url: https://github.com/henrygd/beszel
+        description: "Server monitoring with history and alerts"
       - url: https://github.com/Icinga/icinga2
+        description: "Monitors hosts and services and alerts on outages"
       - url: https://github.com/influxdata/telegraf
+        description: "Collects metrics and writes them to a database"
       - url: https://github.com/jaegertracing/jaeger
       - url: https://github.com/librenms/librenms
       - url: https://github.com/NagiosEnterprises/nagioscore
       - url: https://github.com/netdata/netdata
+        description: "Live metrics, logs, and traces from your machines"
       - url: https://github.com/openobserve/openobserve
+        description: "Logs, metrics, and traces"
       - url: https://github.com/prometheus/prometheus
       - url: https://github.com/SigNoz/signoz
+        description: "Metrics, traces, and logs on OpenTelemetry"
       - url: https://github.com/VictoriaMetrics/VictoriaMetrics
+        description: "Time-series database and monitoring"
       - url: https://github.com/zabbix/zabbix
+        description: "Monitors servers, networks, and applications"
   - name: Miscellaneous
     repos:
       - url: https://github.com/leepeuker/movary
+        description: "Log of movies you watched, with ratings"
       - url: https://github.com/liketrek/TREK
+        description: "Travel planner with shared bookings"
       - url: https://github.com/operational-co/operational.co
+        description: "Operational - tool to track important events and receive"
       - url: https://github.com/pbogre/jetlog
       - url: https://github.com/rohitkumbhar/surmai
       - url: https://github.com/sassanix/Warracker
+        description: "Tracks warranties and their expiry dates"
       - url: https://github.com/svdC1/mirumoji
   - name: Money
     repos:
       - url: https://github.com/actualbudget/actual
       - url: https://github.com/afaneca/myfin
+        description: "Budget and a forecast of income and spending"
       - url: https://github.com/algirdasc/expensave
+        description: "Personal and family expense tracking and budgeting application"
       - url: https://github.com/beancount/fava
       - url: https://github.com/bigcapitalhq/bigcapital
+        description: "Accounting and inventory for a small business"
       - url: https://github.com/bitcart/bitcart
+        description: "Bitcoin payment processor for merchants"
       - url: https://github.com/btcpayserver/btcpayserver
+        description: "Accepts Bitcoin payments"
       - url: https://github.com/depayfi/widgets
+        description: "Crypto payment widgets for a website"
       - url: https://github.com/Drakkar-Software/OctoBot
+        description: "Free crypto trading bot to automate AI, Grid, DCA"
       - url: https://github.com/econumo/econumo
+        description: "Econumo - A personal and family budgeting app with multi-currency"
       - url: https://github.com/eitchtee/WYGIWYH
       - url: https://github.com/ellite/wallos
+        description: "Tracks the subscriptions you pay"
       - url: https://github.com/firefly-iii/firefly-iii
       - url: https://github.com/FOSSBilling/FOSSBilling
+        description: "Billing for a hosting business"
       - url: https://github.com/galette/galette
+        description: "Membership management for an association"
       - url: https://github.com/getlago/lago
+        description: "Usage-based billing and metering"
       - url: https://github.com/ghostfolio/ghostfolio
+        description: "Tracks stocks, ETFs, and other holdings"
       - url: https://github.com/InvoicePlane/InvoicePlane
+        description: "Application for managing your invoices, clients"
       - url: https://github.com/InvoiceShelf/InvoiceShelf
+        description: "Invoices and expenses for a small business"
       - url: https://github.com/JeromeDevome/GRR
       - url: https://github.com/juspay/hyperswitch
+        description: "Composable payments platform PCI compliant SaaS and Self-host"
       - url: https://github.com/kantorge/yaffa
+        description: "Personal finance, aimed at long-term planning"
       - url: https://github.com/killbill/killbill
       - url: https://github.com/kresusapp/kresus
       - url: https://github.com/l4rm4nd/VoucherVault
+        description: "Django web application to store and manage vouchers, coupons"
       - url: https://github.com/mayswind/ezbookkeeping
+        description: "Personal finance log"
       - url: https://github.com/mybucks-online/app
       - url: https://github.com/nymanjens/facto
       - url: https://github.com/r3-team/r3
       - url: https://github.com/Receipt-Wrangler/receipt-wrangler
       - url: https://github.com/simonwep/ocular
+        description: "Budget tracker"
       - url: https://github.com/SolidInvoice/SolidInvoice
       - url: https://github.com/spiral-project/ihatemoney
       - url: https://github.com/teelur/budget-board
+        description: "App for tracking monthly spending and working towards financial"
       - url: https://github.com/TheAxelander/OpenBudgeteer
+        description: "Budgeting by the bucket method"
       - url: https://github.com/vsys-host/shkeeper.io
+        description: "Cryptocurrency payment processor"
       - url: https://github.com/we-promise/sure
   - name: Network
     repos:
       - url: https://github.com/alexjustesen/speedtest-tracker
+        description: "Speedtest Tracker is a application that monitors"
       - url: https://github.com/beelzebub-labs/beelzebub
+        description: "Honeypot that imitates services and talks to attackers"
       - url: https://github.com/deepspace2/plugnpin
+        description: "Adds Docker containers to Pi-hole and a reverse proxy"
       - url: https://github.com/Gibus21250/Wakupator
+        description: "Automatically starts machines based on incoming traffic"
       - url: https://github.com/gnmyt/myspeed
+        description: "Speed test analysis software that shows your internet speed for up"
       - url: https://github.com/jason5ng32/MyIP
+        description: "Shows your IP address and network details"
       - url: https://github.com/KincaidYang/whois
+        description: "Whois lookup for domains, IP addresses, and ASNs"
       - url: https://github.com/librespeed/speedtest
+        description: "Speed Test for HTML5 and more"
       - url: https://github.com/netalertx/NetAlertX
+        description: "Centralized network visibility and continuous asset discovery"
       - url: https://github.com/openspeedtest/Speed-Test
+        description: "HTML5 speed test you host yourself"
       - url: https://github.com/re-Director/re-director
       - url: https://github.com/seriousm4x/UpSnap
+        description: "Wake on lan web app written with SvelteKit, Go and PocketBase"
       - url: https://github.com/thinkst/opencanary
   - name: Notes
     repos:
       - url: https://github.com/albertasaftei/plumio
+        description: "Markdown notes taking app with live preview, document encryption"
       - url: https://github.com/alextselegidis/plainpad
       - url: https://github.com/blinkospace/blinko
+        description: "Card notes with an AI assistant"
       - url: https://github.com/brufdev/many-notes
       - url: https://github.com/dullage/flatnotes
+        description: "Database-less note taking web app that utilises a flat folder"
       - url: https://github.com/enchant97/note-mark
       - url: https://github.com/hedgedoc/hedgedoc
       - url: https://github.com/jgraph/drawio
       - url: https://github.com/josephernest/writing
       - url: https://github.com/laurent22/joplin
+        description: "Notes app that syncs across your devices"
       - url: https://github.com/livebook-dev/livebook
+        description: "Automate code & data workflows with interactive Elixir"
       - url: https://github.com/overleaf/overleaf
       - url: https://github.com/PhiTux/DailyTxT
       - url: https://github.com/silverbulletmd/silverbullet
+        description: "Malleable knowledge base for you and your team"
       - url: https://github.com/standardnotes/app
+        description: "Notes client with end-to-end encryption"
       - url: https://github.com/standardnotes/server
       - url: https://github.com/Tenebrie/neverkin
       - url: https://github.com/TriliumNext/Trilium
       - url: https://github.com/usememos/memos
+        description: "Notes, captured quickly and kept on your server"
   - name: Office
     repos:
       - url: https://github.com/cryptpad/cryptpad
       - url: https://github.com/ether/etherpad
       - url: https://github.com/gristlabs/grist-core
       - url: https://github.com/ONLYOFFICE/DocumentServer
+        description: "Editors for documents, spreadsheets, and slides"
   - name: Password Managers
     repos:
       - url: https://github.com/aliasvault/aliasvault
+        description: "Password manager with email aliases"
       - url: https://github.com/bitwarden/server
       - url: https://github.com/Bubka/2FAuth
+        description: "Stores TOTP accounts and shows their codes"
       - url: https://github.com/dani-garcia/vaultwarden
+        description: "Unofficial Bitwarden compatible server written in Rust"
       - url: https://github.com/joho1968/POMjs
       - url: https://github.com/nilsteampassnet/TeamPass
+        description: "Password manager for a team"
       - url: https://github.com/passbolt/passbolt_api
+        description: "Password manager for a team"
       - url: https://github.com/SeaweedbrainCY/zero-totp
+        description: "Two-factor codes with zero-knowledge storage"
   - name: Pastebins
     repos:
       - url: https://github.com/algolia/sup3rS3cretMes5age
+        description: "One-time secret messages stored in Vault"
       - url: https://github.com/DarrenOfficial/dpaste
       - url: https://github.com/interaapps/pastefy
       - url: https://github.com/jordan-dalby/ByteStash
@@ -1157,37 +1716,49 @@ categories:
       - url: https://github.com/not-three/main
       - url: https://github.com/orhun/rustypaste
       - url: https://github.com/pglombardo/PasswordPusher
+        description: "One-time links for passwords and files"
       - url: https://github.com/PrivateBin/PrivateBin
+        description: "Pastebin where the server cannot read the text"
       - url: https://github.com/querwurzel/BinPastes
       - url: https://github.com/rhee876527/chiyogami
       - url: https://github.com/thomiceli/opengist
+        description: "Pastebin powered by Git, alternative to Github Gist"
       - url: https://github.com/WardPearce/paaster
+        description: "Pastebin that encrypts text in the browser"
   - name: Planning
     repos:
       - url: https://github.com/apache/ofbiz-framework
+        description: "ERP for orders, inventory, and accounting"
       - url: https://github.com/farmOS/farmOS
       - url: https://github.com/frappe/erpnext
       - url: https://github.com/Kymr10n/orkyo-community
+        description: "Production schedule for a manufacturing team"
       - url: https://github.com/ledgersmb/LedgerSMB
       - url: https://github.com/odoo/odoo
   - name: Plants
     repos:
       - url: https://github.com/danielbrendel/hortusfox-web
+        description: "Shared inventory and care log for plants"
   - name: Polls
     repos:
       - url: https://github.com/aaronpk/Meetable
       - url: https://github.com/ClaperCo/Claper
       - url: https://github.com/clearflask/clearflask
       - url: https://github.com/eventschedule/eventschedule
+        description: "Publishes events and sells tickets"
       - url: https://github.com/evroon/bracket
       - url: https://github.com/formbricks/formbricks
       - url: https://github.com/fsinfuhh/Bitpoll
       - url: https://github.com/getfider/fider
       - url: https://github.com/heyform/heyform
       - url: https://github.com/hitobito/hitobito
+        description: "Membership management for clubs and associations"
       - url: https://github.com/jhpyle/docassemble
+        description: "Guided interviews that produce documents"
       - url: https://github.com/letsrevel/revel-backend
+        description: "Event tickets and memberships for venues"
       - url: https://github.com/LimeSurvey/LimeSurvey
+        description: "LimeSurvey - A, survey platform"
       - url: https://github.com/lowercasename/gathio
       - url: https://github.com/OpnForm/OpnForm
       - url: https://github.com/Wingysam/Christmas-Community
@@ -1201,133 +1772,201 @@ categories:
     repos:
       - url: https://github.com/antoniomika/sish
       - url: https://github.com/bytedance/g3
+        description: "Proxy and load balancer, now in maintenance"
       - url: https://github.com/cshum/imagor
       - url: https://github.com/finos/git-proxy
       - url: https://github.com/imgproxy/imgproxy
+        description: "Resizes and converts images on request"
       - url: https://github.com/nskondratev/socks5-proxy-server
       - url: https://github.com/OutlineFoundation/outline-server
+        description: "Outline Server, developed by Jigsaw"
       - url: https://github.com/tinyproxy/tinyproxy
+        description: "Tinyproxy - a light-weight HTTP/HTTPS proxy daemon for POSIX"
   - name: Radio
     repos:
       - url: https://github.com/magicbug/cloudlog
+        description: "Web-based amateur radio logging application built with PHP and MySQL"
   - name: Recipes
     repos:
       - url: https://github.com/alexbates/Tamari
+        description: "Fully-featured recipe manager web application built using Python"
       - url: https://github.com/cooklang/CookCLI
       - url: https://github.com/jt196/vanilla-cookbook
       - url: https://github.com/karlomikus/bar-assistant
+        description: "Catalog of bottles, recipes, and ingredients at home"
       - url: https://github.com/kassner/whattocook
+        description: "Suggests a recipe from ingredients you have"
       - url: https://github.com/managemeals/manage-meals-web
       - url: https://github.com/mealie-recipes/mealie
+        description: "Recipe manager and meal planner"
       - url: https://github.com/mikebgrep/fork.recipes
       - url: https://github.com/reaper47/recipya
+        description: "Recipe manager for a household"
   - name: Remote Access
     repos:
       - url: https://github.com/apache/guacamole-server
+        description: "Server side of the Guacamole remote desktop gateway"
       - url: https://github.com/butlerx/wetty
+        description: "Terminal in the browser over SSH"
       - url: https://github.com/engity-com/bifroest
+        description: "SSH server and gateway for standard SSH clients: OIDC Device"
       - url: https://github.com/fatedier/frp
+        description: "Exposes a local service through a relay"
       - url: https://github.com/firezone/firezone
       - url: https://github.com/fosrl/pangolin
+        description: "WireGuard access to apps on your network"
       - url: https://github.com/gravitational/teleport
+        description: "Access gateway for SSH, Kubernetes, and apps"
       - url: https://github.com/hectorm/cardea
+        description: "SSH bastion that records sessions"
       - url: https://github.com/juanfont/headscale
+        description: "Implementation of the Tailscale control server"
       - url: https://github.com/netbirdio/netbird
+        description: "WireGuard network with identity-based access"
       - url: https://github.com/nirui/sshwifty
       - url: https://github.com/openziti/ziti
+        description: "Zero-trust network for your services"
       - url: https://github.com/shellhub-io/shellhub
+        description: "SSH access to machines behind NAT"
       - url: https://github.com/Termix-SSH/Termix
       - url: https://github.com/warp-tech/warpgate
+        description: "Bastion for SSH, HTTPS, databases, and remote desktops"
       - url: https://github.com/wg-easy/wg-easy
       - url: https://github.com/Ylianst/MeshCentral
+        description: "Complete web-based remote monitoring and management web site"
   - name: Resumes
     repos:
       - url: https://github.com/reactive-resume/reactive-resume
+        description: "One-of-a-kind resume builder that keeps"
   - name: Search
     repos:
       - url: https://github.com/amgix/amgix-server
       - url: https://github.com/apache/solr
       - url: https://github.com/asciimoo/nogon
       - url: https://github.com/codelibs/fess
+        description: "Enterprise search you install on your server"
       - url: https://github.com/manticoresoftware/manticoresearch
+        description: "Search database for text and vectors"
       - url: https://github.com/meilisearch/MeiliSearch
+        description: "Lightning-fast search engine API bringing AI-powered hybrid"
       - url: https://github.com/meme-search/meme-search
+        description: "Searchable index of a meme image collection"
       - url: https://github.com/neon-mmd/websurfx
+        description: "Metasearch engine that respects privacy"
       - url: https://github.com/opensearch-project/OpenSearch
       - url: https://github.com/searxng/searxng
+        description: "Metasearch that aggregates other search engines"
       - url: https://github.com/typesense/typesense
+        description: "Search engine for text and vectors"
       - url: https://github.com/yacy/yacy_search_server
+        description: "Peer-to-peer web search engine"
   - name: Secrets
     repos:
       - url: https://github.com/Infisical/infisical
+        description: "Stores secrets, certificates, and access policies"
       - url: https://github.com/openbao/openbao
+        description: "Stores and distributes secrets"
   - name: Security
     repos:
       - url: https://github.com/Cisco-Talos/clamav
       - url: https://github.com/crowdsecurity/crowdsec
+        description: "Detects attacks and shares blocklists"
       - url: https://github.com/fail2ban/fail2ban
       - url: https://github.com/mosparo/mosparo
+        description: "It replaces other captcha methods with a and spam protection solution"
       - url: https://github.com/OISF/suricata
+        description: "Network Intrusion Detection System, Intrusion Prevention System"
       - url: https://github.com/smallstep/certificates
+        description: "Certificate authority for automated TLS"
       - url: https://github.com/wazuh/wazuh
+        description: "Detects threats and responds on your hosts"
   - name: Systems
     repos:
       - url: https://github.com/bashrc2/libreserver
       - url: https://github.com/homeserverhq/hshq
       - url: https://github.com/MichaIng/DietPi
       - url: https://github.com/nextcloud/nextcloudpi
+        description: "Nextcloud image for a Raspberry Pi and other boards"
       - url: https://github.com/nodiscc/xsrv
+        description: "Ansible setup for services on your own server"
       - url: https://github.com/openmediavault/openmediavault
+        description: "Network-attached storage based on Debian"
       - url: https://github.com/runtipi/runtipi
+        description: "Installs apps on a home server"
       - url: https://github.com/Start9Labs/start-technologies
+        description: "Operating system for a personal server"
   - name: Tasks
     repos:
       - url: https://github.com/apankrat/nullboard
       - url: https://github.com/AppFlowy-IO/appflowy
+        description: "Workspace for notes, wikis, and projects"
       - url: https://github.com/BaldissaraMatheus/Tasks.md
       - url: https://github.com/chrisvel/tududi
+        description: "Organizes tasks, notes, and projects"
       - url: https://github.com/donetick/donetick
+        description: "Chores and recurring tasks for a household"
       - url: https://github.com/ericerkz/kept
+        description: "Notes in the style of Google Keep"
       - url: https://github.com/ever-co/ever-gauzy
+        description: "Business platform for ERP, CRM, and HR"
       - url: https://github.com/fccview/jotty
+        description: "But alternative for managing your personal, file based, notes"
       - url: https://github.com/go-vikunja/vikunja
       - url: https://github.com/hamsterbase/tasks
+        description: "Task planner that keeps data on your device"
       - url: https://github.com/jeffrpowell/listaway
+        description: "Publishes lists of items for a person or a team"
       - url: https://github.com/Jinjinov/OpenHabitTracker
+        description: "Habit tracker with no account and no ads"
       - url: https://github.com/kanbn/kan
       - url: https://github.com/kanboard/kanboard
       - url: https://github.com/krelltunez/dayGLANCE
       - url: https://github.com/mattermost-community/focalboard
+        description: "Boards for tasks, in the style of Trello"
       - url: https://github.com/maxpozdeev/mytinytodo
       - url: https://github.com/nymanjens/piga
       - url: https://github.com/super-productivity/super-productivity
+        description: "To-do list, time tracker and daily planner"
       - url: https://github.com/TracksApp/tracks
       - url: https://github.com/Voldrix/Tellor
       - url: https://github.com/wekan/wekan
+        description: "FLOSS kanban, built with Meteor"
       - url: https://github.com/will-be-done/will-be-done
+        description: "Weekly task planner that works offline"
   - name: Ticketing
     repos:
       - url: https://github.com/abhinavxd/libredesk
+        description: "Customer support desk in a single binary"
       - url: https://github.com/aranticlabs/bugpin
       - url: https://github.com/bestpractical/rt
       - url: https://github.com/bugzilla/bugzilla
+        description: "Official repository for the Bugzilla bug tracking system"
       - url: https://github.com/chatwoot/chatwoot
+        description: "Customer support inbox and live chat"
       - url: https://github.com/frappe/helpdesk
       - url: https://github.com/freescout-help-desk/freescout
+        description: "Shared inbox and help desk"
       - url: https://github.com/itflow-org/itflow
+        description: "Client, asset, and ticket tracker for an IT shop"
       - url: https://github.com/mantisbt/mantisbt
       - url: https://github.com/RotherOSS/otobo
+        description: "Ticket system for a support desk"
       - url: https://github.com/rustrak/rustrak
+        description: "Error tracker that speaks the Sentry protocol"
       - url: https://github.com/zammad/zammad
   - name: Time Tracking
     repos:
       - url: https://github.com/0pandadev/ziit
       - url: https://github.com/ActivityWatch/activitywatch
+        description: "Best free and automated time tracker"
       - url: https://github.com/almarklein/timetagger
       - url: https://github.com/daya0576/beaverhabits
       - url: https://github.com/drytrix/TimeTracker
+        description: "Time tracking and invoicing for freelancers"
       - url: https://github.com/kimai/kimai
+        description: "Time tracking for teams and freelancers"
       - url: https://github.com/muety/wakapi
+        description: "Backend for coding-time statistics"
       - url: https://github.com/solidtime-io/solidtime
       - url: https://github.com/traggo/server
   - name: Uptime
@@ -1338,33 +1977,49 @@ categories:
       - url: https://github.com/azlux/Simple-URL-Shortener
       - url: https://github.com/shlinkio/shlink
       - url: https://github.com/SinTan1729/chhoto-url
+        description: "Shortens URLs on your own domain"
       - url: https://github.com/sjdonado/bit
+        description: "URL shortener with little tracking"
       - url: https://github.com/thedevs-network/kutt
       - url: https://github.com/YOURLS/YOURLS
+        description: "URL shortener in PHP"
   - name: Utilities
     repos:
       - url: https://github.com/asciinema/asciinema-server
+        description: "Hosts and shares terminal recordings"
       - url: https://github.com/C4illin/ConvertX
       - url: https://github.com/CorentinTh/it-tools
       - url: https://github.com/flyimg/flyimg
+        description: "Resizes and compresses images on request"
       - url: https://github.com/gchq/CyberChef
+        description: "Encodes, decodes, and analyzes data in the browser"
       - url: https://github.com/jasonraimondi/url-to-png
+        description: "Renders a web page to a PNG over HTTP"
       - url: https://github.com/muety/anchr
+        description: "Short tools for small jobs on the web"
       - url: https://github.com/recurser/string-is
+        description: "Small text tools for developers, in the browser"
   - name: Vehicles
     repos:
       - url: https://github.com/hargata/lubelog
+        description: "Vehicle maintenance and fuel log"
       - url: https://github.com/teslamate-org/teslamate
+        description: "Data logger for a Tesla"
   - name: Video Surveillance
     repos:
       - url: https://github.com/AlexxIT/go2rtc
+        description: "Camera streaming server for many protocols"
       - url: https://github.com/blakeblackshear/frigate
       - url: https://github.com/bluecherrydvr/bluecherry-apps
       - url: https://github.com/eduard256/Strix
+        description: "Smart IP camera stream finder"
       - url: https://github.com/motioneye-project/motioneye
       - url: https://github.com/roflcoopter/viseron
+        description: "NVR with detection on your cameras"
       - url: https://github.com/secluso/core
+        description: "Privacy-preserving Raspberry Pi home security camera that uses advanced"
       - url: https://github.com/ZoneMinder/ZoneMinder
+        description: "Video surveillance for cameras"
   - name: Weather
     repos:
       - url: https://github.com/open-meteo/open-meteo
@@ -1373,32 +2028,47 @@ categories:
     repos:
       - url: https://github.com/bunkerity/bunkerweb
       - url: https://github.com/caddyserver/caddy
+        description: "Web server that turns on TLS by default"
       - url: https://github.com/chaitin/SafeLine
+        description: "Web application firewall for sites you host"
       - url: https://github.com/ferronweb/ferron
       - url: https://github.com/linuxserver/docker-swag
+        description: "Nginx reverse proxy with automatic certificates"
       - url: https://github.com/nginx/nginx
       - url: https://github.com/NginxProxyManager/nginx-proxy-manager
+        description: "Web UI for Nginx proxy hosts and certificates"
       - url: https://github.com/pomerium/pomerium
       - url: https://github.com/Safe3/uusec-waf
+        description: "Industry-leading free, AI and semantic technology Web Application"
       - url: https://github.com/static-web-server/static-web-server
+        description: "Web server for static files"
       - url: https://github.com/tobychui/zoraxy
+        description: "Reverse proxy and forwarding tool"
       - url: https://github.com/traefik/traefik
       - url: https://github.com/xyproto/algernon
+        description: "Web server with Lua, Markdown, and HTTP/2"
       - url: https://github.com/yusing/godoxy
+        description: "Reverse proxy and container orchestrator for self-hosters"
   - name: Wikis
     repos:
       - url: https://github.com/django-wiki/django-wiki
+        description: "Wiki application for Django sites"
       - url: https://github.com/docmost/docmost
+        description: "Wiki and documentation for a team"
       - url: https://github.com/documize/community
+        description: "Knowledge base for internal and customer docs"
       - url: https://github.com/dokuwiki/dokuwiki
       - url: https://github.com/jgm/gitit
       - url: https://github.com/leomoon-studios/wiki-go
+        description: "Flat-file wiki in a single Go binary"
       - url: https://github.com/melmothx/amusewiki
       - url: https://github.com/perber/leafwiki
+        description: "Flat-file wiki"
       - url: https://github.com/redimp/otterwiki
       - url: https://github.com/Requarks/wiki
       - url: https://github.com/ryanlelek/Raneto
       - url: https://github.com/TiddlyWiki/TiddlyWiki5
+        description: "Wiki that runs as a single HTML file"
       - url: https://github.com/vincent-peugnet/wcms
       - url: https://github.com/WackoWiki/wackowiki
       - url: https://github.com/xwiki/xwiki-platform
@@ -1407,4 +2077,6 @@ categories:
   - name: Wishlists
     repos:
       - url: https://github.com/aunefyren/poenskelisten
+        description: "Shared wishlists that hide claimed gifts"
       - url: https://github.com/cmintey/wishlist
+        description: "Wishlists you share with friends and family"
