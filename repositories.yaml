@@ -352,6 +352,11 @@ categories:
           - url: https://github.com/strapi/strapi
             description: "Headless CMS with an API for your content"
           - url: https://github.com/thomas4019/expressa
+          - url: https://github.com/ponzu-cms/ponzu
+          - url: https://github.com/webiny/webiny-js
+            description: "Serverless CMS and application framework"
+      - name: Git-based
+        repos:
           - url: https://github.com/decaporg/decap-cms
             description: "Git-based CMS for static sites"
           - url: https://github.com/tinacms/tinacms
@@ -360,9 +365,6 @@ categories:
             description: "Editor for content stored in Git"
           - url: https://github.com/Thinkmill/keystatic
             description: "Git-based CMS with a TypeScript API"
-          - url: https://github.com/ponzu-cms/ponzu
-          - url: https://github.com/webiny/webiny-js
-            description: "Serverless CMS and application framework"
       - name: Flat-file
         repos:
           - url: https://github.com/bludit/bludit
