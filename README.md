@@ -394,7 +394,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) — Free and instant messaging and VoIP chat app built for friends ☆`11,332`
 - [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io) — Chatbot builder you design in the browser ☆`10,697`
 - [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) — Realtime messaging server for application clients ☆`11,073`
-- [screego/server](https://github.com/screego/server) — screen sharing for developers https://screego.net/ ☆`10,766`
+- [screego/server](https://github.com/screego/server) — Low-latency screen sharing over WebRTC ☆`10,766`
 - [mumble-voip/mumble](https://github.com/mumble-voip/mumble) — Low-latency voice chat ☆`8,453`
 - [element-hq/synapse](https://github.com/element-hq/synapse) — Synapse: Matrix homeserver written in Python/Twisted + Rust ☆`4,856`
 - [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret) — Link that shows a secret once, then deletes it ☆`3,004`
@@ -1070,7 +1070,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [Arthi-chaud/Meelo](https://github.com/Arthi-chaud/Meelo) — Self-hosted Music Server. Focused on metadata integration & UI ☆`1,452`
 - [gerbera/gerbera](https://github.com/gerbera/gerbera) — UPnP media server for a home network ☆`1,411`
 - [bhj/KaraokeEternal](https://github.com/bhj/KaraokeEternal) — Open karaoke party system ☆`940`
-- [DDVTECH/mistserver](https://github.com/DDVTECH/mistserver) — The official mistserver source repository - www.mistserver.com ☆`521`
+- [DDVTECH/mistserver](https://github.com/DDVTECH/mistserver) — Streaming media server for live and on-demand video ☆`521`
 - [MacWarrior/clipbucket-v5](https://github.com/MacWarrior/clipbucket-v5) — Open source video hosting with PHP ☆`182`
 - [farfalleflickan/cmyflix](https://github.com/farfalleflickan/cmyflix) — cmyflix, a Netflix clone! ☆`195`
 - [mcgeezy/relaytv](https://github.com/mcgeezy/relaytv) — Media hub for a TV attached to a Linux box ☆`101`
@@ -1349,7 +1349,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [wazuh/wazuh](https://github.com/wazuh/wazuh) — Detects threats and responds on your hosts ☆`18,103`
 - [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) — Detects attacks and shares blocklists ☆`15,949`
 - [smallstep/certificates](https://github.com/smallstep/certificates) — Certificate authority for automated TLS ☆`9,136`
-- [Cisco-Talos/clamav](https://github.com/Cisco-Talos/clamav) — ClamAV - Documentation is here: https://docs.clamav.net ☆`7,811`
+- [Cisco-Talos/clamav](https://github.com/Cisco-Talos/clamav) — Antivirus engine for trojans, viruses, and other malware ☆`7,811`
 - [OISF/suricata](https://github.com/OISF/suricata) — Network Intrusion Detection System, Intrusion Prevention System ☆`6,990`
 - [mosparo/mosparo](https://github.com/mosparo/mosparo) — It replaces other captcha methods with a and spam protection solution ☆`319`
 ## Systems
