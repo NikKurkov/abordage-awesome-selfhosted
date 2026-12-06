@@ -1,6 +1,5 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/abordage/schemas/main/schemas/awesome-repositories/awesome-repositories.schema.json
 $schema: https://raw.githubusercontent.com/abordage/schemas/main/schemas/awesome-repositories/awesome-repositories.schema.json
-
 categories:
   - name: Agriculture
     repos:
@@ -655,21 +654,33 @@ categories:
         description: "Event management for conferences and meetings"
       - url: https://github.com/openSUSE/osem
       - url: https://github.com/pretalx/pretalx
-  - name: CRM
-    repos:
-      - url: https://github.com/cortezaproject/corteza
-      - url: https://github.com/DjangoCRM/django-crm
-        description: "CRM with tasks, email, and analytics"
-      - url: https://github.com/espocrm/espocrm
-      - url: https://github.com/Intermesh/groupoffice
-      - url: https://github.com/krayin/laravel-crm
-        description: "Krayin CRM is Free & CRM Built with Laravel for Customer, Lead"
-      - url: https://github.com/monicahq/monica
-        description: "Personal CRM for relationships and notes"
-      - url: https://github.com/relaticle/relaticle
-        description: "CRM your AI agents can read and update: companies, people"
-      - url: https://github.com/SuiteCRM/SuiteCRM
-      - url: https://github.com/twentyhq/twenty
+  - name: Business
+    subcategories:
+      - name: ERP
+        repos:
+          - url: https://github.com/Dolibarr/dolibarr
+            description: "Dolibarr ERP CRM is a software package to manage your company"
+          - url: https://github.com/apache/ofbiz-framework
+            description: "ERP for orders, inventory, and accounting"
+          - url: https://github.com/frappe/erpnext
+          - url: https://github.com/odoo/odoo
+          - url: https://github.com/ever-co/ever-gauzy
+            description: "Business platform for ERP, CRM, and HR"
+      - name: CRM
+        repos:
+          - url: https://github.com/cortezaproject/corteza
+          - url: https://github.com/DjangoCRM/django-crm
+            description: "CRM with tasks, email, and analytics"
+          - url: https://github.com/espocrm/espocrm
+          - url: https://github.com/Intermesh/groupoffice
+          - url: https://github.com/krayin/laravel-crm
+            description: "Krayin CRM is Free & CRM Built with Laravel for Customer, Lead"
+          - url: https://github.com/monicahq/monica
+            description: "Personal CRM for relationships and notes"
+          - url: https://github.com/relaticle/relaticle
+            description: "CRM your AI agents can read and update: companies, people"
+          - url: https://github.com/SuiteCRM/SuiteCRM
+          - url: https://github.com/twentyhq/twenty
   - name: Dashboards
     repos:
       - url: https://github.com/adinhodovic/compass
@@ -1758,22 +1769,43 @@ categories:
       - url: https://github.com/hakimel/reveal.js
       - url: https://github.com/reactive-resume/reactive-resume
         description: "One-of-a-kind resume builder that keeps"
-  - name: Password Managers
-    repos:
-      - url: https://github.com/aliasvault/aliasvault
-        description: "Password manager with email aliases"
-      - url: https://github.com/bitwarden/server
-      - url: https://github.com/Bubka/2FAuth
-        description: "Stores TOTP accounts and shows their codes"
-      - url: https://github.com/dani-garcia/vaultwarden
-        description: "Unofficial Bitwarden compatible server written in Rust"
-      - url: https://github.com/joho1968/POMjs
-      - url: https://github.com/nilsteampassnet/TeamPass
-        description: "Password manager for a team"
-      - url: https://github.com/passbolt/passbolt_api
-        description: "Password manager for a team"
-      - url: https://github.com/SeaweedbrainCY/zero-totp
-        description: "Two-factor codes with zero-knowledge storage"
+  - name: Credentials
+    subcategories:
+      - name: Password Managers
+        repos:
+          - url: https://github.com/aliasvault/aliasvault
+            description: "Password manager with email aliases"
+          - url: https://github.com/bitwarden/server
+          - url: https://github.com/Bubka/2FAuth
+            description: "Stores TOTP accounts and shows their codes"
+          - url: https://github.com/dani-garcia/vaultwarden
+            description: "Unofficial Bitwarden compatible server written in Rust"
+          - url: https://github.com/joho1968/POMjs
+          - url: https://github.com/nilsteampassnet/TeamPass
+            description: "Password manager for a team"
+          - url: https://github.com/passbolt/passbolt_api
+            description: "Password manager for a team"
+          - url: https://github.com/SeaweedbrainCY/zero-totp
+            description: "Two-factor codes with zero-knowledge storage"
+      - name: Secrets
+        repos:
+          - url: https://github.com/Luzifer/ots
+            description: "One-Time-Secret sharing platform with a symmetric 256bit AES encryption"
+          - url: https://github.com/onetimesecret/onetimesecret
+            description: "Link that shows a secret once, then deletes it"
+          - url: https://github.com/smallwat3r/shhh
+            description: "Share sensitive info without leaving a trace in your chat logs"
+          - url: https://github.com/jhaals/yopass
+          - url: https://github.com/shingrus/1time.io
+            description: "One-time links for secrets and files"
+          - url: https://github.com/algolia/sup3rS3cretMes5age
+            description: "One-time secret messages stored in Vault"
+          - url: https://github.com/pglombardo/PasswordPusher
+            description: "One-time links for passwords and files"
+          - url: https://github.com/Infisical/infisical
+            description: "Stores secrets, certificates, and access policies"
+          - url: https://github.com/openbao/openbao
+            description: "Stores and distributes secrets"
   - name: Pastebins
     repos:
       - url: https://github.com/DarrenOfficial/dpaste
@@ -1792,16 +1824,6 @@ categories:
         description: "Pastebin powered by Git, alternative to Github Gist"
       - url: https://github.com/WardPearce/paaster
         description: "Pastebin that encrypts text in the browser"
-  - name: ERP
-    repos:
-      - url: https://github.com/Dolibarr/dolibarr
-        description: "Dolibarr ERP CRM is a software package to manage your company"
-      - url: https://github.com/apache/ofbiz-framework
-        description: "ERP for orders, inventory, and accounting"
-      - url: https://github.com/frappe/erpnext
-      - url: https://github.com/odoo/odoo
-      - url: https://github.com/ever-co/ever-gauzy
-        description: "Business platform for ERP, CRM, and HR"
   - name: Polls
     subcategories:
       - name: Surveys
@@ -1824,18 +1846,6 @@ categories:
             description: "Event tickets and memberships for venues"
           - url: https://github.com/lowercasename/gathio
           - url: https://github.com/Wingysam/Christmas-Community
-  - name: Proxy
-    repos:
-      - url: https://github.com/FlareSolverr/FlareSolverr
-      - url: https://github.com/antoniomika/sish
-      - url: https://github.com/bytedance/g3
-        description: "Proxy and load balancer, now in maintenance"
-      - url: https://github.com/finos/git-proxy
-      - url: https://github.com/nskondratev/socks5-proxy-server
-      - url: https://github.com/OutlineFoundation/outline-server
-        description: "Outline Server, developed by Jigsaw"
-      - url: https://github.com/tinyproxy/tinyproxy
-        description: "Tinyproxy - a light-weight HTTP/HTTPS proxy daemon for POSIX"
   - name: Radio
     repos:
       - url: https://github.com/wavelog/wavelog
@@ -1920,25 +1930,6 @@ categories:
             description: "Metasearch that aggregates other search engines"
           - url: https://github.com/yacy/yacy_search_server
             description: "Peer-to-peer web search engine"
-  - name: Secrets
-    repos:
-      - url: https://github.com/Luzifer/ots
-        description: "One-Time-Secret sharing platform with a symmetric 256bit AES encryption"
-      - url: https://github.com/onetimesecret/onetimesecret
-        description: "Link that shows a secret once, then deletes it"
-      - url: https://github.com/smallwat3r/shhh
-        description: "Share sensitive info without leaving a trace in your chat logs"
-      - url: https://github.com/jhaals/yopass
-      - url: https://github.com/shingrus/1time.io
-        description: "One-time links for secrets and files"
-      - url: https://github.com/algolia/sup3rS3cretMes5age
-        description: "One-time secret messages stored in Vault"
-      - url: https://github.com/pglombardo/PasswordPusher
-        description: "One-time links for passwords and files"
-      - url: https://github.com/Infisical/infisical
-        description: "Stores secrets, certificates, and access policies"
-      - url: https://github.com/openbao/openbao
-        description: "Stores and distributes secrets"
   - name: Security
     repos:
       - url: https://github.com/TecharoHQ/anubis
@@ -2136,6 +2127,18 @@ categories:
           - url: https://github.com/traefik/traefik
           - url: https://github.com/yusing/godoxy
             description: "Reverse proxy and container orchestrator for self-hosters"
+      - name: Forward Proxies
+        repos:
+          - url: https://github.com/FlareSolverr/FlareSolverr
+          - url: https://github.com/antoniomika/sish
+          - url: https://github.com/bytedance/g3
+            description: "Proxy and load balancer, now in maintenance"
+          - url: https://github.com/finos/git-proxy
+          - url: https://github.com/nskondratev/socks5-proxy-server
+          - url: https://github.com/OutlineFoundation/outline-server
+            description: "Outline Server, developed by Jigsaw"
+          - url: https://github.com/tinyproxy/tinyproxy
+            description: "Tinyproxy - a light-weight HTTP/HTTPS proxy daemon for POSIX"
   - name: Wikis
     repos:
       - url: https://github.com/django-wiki/django-wiki
