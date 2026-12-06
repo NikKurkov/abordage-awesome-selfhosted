@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-selfhosted?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-1,022-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-1,138-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-selfhosted?color=blue)](https://github.com/abordage/awesome-selfhosted/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-10,265,477-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-11,254,624-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-selfhosted)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -109,10 +109,21 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [Remote Access](#remote-access)
 - [Resumes](#resumes)
 - [Search](#search)
+- [Secrets](#secrets)
+- [Security](#security)
+- [Systems](#systems)
 - [Tasks](#tasks)
+- [Ticketing](#ticketing)
 - [Time Tracking](#time-tracking)
+- [Uptime](#uptime)
+- [URL Shorteners](#url-shorteners)
+- [Utilities](#utilities)
+- [Vehicles](#vehicles)
+- [Video Surveillance](#video-surveillance)
+- [Weather](#weather)
 - [Web Servers](#web-servers)
 - [Wikis](#wikis)
+- [Wishlists](#wishlists)
 
 
 ## Agriculture
@@ -127,12 +138,12 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [OpenOlitor/openolitor-server](https://github.com/OpenOlitor/openolitor-server) — Server Backend der OpenOlitor Administrationsplattform ☆`19`
 ## AI
 
-- [ollama/ollama](https://github.com/ollama/ollama) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. ☆`189,162`
+- [ollama/ollama](https://github.com/ollama/ollama) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. ☆`189,307`
 - [langflow-ai/langflow](https://github.com/langflow-ai/langflow) — Langflow is a powerful tool for building and deploying AI-powered agents and workflows. ☆`157,117`
 - [vllm-project/vllm](https://github.com/vllm-project/vllm) — A high-throughput and memory-efficient inference and serving engine for LLMs ☆`98,292`
 - [infiniflow/ragflow](https://github.com/infiniflow/ragflow) — RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. ☆`95,214`
 - [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) — Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ☆`68,949`
-- [mudler/LocalAI](https://github.com/mudler/LocalAI) — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. ☆`50,698`
+- [mudler/LocalAI](https://github.com/mudler/LocalAI) — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. ☆`50,719`
 - [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) — The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone. ☆`47,870`
 - [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) — Vane is an AI-powered answering engine. ☆`38,418`
 - [khoj-ai/khoj](https://github.com/khoj-ai/khoj) — Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free. ☆`38,368`
@@ -332,8 +343,8 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [mailcow/mailcow-dockerized](https://github.com/mailcow/mailcow-dockerized) — mailcow: dockerized - + = ☆`13,913`
 - [Mailu/Mailu](https://github.com/Mailu/Mailu) — Insular email distribution - mail server as Docker images ☆`7,652`
 - [simple-login/app](https://github.com/simple-login/app) — The SimpleLogin back-end and web app ☆`7,186`
-- [foxcpp/maddy](https://github.com/foxcpp/maddy) — Composable all-in-one mail server. ☆`6,146`
-- [mjl-/mox](https://github.com/mjl-/mox) — modern full-featured open source secure mail server for low-maintenance self-hosted email ☆`5,989`
+- [foxcpp/maddy](https://github.com/foxcpp/maddy) — Composable all-in-one mail server. ☆`6,145`
+- [mjl-/mox](https://github.com/mjl-/mox) — modern full-featured open source secure mail server for low-maintenance self-hosted email ☆`5,990`
 - [anonaddy/anonaddy](https://github.com/anonaddy/anonaddy) — Anonymous email forwarding ☆`4,972`
 - [modoboa/modoboa](https://github.com/modoboa/modoboa) — Mail hosting made simple ☆`3,545`
 - [zone-eu/wildduck](https://github.com/zone-eu/wildduck) — Opinionated email server ☆`2,116`
@@ -414,14 +425,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [BelledonneCommunications/flexisip](https://github.com/BelledonneCommunications/flexisip) — Linphone.org mirror for flexisip (git://git.linphone.org/flexisip.git) ☆`195`
 ### Social
 
-- [mastodon/mastodon](https://github.com/mastodon/mastodon) — Your self-hosted, globally interconnected microblogging community ☆`50,676`
+- [mastodon/mastodon](https://github.com/mastodon/mastodon) — Your self-hosted, globally interconnected microblogging community ☆`50,693`
 - [discourse/discourse](https://github.com/discourse/discourse) — A platform for community discussion. Free, open, simple. ☆`48,164`
 - [flarum/flarum](https://github.com/flarum/flarum) — Simple forum software for building great communities. ☆`16,443`
 - [apache/answer](https://github.com/apache/answer) — A Q&A platform software for teams at any scales. Whether it's a community forum, help center, or knowledge management platform, you can always count on Apache Answer. ☆`15,723`
 - [NodeBB/NodeBB](https://github.com/NodeBB/NodeBB) — Node.js based forum software built for the modern web ☆`15,258`
 - [LemmyNet/lemmy](https://github.com/LemmyNet/lemmy) — A decentralised discussion platform for communities. ☆`14,698`
 - [diaspora/diaspora](https://github.com/diaspora/diaspora) — A privacy-aware, distributed, open source social network. ☆`13,647`
-- [misskey-dev/misskey](https://github.com/misskey-dev/misskey) — A completely free and open interplanetary-microblogging platform ☆`11,419`
+- [misskey-dev/misskey](https://github.com/misskey-dev/misskey) — A completely free and open interplanetary-microblogging platform ☆`11,422`
 - [pixelfed/pixelfed](https://github.com/pixelfed/pixelfed) — Photo Sharing. For Everyone. ☆`7,160`
 - [humhub/humhub](https://github.com/humhub/humhub) — HumHub is an Open Source Enterprise Social Network. Easy to install, intuitive to use and extendable with countless freely available modules. ☆`6,796`
 - [umputun/remark42](https://github.com/umputun/remark42) — comment engine ☆`5,659`
@@ -553,7 +564,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [simonw/datasette](https://github.com/simonw/datasette) — An open source multi-tool for exploring and publishing data ☆`11,808`
 - [vrana/adminer](https://github.com/vrana/adminer) — Database management in a single PHP file ☆`7,981`
 - [evidence-dev/evidence](https://github.com/evidence-dev/evidence) — Business intelligence as code: build fast, interactive data visualizations in SQL and markdown ☆`7,173`
-- [baserow/baserow](https://github.com/baserow/baserow) — Build databases, automations, apps & agents with AI — no code. Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative. ☆`6,436`
+- [baserow/baserow](https://github.com/baserow/baserow) — Build databases, automations, apps & agents with AI — no code. Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative. ☆`6,444`
 - [dbeaver/cloudbeaver](https://github.com/dbeaver/cloudbeaver) — Cloud Database Manager ☆`5,260`
 - [mathesar-foundation/mathesar](https://github.com/mathesar-foundation/mathesar) — An intuitive spreadsheet-like interface that lets users of all technical skill levels view, edit, query, and collaborate on Postgres data directly. 100% open source and self hosted, with native Postgres access control. ☆`5,194`
 - [chartbrew/chartbrew](https://github.com/chartbrew/chartbrew) — Open-source reporting platform to build and share live dashboards from APIs, SQL and NoSQL databases, with powerful AI assistant, scheduling, and embeddable charts ☆`4,099`
@@ -570,7 +581,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 ### API
 
-- [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) — Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia ☆`81,040`
+- [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) — Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia ☆`81,051`
 - [Kong/kong](https://github.com/Kong/kong) — The API and AI Gateway ☆`44,455`
 - [hasura/graphql-engine](https://github.com/hasura/graphql-engine) — Blazing fast, instant realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events. ☆`32,122`
 - [comet-ml/opik](https://github.com/comet-ml/opik) — Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards. ☆`23,572`
@@ -627,7 +638,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) — Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP ☆`41,365`
 - [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) — Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API. ☆`41,346`
 - [mnfst/llm-gateway](https://github.com/mnfst/llm-gateway) — Open Source LLM Gateway ☆`7,676`
-- [trailbaseio/trailbase](https://github.com/trailbaseio/trailbase) — An open, sub-millisecond, single-executable Firebase alternative with type-safe APIs, built-in WebAssembly runtime, realtime subscriptions, auth, MCP and admin UI built on Rust, SQLite (PG) & Wasmtime. ☆`5,797`
+- [trailbaseio/trailbase](https://github.com/trailbaseio/trailbase) — An open, sub-millisecond, single-executable Firebase alternative with type-safe APIs, built-in WebAssembly runtime, realtime subscriptions, auth, MCP and admin UI built on Rust, SQLite (PG) & Wasmtime. ☆`5,798`
 - [sqlpage/SQLPage](https://github.com/sqlpage/SQLPage) — Fast SQL-only data application builder. Automatically build a UI on top of SQL queries. ☆`2,589`
 - [saltcorn/saltcorn](https://github.com/saltcorn/saltcorn) — Free and open source no-code application builder ☆`2,099`
 ### Project Management
@@ -679,7 +690,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [eprints/eprints3.4](https://github.com/eprints/eprints3.4) — EPrints 3.4 core and releases ☆`47`
 ### E-books
 
-- [kovidgoyal/calibre](https://github.com/kovidgoyal/calibre) — The official source code repository for the calibre ebook manager ☆`26,621`
+- [kovidgoyal/calibre](https://github.com/kovidgoyal/calibre) — The official source code repository for the calibre ebook manager ☆`26,627`
 - [janeczku/calibre-web](https://github.com/janeczku/calibre-web) — Web app for browsing, reading and downloading eBooks stored in a Calibre database ☆`18,655`
 - [Kareadita/Kavita](https://github.com/Kareadita/Kavita) — Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server and share your reading collection with your friends and family. ☆`12,251`
 - [gotson/komga](https://github.com/gotson/komga) — Media server for comics/mangas/BDs/magazines/eBooks with API, OPDS, Kobo Sync and KOReader Sync support ☆`6,903`
@@ -777,8 +788,8 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [afreidah/s3-orchestrator](https://github.com/afreidah/s3-orchestrator) — Storage orchestration layer presenting many S3/blob providers as a single S3 endpoint, keeping a configurable number of copies across them with read failover, plus optional per-backend byte, request, ingress and egress limits, zstd compression and envelope encryption ☆`87`
 ### Peer-to-Peer
 
-- [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) — qBittorrent BitTorrent client ☆`42,226`
-- [transmission/transmission](https://github.com/transmission/transmission) — Official Transmission BitTorrent client repository ☆`15,521`
+- [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) — qBittorrent BitTorrent client ☆`42,248`
+- [transmission/transmission](https://github.com/transmission/transmission) — Official Transmission BitTorrent client repository ☆`15,523`
 - [bitmagnet-io/bitmagnet](https://github.com/bitmagnet-io/bitmagnet) — A self-hosted BitTorrent indexer, DHT crawler, content classifier and torrent search engine with web UI, GraphQL API and Servarr stack integration. ☆`4,493`
 - [slskd/slskd](https://github.com/slskd/slskd) — A modern client-server application for the Soulseek file sharing network. ☆`4,393`
 - [webtorrent/bittorrent-tracker](https://github.com/webtorrent/bittorrent-tracker) — Simple, robust, BitTorrent tracker (client & server) implementation ☆`1,941`
@@ -1049,8 +1060,8 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [golmenero/ratelog](https://github.com/golmenero/ratelog) — App for user rating of media ☆`21`
 ### Multimedia
 
-- [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) — The Free Software Media System - Server Backend & API ☆`60,068`
-- [xbmc/xbmc](https://github.com/xbmc/xbmc) — Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it's available for Android, BSD, Linux, macOS, iOS, tvOS and Windows. ☆`21,589`
+- [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) — The Free Software Media System - Server Backend & API ☆`60,107`
+- [xbmc/xbmc](https://github.com/xbmc/xbmc) — Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it's available for Android, BSD, Linux, macOS, iOS, tvOS and Windows. ☆`21,592`
 - [bluenviron/mediamtx](https://github.com/bluenviron/mediamtx) — Ready-to-use Media-over-QUIC / SRT / WebRTC / RTSP / RTMP / LL-HLS / MPEG-TS / RTP live media server and media proxy that allows to read, publish, proxy, record and playback real-time video and audio streams. ☆`20,847`
 - [stashapp/stash](https://github.com/stashapp/stash) — An organizer for your porn, written in Go. Documentation: https://docs.stashapp.cc ☆`13,529`
 - [zoriya/Kyoo](https://github.com/zoriya/Kyoo) — A portable and vast media library solution. ☆`2,569`
@@ -1187,12 +1198,12 @@ Free software you run on your own server instead of a hosted service. This aweso
 ## Notes
 
 - [usememos/memos](https://github.com/usememos/memos) — Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share. ☆`64,911`
-- [laurent22/joplin](https://github.com/laurent22/joplin) — Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS. ☆`57,469`
+- [laurent22/joplin](https://github.com/laurent22/joplin) — Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS. ☆`57,483`
 - [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) — Build your personal knowledge base with Trilium Notes ☆`39,315`
 - [blinkospace/blinko](https://github.com/blinkospace/blinko) — An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript . ☆`11,279`
 - [jgraph/drawio](https://github.com/jgraph/drawio) — draw.io is a JavaScript, client-side editor for general diagramming. ☆`9,754`
 - [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) — HedgeDoc - Ideas grow better together ☆`7,538`
-- [standardnotes/app](https://github.com/standardnotes/app) — Think fearlessly with end-to-end encrypted notes and files. For issues, visit https://standardnotes.com/forum or https://standardnotes.com/help. ☆`6,746`
+- [standardnotes/app](https://github.com/standardnotes/app) — Think fearlessly with end-to-end encrypted notes and files. For issues, visit https://standardnotes.com/forum or https://standardnotes.com/help. ☆`6,749`
 - [silverbulletmd/silverbullet](https://github.com/silverbulletmd/silverbullet) — The malleable knowledge base for you and your team. Powered by Markdown and Lua. ☆`6,742`
 - [livebook-dev/livebook](https://github.com/livebook-dev/livebook) — Automate code & data workflows with interactive Elixir notebooks ☆`5,990`
 - [dullage/flatnotes](https://github.com/dullage/flatnotes) — A self-hosted, database-less note taking web app that utilises a flat folder of markdown files for storage. ☆`3,289`
@@ -1275,7 +1286,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [OutlineFoundation/outline-server](https://github.com/OutlineFoundation/outline-server) — Outline Server, developed by Jigsaw. The Outline Server is a proxy server that runs a Shadowsocks instance and provides a REST API for access key management. ☆`6,264`
 - [tinyproxy/tinyproxy](https://github.com/tinyproxy/tinyproxy) — tinyproxy - a light-weight HTTP/HTTPS proxy daemon for POSIX operating systems ☆`6,092`
 - [antoniomika/sish](https://github.com/antoniomika/sish) — HTTP(S)/WS(S)/TCP Tunnels to localhost using only SSH. ☆`4,826`
-- [cshum/imagor](https://github.com/cshum/imagor) — Fast, secure image processing server and Go library, using libvips ☆`4,070`
+- [cshum/imagor](https://github.com/cshum/imagor) — Fast, secure image processing server and Go library, using libvips ☆`4,071`
 - [bytedance/g3](https://github.com/bytedance/g3) — Enterprise-oriented Generic Proxy Solutions. Maintenance mode now, please switch to use [VEY](https://github.com/VEY-OSS/vey) for new development efforts ☆`896`
 - [finos/git-proxy](https://github.com/finos/git-proxy) — Deploy custom push protections and policies on top of Git ☆`273`
 - [nskondratev/socks5-proxy-server](https://github.com/nskondratev/socks5-proxy-server) — SOCKS5 proxy server ☆`143`
@@ -1317,26 +1328,164 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) — A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! ☆`46,396`
 ## Search
 
+- [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) — A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. ☆`60,125`
+- [searxng/searxng](https://github.com/searxng/searxng) — SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled. ☆`40,229`
+- [typesense/typesense](https://github.com/typesense/typesense) — Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences ☆`27,203`
+- [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) — Open source distributed and RESTful search engine. ☆`14,117`
+- [manticoresoftware/manticoresearch](https://github.com/manticoresoftware/manticoresearch) — Open-source search database for full-text, vector, and hybrid search with real-time indexing and SQL. ☆`12,114`
 - [asciimoo/nogon](https://github.com/asciimoo/nogon) — Your own search engine ☆`6,431`
+- [yacy/yacy_search_server](https://github.com/yacy/yacy_search_server) — Distributed Peer-to-Peer Web Search Engine and Intranet Search Appliance ☆`4,116`
 - [apache/solr](https://github.com/apache/solr) — Apache Solr open-source search software ☆`1,714`
+- [neon-mmd/websurfx](https://github.com/neon-mmd/websurfx) — An open source alternative to searx which provides a modern-looking , lightning-fast , privacy respecting , secure meta search engine ☆`1,237`
 - [codelibs/fess](https://github.com/codelibs/fess) — Open-source, self-hosted enterprise & site search server built on OpenSearch. Crawls web / file / DB / cloud sources, 20+ languages, REST API, and AI/RAG & semantic search. Apache-2.0. ☆`1,160`
+- [meme-search/meme-search](https://github.com/meme-search/meme-search) — The open source Meme Search Engine and Finder. Free and built to self-host locally with Python, Ruby, and Docker. ☆`779`
+## Secrets
+
+- [Infisical/infisical](https://github.com/Infisical/infisical) — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. ☆`32,189`
+- [openbao/openbao](https://github.com/openbao/openbao) — OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys. ☆`9,483`
+## Security
+
+- [fail2ban/fail2ban](https://github.com/fail2ban/fail2ban) — Daemon to ban hosts that cause multiple authentication errors ☆`19,186`
+- [wazuh/wazuh](https://github.com/wazuh/wazuh) — Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads. ☆`18,103`
+- [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) — Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs. ☆`15,949`
+- [smallstep/certificates](https://github.com/smallstep/certificates) — A private certificate authority (X.509 & SSH) & ACME server for secure automated certificate management, so you can use TLS everywhere & SSO for SSH. ☆`9,136`
+- [Cisco-Talos/clamav](https://github.com/Cisco-Talos/clamav) — ClamAV - Documentation is here: https://docs.clamav.net ☆`7,811`
+- [OISF/suricata](https://github.com/OISF/suricata) — Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine developed by the OISF and the Suricata community. ☆`6,990`
+- [mosparo/mosparo](https://github.com/mosparo/mosparo) — The modern spam protection. Protects your forms from spam by simply checking the content. Open source, Free to use, Accessible, and Self-Hosted. ☆`319`
+## Systems
+
+- [runtipi/runtipi](https://github.com/runtipi/runtipi) — Runtipi is a homeserver for everyone! One command setup, one click installs for your favorites self-hosted apps. ☆`9,757`
+- [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault) — openmediavault is the next generation network attached storage (NAS) solution based on Debian Linux. Thanks to the modular design of the framework it can be enhanced via plugins. openmediavault is primarily designed to be used in home environments or small home offices. ☆`7,138`
+- [MichaIng/DietPi](https://github.com/MichaIng/DietPi) — Lightweight justice for your single-board computer! ☆`6,497`
+- [nextcloud/nextcloudpi](https://github.com/nextcloud/nextcloudpi) — Build code for NextcloudPi: Raspberry Pi, Odroid, Rock64, curl installer... ☆`2,962`
+- [Start9Labs/start-technologies](https://github.com/Start9Labs/start-technologies) — Monorepo for StartOS, StartWRT, StartTunnel, start-sdk, start-docs, start-cli, start-registry, patch-db, and various shared libraries ☆`2,006`
+- [nodiscc/xsrv](https://github.com/nodiscc/xsrv) — [mirror] Install and manage self-hosted services/applications, on your own server(s) - ansible collection and utilities ☆`414`
+- [homeserverhq/hshq](https://github.com/homeserverhq/hshq) — HomeServer Infrastructure and Integrated Installer ☆`73`
+- [bashrc2/libreserver](https://github.com/bashrc2/libreserver) — Real internet services, not corporate promises ☆`55`
 ## Tasks
 
-- [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) — Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative. ☆`79,982`
+- [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) — Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative. ☆`80,030`
 - [mattermost-community/focalboard](https://github.com/mattermost-community/focalboard) — Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana. ☆`26,580`
-- [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) — A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source. ☆`24,355`
+- [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) — A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source. ☆`24,385`
+- [wekan/wekan](https://github.com/wekan/wekan) — FLOSS kanban, built with Meteor. Official Public Support at GitHub issues only. Official Private Pre-Paid Support at https://wekan.fi/commercial-support/ only. Translation PRs to imports/i18n/data/en.i18n.json, other translations at https://app.transifex.com/wekan/wekan . No telemetry. ☆`21,184`
+- [kanboard/kanboard](https://github.com/kanboard/kanboard) — Kanban project management software ☆`9,999`
+- [ever-co/gauzy](https://github.com/ever-co/gauzy) — Ever Gauzy - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co ☆`8,928`
+- [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) — The task manager you actually own. ☆`6,275`
+- [kanbn/kan](https://github.com/kanbn/kan) — The open source Trello alternative. ☆`6,113`
+- [chrisvel/tududi](https://github.com/chrisvel/tududi) — A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or hosted. ☆`3,603`
+- [donetick/donetick](https://github.com/donetick/donetick) — Donetick an open-source, user-friendly app for managing tasks and chores, featuring customizable options to help you and others stay organized ☆`2,806`
+- [BaldissaraMatheus/Tasks.md](https://github.com/BaldissaraMatheus/Tasks.md) — A self-hosted, Markdown file based task management board ☆`2,226`
+- [fccview/jotty](https://github.com/fccview/jotty) — Lightweight but powerful alternative for managing your personal, file based, notes and checklists. ☆`2,066`
+- [TracksApp/tracks](https://github.com/TracksApp/tracks) — Tracks is a GTD web application, built with Ruby on Rails ☆`1,240`
+- [ericerkz/kept](https://github.com/ericerkz/kept) — Google Keep-style notes for iOS, Android, and self-hosting. Offline-first, with optional sync. ☆`619`
+- [hamsterbase/tasks](https://github.com/hamsterbase/tasks) —  ☆`348`
+- [Jinjinov/OpenHabitTracker](https://github.com/Jinjinov/OpenHabitTracker) — C# .NET 10 Blazor habit tracker application. Works on Web, Windows, Linux, Android, iOS and macOS. ☆`313`
+- [will-be-done/will-be-done](https://github.com/will-be-done/will-be-done) — Local-first task manager with a visual weekly timeline. Works offline, syncs across devices, and self-hosts with one Docker command. Uses SQLite by default, so no external database is needed. ☆`226`
+- [maxpozdeev/mytinytodo](https://github.com/maxpozdeev/mytinytodo) — Your tiny todo list ☆`204`
+- [krelltunez/dayGLANCE](https://github.com/krelltunez/dayGLANCE) — Your day, at a glance ☆`197`
+- [nymanjens/piga](https://github.com/nymanjens/piga) — List editor for power users, backed by a self-hosted server ☆`119`
+- [Voldrix/Tellor](https://github.com/Voldrix/Tellor) — Minimalist single-user kanban todo app. Can import from Trello. (LAMP) ☆`16`
+## Ticketing
+
+- [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) — Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. ☆`41,075`
+- [zammad/zammad](https://github.com/zammad/zammad) — Zammad is a web based open source helpdesk/customer support system. ☆`6,177`
+- [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) — FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative) ☆`4,691`
+- [frappe/helpdesk](https://github.com/frappe/helpdesk) — Modern, Streamlined, Free and Open Source Customer Service Software ☆`3,531`
+- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) — Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. ☆`3,265`
+- [rustrak/rustrak](https://github.com/rustrak/rustrak) — Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL. ☆`2,099`
+- [mantisbt/mantisbt](https://github.com/mantisbt/mantisbt) — Mantis Bug Tracker (MantisBT) ☆`1,814`
+- [bestpractical/rt](https://github.com/bestpractical/rt) — Request Tracker, an enterprise-grade issue tracking system ☆`1,176`
+- [itflow-org/itflow](https://github.com/itflow-org/itflow) — All in One PSA for MSPs, which Unifies client, contact, vendor, asset, license, domain, ssl certificate, password, documentation, file, network and location management with ticketing and billing capabilities, with a client portal on the side. ☆`1,081`
+- [bugzilla/bugzilla](https://github.com/bugzilla/bugzilla) — Official repository for the Bugzilla bug tracking system. Report bugs to https://bugzilla.mozilla.org/enter_bug.cgi?product=Bugzilla&format=__default__ . Main website: ☆`870`
+- [RotherOSS/otobo](https://github.com/RotherOSS/otobo) — OTOBO is one of the most flexible web-based ticketing systems used for Customer Service, Help Desk, IT Service Management. https://otobo.io/ ☆`347`
+- [aranticlabs/bugpin](https://github.com/aranticlabs/bugpin) — Self-hosted, visual bug reporting tool ☆`53`
 ## Time Tracking
 
-- [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) — The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused. ☆`19,954`
+- [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) — The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused. ☆`19,953`
+- [solidtime-io/solidtime](https://github.com/solidtime-io/solidtime) — Modern open-source time-tracking app ☆`9,166`
+- [kimai/kimai](https://github.com/kimai/kimai) — Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more... Web-based multi-user application, available as On-Premise or SaaS version: https://www.kimai.org ☆`5,203`
+- [muety/wakapi](https://github.com/muety/wakapi) — A minimalist, self-hosted WakaTime-compatible backend for coding statistics ☆`4,487`
+- [daya0576/beaverhabits](https://github.com/daya0576/beaverhabits) — A self-hosted habit tracking app without "Goals" ☆`1,869`
+- [almarklein/timetagger](https://github.com/almarklein/timetagger) — Tag your time, get the insight ☆`1,822`
+- [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker) — Self-hosted time tracking & invoicing for freelancers and teams: timers, projects, PDF and Peppol e-invoicing. Open-source Toggl/Clockify alternative. ☆`652`
+- [0PandaDEV/ziit](https://github.com/0PandaDEV/ziit) — The Swiss army knife of code time tracking. ☆`262`
+## Uptime
+
+- [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) — A fancy self-hosted monitoring tool ☆`95,252`
+## URL Shorteners
+
+- [YOURLS/YOURLS](https://github.com/YOURLS/YOURLS) — The 𝘥𝘦 𝘧𝘢𝘤𝘵𝘰 standard, self hosted, powerful and customizable, URL shortener in PHP ☆`12,324`
+- [thedevs-network/kutt](https://github.com/thedevs-network/kutt) — Free Modern URL Shortener. ☆`11,241`
+- [shlinkio/shlink](https://github.com/shlinkio/shlink) — The definitive self-hosted URL shortener ☆`5,460`
+- [SinTan1729/chhoto-url](https://github.com/SinTan1729/chhoto-url) — A simple, blazingly fast, self-hosted URL shortener with no unnecessary features; written in Rust ☆`1,037`
+- [sjdonado/bit](https://github.com/sjdonado/bit) — Fast, lightweight, self-hosted URL shortener service with minimal click tracking ☆`116`
+## Utilities
+
+- [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) — Collection of handy online tools for developers, with great UX. ☆`41,437`
+- [gchq/CyberChef](https://github.com/gchq/CyberChef) — The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis ☆`36,670`
+- [C4illin/ConvertX](https://github.com/C4illin/ConvertX) — Self-hosted online file converter. Supports 1000+ formats ☆`19,829`
+- [asciinema/asciinema-server](https://github.com/asciinema/asciinema-server) — Platform for hosting and sharing terminal session recordings ☆`2,510`
+- [flyimg/flyimg](https://github.com/flyimg/flyimg) — Dockerized application that resizes and crops images on the fly, delivering optimized images in formats such as AVIF, WebP, MozJPEG, or PNG using ImageMagick, with an efficient caching system. ☆`1,232`
+- [muety/anchr](https://github.com/muety/anchr) — Anchr provides you with a toolbox for tiny tasks on the internet, especially bookmark collections ☆`405`
+- [recurser/string-is](https://github.com/recurser/string-is) — An open-source, privacy-friendly online string toolkit for developers. ☆`308`
+- [jasonraimondi/url-to-png](https://github.com/jasonraimondi/url-to-png) — Selfhosted. URL to PNG utility featuring parallel rendering using Playwright for screenshots and with storage caching via Local, S3, or CouchDB ☆`259`
+## Vehicles
+
+- [teslamate-org/teslamate](https://github.com/teslamate-org/teslamate) — A self-hosted data logger for your Tesla [main maintainer=@JakobLichterfeld] ☆`9,361`
+- [hargata/lubelog](https://github.com/hargata/lubelog) — LubeLogger is a web-based vehicle maintenance and fuel mileage tracker ☆`2,999`
+## Video Surveillance
+
+- [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) — NVR with realtime local object detection for IP cameras ☆`38,259`
+- [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) — Ultimate camera streaming application and universal low-latency media gateway ☆`14,817`
+- [ZoneMinder/zoneminder](https://github.com/ZoneMinder/zoneminder) — ZoneMinder is a free, open source Closed-circuit television software application developed for Linux which supports IP, USB and Analog cameras. ☆`6,007`
+- [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) — A web frontend for the motion daemon. ☆`4,741`
+- [roflcoopter/viseron](https://github.com/roflcoopter/viseron) — Self-hosted, local only NVR and AI Computer Vision software. With features such as object detection, motion detection, face recognition and more, it gives you the power to keep an eye on your home, office or any other place you want to monitor. ☆`3,748`
+- [secluso/core](https://github.com/secluso/core) — A privacy-preserving Raspberry Pi home security camera that uses advanced end-to-end encryption. ☆`1,701`
+- [eduard256/Strix](https://github.com/eduard256/Strix) — Smart IP camera stream finder. Tests 102K+ URL patterns in 30 seconds. Supports 67K camera models. Generates ready Frigate/go2rtc configs. ☆`955`
+- [bluecherrydvr/bluecherry-apps](https://github.com/bluecherrydvr/bluecherry-apps) — Bluecherry surveillance system (server application) ☆`276`
+## Weather
+
+- [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) — Free Weather Forecast API for non-commercial use ☆`6,776`
+- [weewx/weewx](https://github.com/weewx/weewx) — WeeWX code repository ☆`1,213`
 ## Web Servers
 
 - [caddyserver/caddy](https://github.com/caddyserver/caddy) — Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS ☆`80,020`
 - [traefik/traefik](https://github.com/traefik/traefik) — The Cloud Native Application Proxy ☆`65,997`
+- [nginx/nginx](https://github.com/nginx/nginx) — The official NGINX Open Source repository. ☆`34,425`
+- [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) — Docker container for managing Nginx proxy hosts with a simple, powerful interface ☆`34,964`
+- [chaitin/SafeLine](https://github.com/chaitin/SafeLine) — SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to protect your web apps from attacks and exploits. ☆`23,547`
+- [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb) — Open-source and cloud-native Web Application Firewall (WAF) ☆`11,366`
+- [tobychui/zoraxy](https://github.com/tobychui/zoraxy) — A general purpose HTTP reverse proxy and forwarding tool. Now written in Go! ☆`5,604`
 - [pomerium/pomerium](https://github.com/pomerium/pomerium) — Pomerium is an identity and context-aware access proxy. ☆`5,129`
+- [yusing/godoxy](https://github.com/yusing/godoxy) — High-performance reverse proxy and container orchestrator for self-hosters ☆`4,202`
+- [linuxserver/docker-swag](https://github.com/linuxserver/docker-swag) — Nginx webserver and reverse proxy with php support and a built-in Certbot (Let's Encrypt) client. It also contains fail2ban for intrusion prevention. ☆`3,769`
 - [xyproto/algernon](https://github.com/xyproto/algernon) — Small self-contained pure-Go web server with Lua, Teal, Markdown, HTTP/2, QUIC, Redis, TypeScript, npm-less React 19, SQLite, and PostgreSQL support ++ ☆`3,030`
+- [static-web-server/static-web-server](https://github.com/static-web-server/static-web-server) — A cross-platform, high-performance and asynchronous web server for static files-serving. ☆`2,432`
+- [ferronweb/ferron](https://github.com/ferronweb/ferron) — A fast, modern web server built for production debugging. ☆`2,247`
+- [Safe3/uusec-waf](https://github.com/Safe3/uusec-waf) — Industry-leading free, high-performance, AI and semantic technology Web Application Firewall and API Security Gateway (WAAP) - UUSEC WAF. ☆`1,724`
 ## Wikis
 
+- [requarks/wiki](https://github.com/requarks/wiki) — Wiki.js | Next Generation Open Source Wiki ☆`29,449`
+- [docmost/docmost](https://github.com/docmost/docmost) — Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion. ☆`22,534`
+- [TiddlyWiki/TiddlyWiki5](https://github.com/TiddlyWiki/TiddlyWiki5) — A self-contained JavaScript wiki for the browser, Node.js, AWS Lambda etc. ☆`8,721`
+- [dokuwiki/dokuwiki](https://github.com/dokuwiki/dokuwiki) — The DokuWiki Open Source Wiki Engine ☆`4,757`
+- [ryanlelek/Raneto](https://github.com/ryanlelek/Raneto) — Markdown powered Knowledgebase Wiki for Node.js ☆`2,906`
 - [documize/community](https://github.com/documize/community) — Modern Confluence alternative designed for internal & external docs, built with Go + EmberJS ☆`2,421`
+- [jgm/gitit](https://github.com/jgm/gitit) — A wiki using HAppS, pandoc, and git ☆`2,282`
+- [zim-desktop-wiki/zim-desktop-wiki](https://github.com/zim-desktop-wiki/zim-desktop-wiki) — Main repository of the zim desktop wiki project ☆`2,207`
+- [django-wiki/django-wiki](https://github.com/django-wiki/django-wiki) — A wiki system with complex functionality for simple integration and a superb interface. Store your knowledge with style: Use django models. ☆`1,945`
+- [redimp/otterwiki](https://github.com/redimp/otterwiki) — A minimalistic wiki powered by python, markdown and git. ☆`1,595`
+- [xwiki/xwiki-platform](https://github.com/xwiki/xwiki-platform) — The XWiki platform ☆`1,344`
+- [perber/leafwiki](https://github.com/perber/leafwiki) — LeafWiki - Self-hosted wiki. Single Go binary, SQLite, Markdown on disk. No external database required. ☆`1,274`
+- [leomoon-studios/wiki-go](https://github.com/leomoon-studios/wiki-go) — A modern, feature-rich, databaseless flat-file wiki platform built with Go. ☆`634`
+- [Zavy86/WikiDocs](https://github.com/Zavy86/WikiDocs) — Just a databaseless markdown flat-file wiki ☆`535`
+- [melmothx/amusewiki](https://github.com/melmothx/amusewiki) — Text::Amuse-based publishing platform ☆`221`
+- [vincent-peugnet/wcms](https://github.com/vincent-peugnet/wcms) — ⧉ light-weight experimental wiki ☆`59`
+- [WackoWiki/wackowiki](https://github.com/WackoWiki/wackowiki) — WackoWiki is a light and handy Wiki-engine. ☆`55`
+## Wishlists
+
+- [cmintey/wishlist](https://github.com/cmintey/wishlist) — Wishlist is a self-hosted wishlist application that you can share with your friends and family. You no longer have to wonder what to get your family for the holidays, simply check their wishlist and claim any available item! ☆`714`
+- [aunefyren/poenskelisten](https://github.com/aunefyren/poenskelisten) — A self-hosted application for sharing wishlists and collaborating on gifts and presents. ☆`219`
 
 
 ---
@@ -1345,7 +1494,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. [ollama/ollama](https://github.com/ollama/ollama) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. ☆`189,162`
+1. [ollama/ollama](https://github.com/ollama/ollama) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. ☆`189,307`
 1. [langflow-ai/langflow](https://github.com/langflow-ai/langflow) — Langflow is a powerful tool for building and deploying AI-powered agents and workflows. ☆`157,117`
 1. [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) — Virtual whiteboard for sketching hand-drawn like diagrams ☆`136,969`
 1. [immich-app/immich](https://github.com/immich-app/immich) — High performance self-hosted photo and video management solution. ☆`120,946`
@@ -1353,14 +1502,15 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. [fatedier/frp](https://github.com/fatedier/frp) — A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. ☆`111,041`
 1. [vllm-project/vllm](https://github.com/vllm-project/vllm) — A high-throughput and memory-efficient inference and serving engine for LLMs ☆`98,292`
 1. [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) — #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere ☆`98,209`
+1. [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) — A fancy self-hosted monitoring tool ☆`95,252`
 1. [infiniflow/ragflow](https://github.com/infiniflow/ragflow) — RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. ☆`95,214`
 1. [home-assistant/core](https://github.com/home-assistant/core) — Open source home automation that puts local control and privacy first. ☆`92,761`
 1. [syncthing/syncthing](https://github.com/syncthing/syncthing) — Open Source Continuous File Synchronization ☆`91,350`
 1. [netdata/netdata](https://github.com/netdata/netdata) — Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations ☆`81,796`
-1. [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) — Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia ☆`81,040`
+1. [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) — Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia ☆`81,051`
 1. [coder/code-server](https://github.com/coder/code-server) — VS Code in the browser ☆`80,035`
+1. [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) — Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative. ☆`80,030`
 1. [caddyserver/caddy](https://github.com/caddyserver/caddy) — Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS ☆`80,020`
-1. [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) — Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative. ☆`79,982`
 1. [grafana/grafana](https://github.com/grafana/grafana) — The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ☆`78,471`
 1. [apache/superset](https://github.com/apache/superset) — Apache Superset is a Data Visualization and Data Exploration Platform ☆`75,808`
 1. [strapi/strapi](https://github.com/strapi/strapi) — Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first. ☆`73,672`
@@ -1375,16 +1525,17 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. [penpot/penpot](https://github.com/penpot/penpot) — Penpot: The open-source design platform for Product teams that need scalable collaboration. ☆`63,206`
 1. [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) — A black hole for Internet advertisements ☆`62,381`
 1. [twentyhq/twenty](https://github.com/twentyhq/twenty) — The open alternative to Salesforce, designed for AI. ☆`61,930`
-1. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) — The Free Software Media System - Server Backend & API ☆`60,068`
+1. [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) — A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. ☆`60,125`
+1. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) — The Free Software Media System - Server Backend & API ☆`60,107`
 1. [go-gitea/gitea](https://github.com/go-gitea/gitea) — Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD ☆`59,494`
 1. [appwrite/appwrite](https://github.com/appwrite/appwrite) — The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more ☆`58,893`
-1. [laurent22/joplin](https://github.com/laurent22/joplin) — Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS. ☆`57,469`
+1. [laurent22/joplin](https://github.com/laurent22/joplin) — Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS. ☆`57,483`
 1. [odoo/odoo](https://github.com/odoo/odoo) — Odoo. Open Source Apps To Grow Your Business. ☆`56,340`
 1. [TryGhost/Ghost](https://github.com/TryGhost/Ghost) — Independent technology for modern publishing, memberships, subscriptions and newsletters. ☆`55,983`
 1. [metabase/metabase](https://github.com/metabase/metabase) — The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data ☆`50,813`
 1. [huginn/huginn](https://github.com/huginn/huginn) — Create agents that monitor and act on your behalf. Your agents are standing by! ☆`50,721`
-1. [mudler/LocalAI](https://github.com/mudler/LocalAI) — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. ☆`50,698`
-1. [mastodon/mastodon](https://github.com/mastodon/mastodon) — Your self-hosted, globally interconnected microblogging community ☆`50,676`
+1. [mudler/LocalAI](https://github.com/mudler/LocalAI) — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. ☆`50,719`
+1. [mastodon/mastodon](https://github.com/mastodon/mastodon) — Your self-hosted, globally interconnected microblogging community ☆`50,693`
 1. [calcom/cal.diy](https://github.com/calcom/cal.diy) — Scheduling infrastructure for absolutely everyone. ☆`50,615`
 1. [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) — A community-supported supercharged document management system: scan, index and archive all your documents ☆`49,004`
 1. [discourse/discourse](https://github.com/discourse/discourse) — A platform for community discussion. Free, open, simple. ☆`48,164`
@@ -1404,16 +1555,19 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) — Self-hosted game stream host for Moonlight. ☆`44,418`
 1. [HeyPuter/puter](https://github.com/HeyPuter/puter) — The Internet Computer! Free, Open-Source, and Self-Hostable. ☆`44,322`
 1. [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) — The ultimate agentic social media scheduling tool ☆`43,156`
-1. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) — qBittorrent BitTorrent client ☆`42,226`
+1. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) — qBittorrent BitTorrent client ☆`42,248`
 1. [frappe/erpnext](https://github.com/frappe/erpnext) — Free and Open Source Enterprise Resource Planning (ERP) ☆`41,908`
+1. [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) — Collection of handy online tools for developers, with great UX. ☆`41,437`
 1. [PostHog/posthog](https://github.com/PostHog/posthog) — PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP. ☆`41,389`
 1. [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) — Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP ☆`41,365`
 1. [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) — Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API. ☆`41,346`
+1. [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) — Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. ☆`41,075`
 1. [umami-software/umami](https://github.com/umami-software/umami) — Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud. ☆`40,613`
 1. [photoprism/photoprism](https://github.com/photoprism/photoprism) — AI-Powered Photos App ☆`40,513`
 1. [halo-dev/halo](https://github.com/halo-dev/halo) — Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。 ☆`40,496`
 1. [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) — Free, simple, and intuitive online database diagram editor and SQL generator. ☆`40,482`
 1. [novuhq/novu](https://github.com/novuhq/novu) — The open-source communication infrastructure for agents and products ☆`40,466`
+1. [searxng/searxng](https://github.com/searxng/searxng) — SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled. ☆`40,229`
 1. [mattermost/mattermost](https://github.com/mattermost/mattermost) — Mattermost is an open source platform for secure collaboration across the entire software development lifecycle.. ☆`39,807`
 1. [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) — Build your personal knowledge base with Trilium Notes ☆`39,315`
 1. [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) — Network-wide ads & trackers blocking DNS server ☆`39,087`
@@ -1424,85 +1578,41 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) — Vane is an AI-powered answering engine. ☆`38,418`
 1. [khoj-ai/khoj](https://github.com/khoj-ai/khoj) — Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free. ☆`38,368`
 1. [langfuse/langfuse](https://github.com/langfuse/langfuse) — Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. ☆`38,262`
+1. [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) — NVR with realtime local object detection for IP cameras ☆`38,259`
 1. [keycloak/keycloak](https://github.com/keycloak/keycloak) — Open Source Identity and Access Management For Modern Applications and Services ☆`38,249`
 1. [nextcloud/server](https://github.com/nextcloud/server) — Nextcloud server, a safe home for all your data ☆`37,734`
 1. [restic/restic](https://github.com/restic/restic) — Fast, secure, efficient backup program ☆`37,729`
 1. [medusajs/medusa](https://github.com/medusajs/medusa) — The world's most flexible commerce platform for agents and developers ☆`37,658`
 1. [rustfs/rustfs](https://github.com/rustfs/rustfs) — RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph. ☆`36,953`
+1. [gchq/CyberChef](https://github.com/gchq/CyberChef) — The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis ☆`36,670`
 1. [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) — SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling. ☆`36,434`
 1. [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) — Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan! ☆`36,248`
 1. [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) — Send push notifications to your phone or desktop using PUT/POST ☆`35,925`
+1. [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) — Docker container for managing Nginx proxy hosts with a simple, powerful interface ☆`34,964`
+1. [nginx/nginx](https://github.com/nginx/nginx) — The official NGINX Open Source repository. ☆`34,425`
 1. [gethomepage/homepage](https://github.com/gethomepage/homepage) — A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations. ☆`33,965`
 1. [lutzroeder/netron](https://github.com/lutzroeder/netron) — Visualizer for neural network, deep learning and machine learning models ☆`33,767`
 1. [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) — Open Source AI Platform - AI Chat with advanced features that works with every LLM ☆`33,688`
 1. [SigNoz/signoz](https://github.com/SigNoz/signoz) — SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps. ☆`32,793`
-1. [hasura/graphql-engine](https://github.com/hasura/graphql-engine) — Blazing fast, instant realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events. ☆`32,122`
-1. [netbirdio/netbird](https://github.com/netbirdio/netbird) — NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard ☆`31,566`
-1. [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) — A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search ☆`31,061`
-1. [ente/ente](https://github.com/ente/ente) — End-to-end encrypted cloud for everything. ☆`30,869`
-1. [actualbudget/actual](https://github.com/actualbudget/actual) — A local-first personal finance app ☆`30,715`
-1. [kestra-io/kestra](https://github.com/kestra-io/kestra) — Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions. ☆`30,468`
-1. [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) — Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application. ☆`30,364`
-1. [Anuken/Mindustry](https://github.com/Anuken/Mindustry) — The automation tower defense RTS ☆`30,057`
-1. [plausible/analytics](https://github.com/plausible/analytics) — Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. ☆`30,027`
 
 
 ---
 
-## 🌱 50 rising
+## 🌱 11 rising
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
-1. [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) — FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative) ☆`4,691`
-1. [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault) — openmediavault is the next generation network attached storage (NAS) solution based on Debian Linux. Thanks to the modular design of the framework it can be enhanced via plugins. openmediavault is primarily designed to be used in home environments or small home offices. ☆`7,138`
-1. [Infisical/infisical](https://github.com/Infisical/infisical) — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. ☆`32,189`
-1. [fccview/jotty](https://github.com/fccview/jotty) — Lightweight but powerful alternative for managing your personal, file based, notes and checklists. ☆`2,066`
-1. [searxng/searxng](https://github.com/searxng/searxng) — SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled. ☆`40,229`
-1. [ever-co/gauzy](https://github.com/ever-co/gauzy) — Ever Gauzy - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co ☆`8,928`
-1. [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker) — Self-hosted time tracking & invoicing for freelancers and teams: timers, projects, PDF and Peppol e-invoicing. Open-source Toggl/Clockify alternative. ☆`652`
-1. [OISF/suricata](https://github.com/OISF/suricata) — Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine developed by the OISF and the Suricata community. ☆`6,990`
-1. [chrisvel/tududi](https://github.com/chrisvel/tududi) — A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or hosted. ☆`3,603`
-1. [itflow-org/itflow](https://github.com/itflow-org/itflow) — All in One PSA for MSPs, which Unifies client, contact, vendor, asset, license, domain, ssl certificate, password, documentation, file, network and location management with ticketing and billing capabilities, with a client portal on the side. ☆`1,081`
-1. [krelltunez/dayGLANCE](https://github.com/krelltunez/dayGLANCE) — Your day, at a glance ☆`197`
-1. [frappe/helpdesk](https://github.com/frappe/helpdesk) — Modern, Streamlined, Free and Open Source Customer Service Software ☆`3,531`
 1. [inertlabs/platform](https://github.com/inertlabs/platform) — Django backend for Helium - Student Planner ☆`12`
-1. [MichaIng/DietPi](https://github.com/MichaIng/DietPi) — Lightweight justice for your single-board computer! ☆`6,497`
-1. [Start9Labs/start-technologies](https://github.com/Start9Labs/start-technologies) — Monorepo for StartOS, StartWRT, StartTunnel, start-sdk, start-docs, start-cli, start-registry, patch-db, and various shared libraries ☆`2,006`
 1. [CellarBoss/cellarboss](https://github.com/CellarBoss/cellarboss) — Your open source wine cellar inventory manager ☆`9`
-1. [wekan/wekan](https://github.com/wekan/wekan) — FLOSS kanban, built with Meteor. Official Public Support at GitHub issues only. Official Private Pre-Paid Support at https://wekan.fi/commercial-support/ only. Translation PRs to imports/i18n/data/en.i18n.json, other translations at https://app.transifex.com/wekan/wekan . No telemetry. ☆`21,184`
-1. [runtipi/runtipi](https://github.com/runtipi/runtipi) — Runtipi is a homeserver for everyone! One command setup, one click installs for your favorites self-hosted apps. ☆`9,757`
-1. [wazuh/wazuh](https://github.com/wazuh/wazuh) — Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads. ☆`18,103`
-1. [aranticlabs/bugpin](https://github.com/aranticlabs/bugpin) — Self-hosted, visual bug reporting tool ☆`53`
-1. [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) — The task manager you actually own. ☆`6,275`
-1. [maxpozdeev/mytinytodo](https://github.com/maxpozdeev/mytinytodo) — Your tiny todo list ☆`204`
-1. [zammad/zammad](https://github.com/zammad/zammad) — Zammad is a web based open source helpdesk/customer support system. ☆`6,177`
-1. [rustrak/rustrak](https://github.com/rustrak/rustrak) — Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL. ☆`2,099`
-1. [kanbn/kan](https://github.com/kanbn/kan) — The open source Trello alternative. ☆`6,113`
-1. [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) — Open source distributed and RESTful search engine. ☆`14,117`
 1. [javalikescript/lha](https://github.com/javalikescript/lha) — light home automation application ☆`13`
-1. [kimai/kimai](https://github.com/kimai/kimai) — Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more... Web-based multi-user application, available as On-Premise or SaaS version: https://www.kimai.org ☆`5,203`
 1. [sE2EEnd/sE2EEnd](https://github.com/sE2EEnd/sE2EEnd) — File transfer solution with end-to-end encryption. ☆`12`
 1. [Kymr10n/orkyo-community](https://github.com/Kymr10n/orkyo-community) — Self-hosted production scheduling for manufacturing teams — one plan for the machines, people, and tools that run your jobs. Open-source (AGPL-3.0) community edition of Orkyo. ☆`5`
-1. [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) — Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs. ☆`15,949`
-1. [bestpractical/rt](https://github.com/bestpractical/rt) — Request Tracker, an enterprise-grade issue tracking system ☆`1,176`
-1. [kanboard/kanboard](https://github.com/kanboard/kanboard) — Kanban project management software ☆`9,999`
-1. [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) — Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. ☆`41,075`
-1. [smallstep/certificates](https://github.com/smallstep/certificates) — A private certificate authority (X.509 & SSH) & ACME server for secure automated certificate management, so you can use TLS everywhere & SSO for SSH. ☆`9,136`
-1. [openbao/openbao](https://github.com/openbao/openbao) — OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys. ☆`9,483`
-1. [will-be-done/will-be-done](https://github.com/will-be-done/will-be-done) — Local-first task manager with a visual weekly timeline. Works offline, syncs across devices, and self-hosts with one Docker command. Uses SQLite by default, so no external database is needed. ☆`226`
-1. [RotherOSS/otobo](https://github.com/RotherOSS/otobo) — OTOBO is one of the most flexible web-based ticketing systems used for Customer Service, Help Desk, IT Service Management. https://otobo.io/ ☆`347`
-1. [bashrc2/libreserver](https://github.com/bashrc2/libreserver) — Real internet services, not corporate promises ☆`55`
-1. [nymanjens/piga](https://github.com/nymanjens/piga) — List editor for power users, backed by a self-hosted server ☆`119`
-1. [daya0576/beaverhabits](https://github.com/daya0576/beaverhabits) — A self-hosted habit tracking app without "Goals" ☆`1,869`
-1. [mantisbt/mantisbt](https://github.com/mantisbt/mantisbt) — Mantis Bug Tracker (MantisBT) ☆`1,814`
-1. [ericerkz/kept](https://github.com/ericerkz/kept) — Google Keep-style notes for iOS, Android, and self-hosting. Offline-first, with optional sync. ☆`619`
-1. [fail2ban/fail2ban](https://github.com/fail2ban/fail2ban) — Daemon to ban hosts that cause multiple authentication errors ☆`19,186`
-1. [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) — A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. ☆`60,125`
-1. [manticoresoftware/manticoresearch](https://github.com/manticoresoftware/manticoresearch) — Open-source search database for full-text, vector, and hybrid search with real-time indexing and SQL. ☆`12,114`
-1. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) — Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. ☆`3,265`
-1. [0PandaDEV/ziit](https://github.com/0PandaDEV/ziit) — The Swiss army knife of code time tracking. ☆`262`
-1. [donetick/donetick](https://github.com/donetick/donetick) — Donetick an open-source, user-friendly app for managing tasks and chores, featuring customizable options to help you and others stay organized ☆`2,806`
-1. [yacy/yacy_search_server](https://github.com/yacy/yacy_search_server) — Distributed Peer-to-Peer Web Search Engine and Intranet Search Appliance ☆`4,116`
+1. [jeffrpowell/listaway](https://github.com/jeffrpowell/listaway) ☆`11`
+1. [onloc-app/onloc-api](https://github.com/onloc-app/onloc-api) — API for Onloc. Manages all of your precious location data. ☆`11`
+1. [jesusnoseq/request-inbox](https://github.com/jesusnoseq/request-inbox) — The simplest way to test your APIs and webhooks ☆`6`
+1. [datannur/datannur](https://github.com/datannur/datannur) — Open-source, local-first data catalog that runs from static files ☆`4`
+1. [amgix/amgix-server](https://github.com/amgix/amgix-server) — Amgix (a-MAG-ix) is a modular distributed hybrid search system ☆`12`
+1. [WeSpeakEnglish/polluSensWeb](https://github.com/WeSpeakEnglish/polluSensWeb) — Connect your UART/I2C/1-Wire sensor directly in the browser! ☆`14`
 
 
 
