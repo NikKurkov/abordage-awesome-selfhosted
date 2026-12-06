@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-selfhosted?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-1,138-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-1,152-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-selfhosted?color=blue)](https://github.com/abordage/awesome-selfhosted/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-11,254,624-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-11,351,746-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-selfhosted)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -344,15 +344,24 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [halo-dev/halo](https://github.com/halo-dev/halo) — Site builder for blogs, docs, and shops ☆`40,496`
 - [WordPress/WordPress](https://github.com/WordPress/WordPress) — Content management system for websites and blogs ☆`21,574`
 - [wagtail/wagtail](https://github.com/wagtail/wagtail) — Content management system on Django ☆`20,794`
+- [emdash-cms/emdash](https://github.com/emdash-cms/emdash) — EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress ☆`14,740`
+- [django-cms/django-cms](https://github.com/django-cms/django-cms) — The easy-to-use and developer-friendly enterprise CMS powered by Django ☆`10,684`
+- [OrchardCMS/OrchardCore](https://github.com/OrchardCMS/OrchardCore) — Orchard Core is an open-source modular and multi-tenant application framework built with ASP.NET Core, and a content management system (CMS) built on top of that framework. ☆`8,235`
 - [joomla/joomla-cms](https://github.com/joomla/joomla-cms) — Home of the Joomla! Content Management System ☆`5,174`
 - [umbraco/Umbraco-CMS](https://github.com/umbraco/Umbraco-CMS) — .NET content management system for websites ☆`5,293`
+- [stephenmcd/mezzanine](https://github.com/stephenmcd/mezzanine) — CMS framework for Django ☆`4,812`
 - [apostrophecms/apostrophe](https://github.com/apostrophecms/apostrophe) — Content management framework for Node.js ☆`4,680`
+- [drupal/drupal](https://github.com/drupal/drupal) — Verbatim mirror of the git.drupal.org repository for Drupal core. Please see the https://github.com/drupal/drupal#contributing. PRs are not accepted on GitHub. ☆`4,305`
 - [pimcore/pimcore](https://github.com/pimcore/pimcore) — Product data, assets, and web content ☆`3,893`
+- [liferay/liferay-portal](https://github.com/liferay/liferay-portal) —  ☆`2,268`
 - [publify/publify](https://github.com/publify/publify) — A self hosted Web publishing platform on Rails. ☆`1,850`
 - [wintercms/winter](https://github.com/wintercms/winter) — CMS on the Laravel framework ☆`1,522`
 - [modxcms/revolution](https://github.com/modxcms/revolution) — MODX Revolution - Content Management Framework ☆`1,415`
+- [sulu/sulu](https://github.com/sulu/sulu) — Core framework that implements the functionality of the Sulu content management system ☆`1,360`
 - [givanz/Vvveb](https://github.com/givanz/Vvveb) — CMS for websites, blogs, and shops ☆`1,333`
 - [TYPO3/typo3](https://github.com/TYPO3/typo3) — Content management system in PHP ☆`1,226`
+- [forkcms/forkcms](https://github.com/forkcms/forkcms) — Fork is an easy to use open source CMS using Symfony Components. ☆`1,173`
+- [processwire/processwire](https://github.com/processwire/processwire) — ProcessWire 3.x is a friendly and powerful open source CMS with a strong API. ☆`1,163`
 - [backdrop/backdrop](https://github.com/backdrop/backdrop) — Backdrop core code repository. ☆`1,054`
 - [concretecms/concretecms](https://github.com/concretecms/concretecms) — Official repository for Concrete CMS development ☆`855`
 - [textpattern/textpattern](https://github.com/textpattern/textpattern) — Content management system ☆`884`
@@ -366,8 +375,13 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - [strapi/strapi](https://github.com/strapi/strapi) — Headless CMS with an API for your content ☆`73,672`
 - [payloadcms/payload](https://github.com/payloadcms/payload) — Fullstack Next.js framework, giving you instant backend ☆`46,146`
+- [decaporg/decap-cms](https://github.com/decaporg/decap-cms) — A Git-based CMS for static site generators (formerly Netlify CMS) ☆`19,510`
+- [tinacms/tinacms](https://github.com/tinacms/tinacms) — TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo ☆`13,901`
 - [keystonejs/keystone](https://github.com/keystonejs/keystone) — Headless CMS for Node.js, with a GraphQL API ☆`9,999`
+- [webiny/webiny-js](https://github.com/webiny/webiny-js) — Open-source, self-hosted CMS platform on AWS serverless (Lambda, DynamoDB, S3). TypeScript framework with multi-tenancy, lifecycle hooks, GraphQL API, and AI-assisted development via MCP server. Built for developers at large organizations. ☆`8,061`
+- [hunvreus/pagescms](https://github.com/hunvreus/pagescms) — Give your team an editor for the content and media you already have in Git. No API, no migration, no integration. Every save is a commit. ☆`4,360`
 - [Squidex/squidex](https://github.com/Squidex/squidex) — Headless CMS and Content Managment Hub ☆`2,518`
+- [Thinkmill/keystatic](https://github.com/Thinkmill/keystatic) — First class CMS experience, TypeScript API, Markdown & YAML/JSON based, no DB ☆`2,550`
 - [Cockpit-HQ/Cockpit](https://github.com/Cockpit-HQ/Cockpit) — Cockpit Core - Content Platform ☆`765`
 - [thomas4019/expressa](https://github.com/thomas4019/expressa) — API creation middleware with an admin interface ☆`451`
 ### Flat-file
