@@ -95,7 +95,7 @@ The daily README regeneration is committed as `chore: update README`.
 - **Active projects**: Repository should be actively maintained
 - **Quality**: High-quality, useful projects
 - **Relevant**: Must fit the theme of the awesome list
-- **Open source**: The license must be an open-source license. Source-available and sustainable-use licenses are not accepted
+- **Open source**: The project is open source, and the code is in a public GitHub repository
 
 ### Quality Standards
 

@@ -26,6 +26,9 @@ categories:
   - name: Password Managers
     repos:
       - url: https://github.com/dani-garcia/vaultwarden
+  - name: PDF
+    repos:
+      - url: https://github.com/Stirling-Tools/Stirling-PDF
   - name: Photos
     repos:
       - url: https://github.com/immich-app/immich
