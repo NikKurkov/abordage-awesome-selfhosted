@@ -447,6 +447,7 @@ categories:
           - url: https://github.com/SAMA-Communications/sama-server
             description: "SAMA - but Advanced Messaging Alternative chat server"
           - url: https://github.com/screego/server
+            description: "Low-latency screen sharing over WebRTC"
           - url: https://github.com/simplex-chat/simplex-chat
             description: "SimpleX - the first messaging network operating without"
           - url: https://github.com/smallwat3r/shhh
@@ -1442,6 +1443,7 @@ categories:
           - url: https://github.com/bluenviron/mediamtx
             description: "Live media server for RTSP, RTMP, and WebRTC"
           - url: https://github.com/DDVTECH/mistserver
+            description: "Streaming media server for live and on-demand video"
           - url: https://github.com/farfalleflickan/cmyflix
           - url: https://github.com/gerbera/gerbera
             description: "UPnP media server for a home network"
@@ -1869,6 +1871,7 @@ categories:
   - name: Security
     repos:
       - url: https://github.com/Cisco-Talos/clamav
+        description: "Antivirus engine for trojans, viruses, and other malware"
       - url: https://github.com/crowdsecurity/crowdsec
         description: "Detects attacks and shares blocklists"
       - url: https://github.com/fail2ban/fail2ban
