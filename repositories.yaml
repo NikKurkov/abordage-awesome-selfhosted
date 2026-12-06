@@ -29,6 +29,6 @@ categories:
   - name: Photos
     repos:
       - url: https://github.com/immich-app/immich
-  - name: Status Pages
+  - name: Uptime
     repos:
       - url: https://github.com/louislam/uptime-kuma
