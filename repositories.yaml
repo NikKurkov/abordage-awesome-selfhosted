@@ -2,20 +2,6 @@
 $schema: https://raw.githubusercontent.com/abordage/schemas/main/schemas/awesome-repositories/awesome-repositories.schema.json
 
 categories:
-  - name: AI
-    repos:
-      - url: https://github.com/agenta-ai/agenta
-      - url: https://github.com/av/harbor
-      - url: https://github.com/defilantech/LLMKube
-      - url: https://github.com/ItzCrazyKns/Vane
-      - url: https://github.com/khoj-ai/khoj
-      - url: https://github.com/LearningCircuit/local-deep-research
-      - url: https://github.com/LibreChat-AI/LibreChat
-      - url: https://github.com/Mintplex-Labs/anything-llm
-      - url: https://github.com/mudler/LocalAI
-      - url: https://github.com/ollama/ollama
-      - url: https://github.com/onyx-dot-app/onyx
-      - url: https://github.com/pablocaeg/sloptotal
   - name: Agriculture
     repos:
       - url: https://github.com/csa-admin-org/csa-admin
@@ -26,6 +12,23 @@ categories:
       - url: https://github.com/openfoodfoundation/openfoodnetwork
       - url: https://github.com/OpenOlitor/openolitor-server
       - url: https://github.com/teikei/teikei
+  - name: AI
+    repos:
+      - url: https://github.com/agenta-ai/agenta
+      - url: https://github.com/av/harbor
+      - url: https://github.com/defilantech/LLMKube
+      - url: https://github.com/infiniflow/ragflow
+      - url: https://github.com/ItzCrazyKns/Vane
+      - url: https://github.com/khoj-ai/khoj
+      - url: https://github.com/langflow-ai/langflow
+      - url: https://github.com/LearningCircuit/local-deep-research
+      - url: https://github.com/LibreChat-AI/LibreChat
+      - url: https://github.com/Mintplex-Labs/anything-llm
+      - url: https://github.com/mudler/LocalAI
+      - url: https://github.com/ollama/ollama
+      - url: https://github.com/onyx-dot-app/onyx
+      - url: https://github.com/pablocaeg/sloptotal
+      - url: https://github.com/vllm-project/vllm
   - name: Analytics
     repos:
       - url: https://github.com/allinurl/goaccess
@@ -55,17 +58,25 @@ categories:
       - url: https://github.com/Swetrix/selfhosting
       - url: https://github.com/taleshape-com/shaper
       - url: https://github.com/umami-software/umami
+      - url: https://github.com/usefathom/fathom
+      - url: https://github.com/usertour/usertour
   - name: App Platforms
     repos:
+      - url: https://github.com/caprover/caprover
       - url: https://github.com/coollabsio/coolify
+      - url: https://github.com/Dokploy/dokploy
       - url: https://github.com/GhostWriters/DockSTARTer
       - url: https://github.com/Higangssh/homebutler
       - url: https://github.com/ibizaman/selfhostblocks
       - url: https://github.com/karimz1/imgcompress
+      - url: https://github.com/louislam/dockge
       - url: https://github.com/m1k1o/neko
       - url: https://github.com/majodev/google-webfonts-helper
       - url: https://github.com/mother-of-all-self-hosting/mash-playbook
+      - url: https://github.com/parse-community/parse-server
+      - url: https://github.com/portainer/portainer
       - url: https://github.com/sandstorm-io/sandstorm
+      - url: https://github.com/supabase/supabase
       - url: https://github.com/syncloud/platform
       - url: https://github.com/teleclimber/Dropserver
       - url: https://github.com/websoft9/websoft9
@@ -95,6 +106,7 @@ categories:
       - url: https://github.com/Cybrarist/Discount-Bandit
       - url: https://github.com/dagucloud/dagu
       - url: https://github.com/dgtlmoon/changedetection.io
+      - url: https://github.com/dmunozv04/iSponsorBlockTV
       - url: https://github.com/fccview/cronmaster
       - url: https://github.com/flohoss/gocron
       - url: https://github.com/healthchecks/healthchecks
@@ -108,10 +120,18 @@ categories:
       - url: https://github.com/orangecoding/fredy
       - url: https://github.com/ovh/utask
       - url: https://github.com/pyload/pyload
+      - url: https://github.com/semaphoreui/semaphore
       - url: https://github.com/sergree/matchering
       - url: https://github.com/StackStorm/st2
       - url: https://github.com/TheNickOfTime/handbrake-web
       - url: https://github.com/TheWicklowWolf/BookBounty
+      - url: https://github.com/windmill-labs/windmill
+  - name: Backup
+    repos:
+      - url: https://github.com/duplicati/duplicati
+      - url: https://github.com/garethgeorge/backrest
+      - url: https://github.com/kopia/kopia
+      - url: https://github.com/restic/restic
   - name: Blogging
     repos:
       - url: https://github.com/antville/antville
@@ -152,17 +172,10 @@ categories:
       - url: https://github.com/shaarli/Shaarli
       - url: https://github.com/sissbruecker/linkding
       - url: https://github.com/yourselfhosted/slash
-  - name: CRM
+  - name: Books
     repos:
-      - url: https://github.com/cortezaproject/corteza
-      - url: https://github.com/DjangoCRM/django-crm
-      - url: https://github.com/Dolibarr/dolibarr
-      - url: https://github.com/espocrm/espocrm
-      - url: https://github.com/Intermesh/groupoffice
-      - url: https://github.com/krayin/laravel-crm
-      - url: https://github.com/relaticle/relaticle
-      - url: https://github.com/SuiteCRM/SuiteCRM
-      - url: https://github.com/twentyhq/twenty
+      - url: https://github.com/bayang/jelu
+      - url: https://github.com/booklore-app/booklore
   - name: Calendar
     repos:
       - url: https://github.com/intri-in/manage-my-damn-life-nextjs
@@ -172,6 +185,9 @@ categories:
       - url: https://github.com/sabre-io/Baikal
       - url: https://github.com/sabre-io/dav
       - url: https://github.com/tchapi/davis
+  - name: Collections
+    repos:
+      - url: https://github.com/benjaminjonard/koillection
   - name: Commerce
     repos:
       - url: https://github.com/aimeos/aimeos
@@ -185,6 +201,7 @@ categories:
       - url: https://github.com/opensourcepos/opensourcepos
       - url: https://github.com/PrestaShop/PrestaShop
       - url: https://github.com/pretix/pretix
+      - url: https://github.com/revive-adserver/revive-adserver
       - url: https://github.com/saleor/saleor
       - url: https://github.com/shopware/shopware
       - url: https://github.com/shurco/mycart
@@ -245,6 +262,7 @@ categories:
           - url: https://github.com/sympa-community/sympa
       - name: Messaging
         repos:
+          - url: https://github.com/42wim/matterbridge
           - url: https://github.com/anycable/anycable
           - url: https://github.com/balzack/databag
           - url: https://github.com/baptisteArno/typebot.io
@@ -262,6 +280,7 @@ categories:
           - url: https://github.com/lovasoa/whitebophir
           - url: https://github.com/Luzifer/ots
           - url: https://github.com/matrix-construct/tuwunel
+          - url: https://github.com/mattermost/mattermost
           - url: https://github.com/mumble-voip/mumble
           - url: https://github.com/notifo-io/notifo
           - url: https://github.com/novuhq/novu
@@ -366,6 +385,7 @@ categories:
       - url: https://github.com/CouchCMS/CouchCMS
       - url: https://github.com/danpros/htmly
       - url: https://github.com/elabftw/elabftw
+      - url: https://github.com/getgrav/grav
       - url: https://github.com/givanz/Vvveb
       - url: https://github.com/joomla/joomla-cms
       - url: https://github.com/keystonejs/keystone
@@ -391,14 +411,18 @@ categories:
       - url: https://github.com/wintercms/winter
       - url: https://github.com/WonderCMS/wondercms
       - url: https://github.com/WordPress/WordPress
-  - name: DNS
+  - name: CRM
     repos:
-      - url: https://github.com/0xERR0R/blocky
-      - url: https://github.com/AdguardTeam/AdGuardHome
-      - url: https://github.com/pi-hole/pi-hole
-      - url: https://github.com/razvandimescu/numa
-      - url: https://github.com/tanrax/maza-ad-blocking
-      - url: https://github.com/TechnitiumSoftware/DnsServer
+      - url: https://github.com/cortezaproject/corteza
+      - url: https://github.com/DjangoCRM/django-crm
+      - url: https://github.com/Dolibarr/dolibarr
+      - url: https://github.com/espocrm/espocrm
+      - url: https://github.com/Intermesh/groupoffice
+      - url: https://github.com/krayin/laravel-crm
+      - url: https://github.com/monicahq/monica
+      - url: https://github.com/relaticle/relaticle
+      - url: https://github.com/SuiteCRM/SuiteCRM
+      - url: https://github.com/twentyhq/twenty
   - name: Dashboards
     repos:
       - url: https://github.com/adinhodovic/compass
@@ -422,6 +446,7 @@ categories:
       - url: https://github.com/Yooooomi/your_spotify
   - name: Databases
     repos:
+      - url: https://github.com/baserow/baserow
       - url: https://github.com/bytebase/bytebase
       - url: https://github.com/chartbrew/chartbrew
       - url: https://github.com/chartdb/chartdb
@@ -436,7 +461,13 @@ categories:
       - url: https://github.com/securitybunker/databunker
       - url: https://github.com/simonw/datasette
       - url: https://github.com/stackrender/stackrender
+      - url: https://github.com/teableio/teable
+      - url: https://github.com/tigerbeetle/tigerbeetle
       - url: https://github.com/vrana/adminer
+  - name: Design
+    repos:
+      - url: https://github.com/excalidraw/excalidraw
+      - url: https://github.com/penpot/penpot
   - name: Development
     subcategories:
       - name: API
@@ -454,6 +485,11 @@ categories:
           - url: https://github.com/luraproject/lura
           - url: https://github.com/svix/svix-webhooks
           - url: https://github.com/TykTechnologies/tyk
+      - name: CI
+        repos:
+          - url: https://github.com/concourse/concourse
+          - url: https://github.com/harness/harness
+          - url: https://github.com/woodpecker-ci/woodpecker
       - name: Editors
         repos:
           - url: https://github.com/Atheos/Atheos
@@ -463,6 +499,7 @@ categories:
           - url: https://github.com/eclipse-che/che
           - url: https://github.com/gethopp/hopp
           - url: https://github.com/judge0/judge0
+          - url: https://github.com/jupyterhub/jupyterhub
           - url: https://github.com/jupyterlab/jupyterlab
           - url: https://github.com/langfuse/langfuse
           - url: https://github.com/live-codes/livecodes
@@ -477,6 +514,7 @@ categories:
           - url: https://github.com/posthog/posthog
           - url: https://github.com/Ryware/nona-config
           - url: https://github.com/thomaspoignant/go-feature-flag
+          - url: https://github.com/Unleash/unleash
       - name: Localization
         repos:
           - url: https://github.com/ever-co/ever-traduora
@@ -524,6 +562,14 @@ categories:
           - url: https://github.com/bencherdev/bencher
           - url: https://github.com/jesusnoseq/request-inbox
           - url: https://github.com/tarampampam/webhook-tester
+  - name: DNS
+    repos:
+      - url: https://github.com/0xERR0R/blocky
+      - url: https://github.com/AdguardTeam/AdGuardHome
+      - url: https://github.com/pi-hole/pi-hole
+      - url: https://github.com/razvandimescu/numa
+      - url: https://github.com/tanrax/maza-ad-blocking
+      - url: https://github.com/TechnitiumSoftware/DnsServer
   - name: Documents
     subcategories:
       - name: Digital Libraries
@@ -571,6 +617,9 @@ categories:
           - url: https://github.com/simpledms/simpledms
           - url: https://github.com/snapotter-hq/SnapOtter
           - url: https://github.com/Stirling-Tools/Stirling-PDF
+  - name: Domains
+    repos:
+      - url: https://github.com/lissy93/domain-locker
   - name: Feed Readers
     repos:
       - url: https://github.com/0x2E/fusion
@@ -626,8 +675,11 @@ categories:
       - name: Object Storage
         repos:
           - url: https://github.com/afreidah/s3-orchestrator
+          - url: https://github.com/ceph/ceph
+          - url: https://github.com/gluster/glusterfs
           - url: https://github.com/goharbor/harbor
           - url: https://github.com/project-zot/zot
+          - url: https://github.com/rustfs/rustfs
           - url: https://github.com/scality/cloudserver
           - url: https://github.com/seaweedfs/seaweedfs
       - name: Peer-to-Peer
@@ -644,6 +696,7 @@ categories:
           - url: https://github.com/bcpierce00/unison
           - url: https://github.com/Kinto/kinto
           - url: https://github.com/Peergos/Peergos
+          - url: https://github.com/Sathvik-Rao/ClipCascade
           - url: https://github.com/syncthing/syncthing
       - name: Upload
         repos:
@@ -753,8 +806,10 @@ categories:
       - url: https://github.com/FlowFuse/flowfuse
       - url: https://github.com/GladysAssistant/Gladys
       - url: https://github.com/home-assistant/core
+      - url: https://github.com/homebridge/homebridge
       - url: https://github.com/ioBroker/ioBroker
       - url: https://github.com/javalikescript/lha
+      - url: https://github.com/Koenkk/zigbee2mqtt
       - url: https://github.com/node-red/node-red
       - url: https://github.com/openhab/openhab-core
       - url: https://github.com/openremote/core
@@ -762,11 +817,20 @@ categories:
       - url: https://github.com/thingsboard/thingsboard
       - url: https://github.com/WebThingsIO/gateway
       - url: https://github.com/WeSpeakEnglish/polluSensWeb
+      - url: https://github.com/zwave-js/zwave-js-ui
   - name: Human Resources
     repos:
       - url: https://github.com/Admidio/admidio
       - url: https://github.com/frappe/hrms
       - url: https://github.com/minthcm/minthcm
+  - name: Identity
+    repos:
+      - url: https://github.com/authelia/authelia
+      - url: https://github.com/goauthentik/authentik
+      - url: https://github.com/kanidm/kanidm
+      - url: https://github.com/keycloak/keycloak
+      - url: https://github.com/lldap/lldap
+      - url: https://github.com/zitadel/zitadel
   - name: Inventory
     repos:
       - url: https://github.com/CellarBoss/cellarboss
@@ -782,15 +846,22 @@ categories:
     repos:
       - url: https://github.com/alephdata/aleph
       - url: https://github.com/b310-digital/teammapper
+      - url: https://github.com/BookStackApp/BookStack
+      - url: https://github.com/docat-org/docat
       - url: https://github.com/gamosoft/NoteDiscovery
       - url: https://github.com/marmotdata/marmot
       - url: https://github.com/michaelstaake/LibreKB
       - url: https://github.com/ontola/atomic-server
       - url: https://github.com/siyuan-note/siyuan
       - url: https://github.com/suitenumerique/docs
+  - name: Language
+    repos:
+      - url: https://github.com/languagetool-org/languagetool
+      - url: https://github.com/LibreTranslate/LibreTranslate
   - name: Learning
     repos:
       - url: https://github.com/chamilo/chamilo-lms
+      - url: https://github.com/DOMjudge/domjudge
       - url: https://github.com/GibbonEdu/core
       - url: https://github.com/gunet/openeclass
       - url: https://github.com/ILIAS-eLearning/ILIAS
@@ -851,6 +922,7 @@ categories:
           - url: https://github.com/madiele/vod2pod-rss
           - url: https://github.com/moode-player/moode
           - url: https://github.com/mopidy/mopidy
+          - url: https://github.com/music-assistant/server
           - url: https://github.com/MusicPlayerDaemon/MPD
           - url: https://github.com/navidrome/navidrome
           - url: https://github.com/richardr1126/openreader
@@ -865,27 +937,34 @@ categories:
           - url: https://github.com/DialmasterOrg/Youtarr
           - url: https://github.com/EgalitarianMonkey/hometube
           - url: https://github.com/emlopezr/trackwatch
+          - url: https://github.com/FlareSolverr/FlareSolverr
           - url: https://github.com/franklioxygen/MyTube
           - url: https://github.com/golmenero/ratelog
           - url: https://github.com/henriquesebastiao/downtify
           - url: https://github.com/hyeonsangjeon/youtube-dl-nas
+          - url: https://github.com/imputnet/cobalt
+          - url: https://github.com/Jackett/Jackett
           - url: https://github.com/kennethsible/mkvpriority
           - url: https://github.com/kieraneglin/pinchflat
           - url: https://github.com/lardbit/nefarious
           - url: https://github.com/Lidarr/Lidarr
           - url: https://github.com/lingarr-translate/lingarr
           - url: https://github.com/meeb/tubesync
+          - url: https://github.com/morpheus65535/bazarr
           - url: https://github.com/nbr23/youtube-dl-server
           - url: https://github.com/neosy/elengrab
           - url: https://github.com/Ombi-app/Ombi
+          - url: https://github.com/Prowlarr/Prowlarr
           - url: https://github.com/pymedusa/Medusa
           - url: https://github.com/Radarr/Radarr
           - url: https://github.com/Reaparr/Reaparr
           - url: https://github.com/rfsbraz/deleterr
+          - url: https://github.com/sabnzbd/sabnzbd
           - url: https://github.com/SamTV12345/PodFetch
           - url: https://github.com/sbondCo/Watcharr
           - url: https://github.com/seerr-team/seerr
           - url: https://github.com/Sonarr/Sonarr
+          - url: https://github.com/Tautulli/Tautulli
           - url: https://github.com/TheWicklowWolf/ChannelTube
           - url: https://github.com/TheWicklowWolf/LidaTube
           - url: https://github.com/TheWicklowWolf/Lidify
@@ -902,6 +981,7 @@ categories:
           - url: https://github.com/MacWarrior/clipbucket-v5
           - url: https://github.com/MayaPosch/NymphCast
           - url: https://github.com/mcgeezy/relaytv
+          - url: https://github.com/MediaBrowser/Emby
           - url: https://github.com/pikvm/ustreamer
           - url: https://github.com/stashapp/stash
           - url: https://github.com/xbmc/xbmc
@@ -945,11 +1025,35 @@ categories:
           - url: https://github.com/TecharoHQ/anubis
           - url: https://github.com/transmute-app/transmute
           - url: https://github.com/tubearchivist/tubearchivist
+  - name: Metrics
+    repos:
+      - url: https://github.com/amir20/dozzle
+      - url: https://github.com/Cacti/cacti
+      - url: https://github.com/Checkmk/checkmk
+      - url: https://github.com/google/cadvisor
+      - url: https://github.com/grafana/grafana
+      - url: https://github.com/grafana/loki
+      - url: https://github.com/henrygd/beszel
+      - url: https://github.com/Icinga/icinga2
+      - url: https://github.com/influxdata/telegraf
+      - url: https://github.com/jaegertracing/jaeger
+      - url: https://github.com/librenms/librenms
+      - url: https://github.com/NagiosEnterprises/nagioscore
+      - url: https://github.com/netdata/netdata
+      - url: https://github.com/openobserve/openobserve
+      - url: https://github.com/prometheus/prometheus
+      - url: https://github.com/SigNoz/signoz
+      - url: https://github.com/VictoriaMetrics/VictoriaMetrics
+      - url: https://github.com/zabbix/zabbix
   - name: Miscellaneous
     repos:
+      - url: https://github.com/leepeuker/movary
       - url: https://github.com/liketrek/TREK
+      - url: https://github.com/operational-co/operational.co
+      - url: https://github.com/pbogre/jetlog
       - url: https://github.com/rohitkumbhar/surmai
       - url: https://github.com/sassanix/Warracker
+      - url: https://github.com/svdC1/mirumoji
   - name: Money
     repos:
       - url: https://github.com/actualbudget/actual
@@ -998,8 +1102,10 @@ categories:
       - url: https://github.com/gnmyt/myspeed
       - url: https://github.com/jason5ng32/MyIP
       - url: https://github.com/KincaidYang/whois
+      - url: https://github.com/librespeed/speedtest
       - url: https://github.com/netalertx/NetAlertX
       - url: https://github.com/openspeedtest/Speed-Test
+      - url: https://github.com/re-Director/re-director
       - url: https://github.com/seriousm4x/UpSnap
       - url: https://github.com/thinkst/opencanary
   - name: Notes
@@ -1019,6 +1125,7 @@ categories:
       - url: https://github.com/PhiTux/DailyTxT
       - url: https://github.com/silverbulletmd/silverbullet
       - url: https://github.com/standardnotes/app
+      - url: https://github.com/standardnotes/server
       - url: https://github.com/Tenebrie/neverkin
       - url: https://github.com/TriliumNext/Trilium
       - url: https://github.com/usememos/memos
@@ -1032,10 +1139,12 @@ categories:
     repos:
       - url: https://github.com/aliasvault/aliasvault
       - url: https://github.com/bitwarden/server
+      - url: https://github.com/Bubka/2FAuth
       - url: https://github.com/dani-garcia/vaultwarden
       - url: https://github.com/joho1968/POMjs
       - url: https://github.com/nilsteampassnet/TeamPass
       - url: https://github.com/passbolt/passbolt_api
+      - url: https://github.com/SeaweedbrainCY/zero-totp
   - name: Pastebins
     repos:
       - url: https://github.com/algolia/sup3rS3cretMes5age
@@ -1061,6 +1170,9 @@ categories:
       - url: https://github.com/Kymr10n/orkyo-community
       - url: https://github.com/ledgersmb/LedgerSMB
       - url: https://github.com/odoo/odoo
+  - name: Plants
+    repos:
+      - url: https://github.com/danielbrendel/hortusfox-web
   - name: Polls
     repos:
       - url: https://github.com/aaronpk/Meetable
@@ -1079,6 +1191,12 @@ categories:
       - url: https://github.com/lowercasename/gathio
       - url: https://github.com/OpnForm/OpnForm
       - url: https://github.com/Wingysam/Christmas-Community
+  - name: Presentations
+    repos:
+      - url: https://github.com/hakimel/reveal.js
+  - name: Printing
+    repos:
+      - url: https://github.com/OpenPrinting/cups
   - name: Proxy
     repos:
       - url: https://github.com/antoniomika/sish
@@ -1089,6 +1207,9 @@ categories:
       - url: https://github.com/nskondratev/socks5-proxy-server
       - url: https://github.com/OutlineFoundation/outline-server
       - url: https://github.com/tinyproxy/tinyproxy
+  - name: Radio
+    repos:
+      - url: https://github.com/magicbug/cloudlog
   - name: Recipes
     repos:
       - url: https://github.com/alexbates/Tamari
@@ -1103,15 +1224,25 @@ categories:
   - name: Remote Access
     repos:
       - url: https://github.com/apache/guacamole-server
+      - url: https://github.com/butlerx/wetty
       - url: https://github.com/engity-com/bifroest
+      - url: https://github.com/fatedier/frp
       - url: https://github.com/firezone/firezone
       - url: https://github.com/fosrl/pangolin
+      - url: https://github.com/gravitational/teleport
       - url: https://github.com/hectorm/cardea
+      - url: https://github.com/juanfont/headscale
+      - url: https://github.com/netbirdio/netbird
       - url: https://github.com/nirui/sshwifty
+      - url: https://github.com/openziti/ziti
       - url: https://github.com/shellhub-io/shellhub
       - url: https://github.com/Termix-SSH/Termix
       - url: https://github.com/warp-tech/warpgate
+      - url: https://github.com/wg-easy/wg-easy
       - url: https://github.com/Ylianst/MeshCentral
+  - name: Resumes
+    repos:
+      - url: https://github.com/reactive-resume/reactive-resume
   - name: Search
     repos:
       - url: https://github.com/amgix/amgix-server
@@ -1126,6 +1257,19 @@ categories:
       - url: https://github.com/searxng/searxng
       - url: https://github.com/typesense/typesense
       - url: https://github.com/yacy/yacy_search_server
+  - name: Secrets
+    repos:
+      - url: https://github.com/Infisical/infisical
+      - url: https://github.com/openbao/openbao
+  - name: Security
+    repos:
+      - url: https://github.com/Cisco-Talos/clamav
+      - url: https://github.com/crowdsecurity/crowdsec
+      - url: https://github.com/fail2ban/fail2ban
+      - url: https://github.com/mosparo/mosparo
+      - url: https://github.com/OISF/suricata
+      - url: https://github.com/smallstep/certificates
+      - url: https://github.com/wazuh/wazuh
   - name: Systems
     repos:
       - url: https://github.com/bashrc2/libreserver
@@ -1153,6 +1297,7 @@ categories:
       - url: https://github.com/kanbn/kan
       - url: https://github.com/kanboard/kanboard
       - url: https://github.com/krelltunez/dayGLANCE
+      - url: https://github.com/mattermost-community/focalboard
       - url: https://github.com/maxpozdeev/mytinytodo
       - url: https://github.com/nymanjens/piga
       - url: https://github.com/super-productivity/super-productivity
@@ -1166,6 +1311,7 @@ categories:
       - url: https://github.com/aranticlabs/bugpin
       - url: https://github.com/bestpractical/rt
       - url: https://github.com/bugzilla/bugzilla
+      - url: https://github.com/chatwoot/chatwoot
       - url: https://github.com/frappe/helpdesk
       - url: https://github.com/freescout-help-desk/freescout
       - url: https://github.com/itflow-org/itflow
@@ -1184,6 +1330,9 @@ categories:
       - url: https://github.com/muety/wakapi
       - url: https://github.com/solidtime-io/solidtime
       - url: https://github.com/traggo/server
+  - name: Uptime
+    repos:
+      - url: https://github.com/louislam/uptime-kuma
   - name: URL Shorteners
     repos:
       - url: https://github.com/azlux/Simple-URL-Shortener
@@ -1192,11 +1341,23 @@ categories:
       - url: https://github.com/sjdonado/bit
       - url: https://github.com/thedevs-network/kutt
       - url: https://github.com/YOURLS/YOURLS
-  - name: Uptime
+  - name: Utilities
     repos:
-      - url: https://github.com/louislam/uptime-kuma
+      - url: https://github.com/asciinema/asciinema-server
+      - url: https://github.com/C4illin/ConvertX
+      - url: https://github.com/CorentinTh/it-tools
+      - url: https://github.com/flyimg/flyimg
+      - url: https://github.com/gchq/CyberChef
+      - url: https://github.com/jasonraimondi/url-to-png
+      - url: https://github.com/muety/anchr
+      - url: https://github.com/recurser/string-is
+  - name: Vehicles
+    repos:
+      - url: https://github.com/hargata/lubelog
+      - url: https://github.com/teslamate-org/teslamate
   - name: Video Surveillance
     repos:
+      - url: https://github.com/AlexxIT/go2rtc
       - url: https://github.com/blakeblackshear/frigate
       - url: https://github.com/bluecherrydvr/bluecherry-apps
       - url: https://github.com/eduard256/Strix
@@ -1204,6 +1365,10 @@ categories:
       - url: https://github.com/roflcoopter/viseron
       - url: https://github.com/secluso/core
       - url: https://github.com/ZoneMinder/ZoneMinder
+  - name: Weather
+    repos:
+      - url: https://github.com/open-meteo/open-meteo
+      - url: https://github.com/weewx/weewx
   - name: Web Servers
     repos:
       - url: https://github.com/bunkerity/bunkerweb
@@ -1239,3 +1404,7 @@ categories:
       - url: https://github.com/xwiki/xwiki-platform
       - url: https://github.com/Zavy86/WikiDocs
       - url: https://github.com/zim-desktop-wiki/zim-desktop-wiki
+  - name: Wishlists
+    repos:
+      - url: https://github.com/aunefyren/poenskelisten
+      - url: https://github.com/cmintey/wishlist
