@@ -34,6 +34,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [CMS](#cms)
   - [Sites](#sites)
   - [Headless](#headless)
+  - [Git-based](#git-based)
   - [Flat-file](#flat-file)
 - [Commerce](#commerce)
 - [Communication](#communication)
@@ -375,15 +376,17 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - [strapi/strapi](https://github.com/strapi/strapi) — Headless CMS with an API for your content ☆`73,672`
 - [payloadcms/payload](https://github.com/payloadcms/payload) — Fullstack Next.js framework, giving you instant backend ☆`46,146`
-- [decaporg/decap-cms](https://github.com/decaporg/decap-cms) — Git-based CMS for static sites ☆`19,510`
-- [tinacms/tinacms](https://github.com/tinacms/tinacms) — Git-based CMS with visual editing ☆`13,901`
 - [keystonejs/keystone](https://github.com/keystonejs/keystone) — Headless CMS for Node.js, with a GraphQL API ☆`9,999`
 - [webiny/webiny-js](https://github.com/webiny/webiny-js) — Serverless CMS and application framework ☆`8,061`
-- [hunvreus/pagescms](https://github.com/hunvreus/pagescms) — Editor for content stored in Git ☆`4,360`
 - [Squidex/squidex](https://github.com/Squidex/squidex) — Headless CMS and Content Managment Hub ☆`2,518`
-- [Thinkmill/keystatic](https://github.com/Thinkmill/keystatic) — Git-based CMS with a TypeScript API ☆`2,550`
 - [Cockpit-HQ/Cockpit](https://github.com/Cockpit-HQ/Cockpit) — Cockpit Core - Content Platform ☆`765`
 - [thomas4019/expressa](https://github.com/thomas4019/expressa) — API creation middleware with an admin interface ☆`451`
+### Git-based
+
+- [decaporg/decap-cms](https://github.com/decaporg/decap-cms) — Git-based CMS for static sites ☆`19,510`
+- [tinacms/tinacms](https://github.com/tinacms/tinacms) — Git-based CMS with visual editing ☆`13,901`
+- [hunvreus/pagescms](https://github.com/hunvreus/pagescms) — Editor for content stored in Git ☆`4,360`
+- [Thinkmill/keystatic](https://github.com/Thinkmill/keystatic) — Git-based CMS with a TypeScript API ☆`2,550`
 ### Flat-file
 
 - [getgrav/grav](https://github.com/getgrav/grav) — Flat-file CMS ☆`15,742`
