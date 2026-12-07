@@ -545,6 +545,7 @@ categories:
       - url: https://github.com/bagisto/bagisto
         description: "E-commerce and marketplace platform on Laravel"
       - url: https://github.com/coreshop/CoreShop
+        description: "Online store built on Pimcore"
       - url: https://github.com/evershopcommerce/evershop
         description: "TypeScript store with GraphQL and React"
       - url: https://github.com/gp247-official/s-cart
@@ -556,7 +557,7 @@ categories:
       - url: https://github.com/opencart/opencart
         description: "Online store"
       - url: https://github.com/opensourcepos/opensourcepos
-        description: "Point of Sale is a web based point of sale application"
+        description: "Web point of sale for a shop counter"
       - url: https://github.com/PrestaShop/PrestaShop
         description: "Online store for merchants and customers"
       - url: https://github.com/revive-adserver/revive-adserver
@@ -566,7 +567,7 @@ categories:
       - url: https://github.com/shopware/shopware
         description: "Online store for merchants"
       - url: https://github.com/shurco/mycart
-        description: "MyCart - shopping cart in 1 file with card and cryptocurrency payment"
+        description: "Shopping cart in one file, with a built-in database"
       - url: https://github.com/solidusio/solidus
         description: "E-commerce framework on Rails"
       - url: https://github.com/spree/spree
@@ -589,30 +590,38 @@ categories:
         repos:
           - url: https://github.com/anonaddy/anonaddy
           - url: https://github.com/debops/debops
+            description: "Ansible roles for Debian and Ubuntu hosts"
           - url: https://github.com/docker-mailserver/docker-mailserver
             description: "Mail server in Docker, configured by files"
           - url: https://github.com/foxcpp/maddy
+            description: "All-in-one mail server with SMTP and IMAP"
           - url: https://github.com/iredmail/iRedMail
             description: "Mail server for Linux and BSD"
           - url: https://github.com/mail-in-a-box/mailinabox
             description: "Mail server and webmail for one domain"
           - url: https://github.com/mailcow/mailcow-dockerized
+            description: "Mail server packaged for Docker"
           - url: https://github.com/Mailu/Mailu
+            description: "Mail server as a set of Docker images"
           - url: https://github.com/mjl-/mox
-            description: "Mail server aimed at small, quiet deployments"
+            description: "Low-maintenance mail server for your own domains"
           - url: https://github.com/modoboa/modoboa
+            description: "Mail hosting platform with an admin panel"
           - url: https://github.com/postalserver/postal
             description: "Mail delivery for websites, on your servers"
           - url: https://github.com/simple-login/app
+            description: "Email aliases that hide your real address"
           - url: https://github.com/stalwartlabs/stalwart
             description: "Mail and collaboration server"
           - url: https://github.com/zone-eu/wildduck
+            description: "Scalable IMAP and POP3 mail server"
           - url: https://github.com/dovecot/core
           - url: https://github.com/mguessan/davmail
-            description: "DavMail POP/IMAP/SMTP/CalDAV/CardDAV/LDAP Exchange and Office 365"
+            description: "Lets any mail client talk to Exchange and Office 365"
           - url: https://github.com/Billionmail/BillionMail
             description: "Mail server with newsletters"
           - url: https://github.com/Jinnrry/PMail
+            description: "Personal mail server in a single file"
           - url: https://github.com/deeztek/Hermes-Secure-Email-Gateway
             description: "Mail server and secure gateway"
           - url: https://github.com/chenyuwebwawa/OpenMail
@@ -629,23 +638,30 @@ categories:
       - name: IRC Servers
         repos:
           - url: https://github.com/ergochat/ergo
+            description: "IRC server in Go, with accounts and history"
           - url: https://github.com/inspircd/inspircd
             description: "Internet Relay Chat (IRCv3) server for UNIX-like and Windows"
           - url: https://github.com/ngircd/ngircd
+            description: "IRC server for small or private networks"
           - url: https://github.com/robustirc/robustirc
-            description: "RobustIRC - an IRC network without netsplits, implemented in Go"
+            description: "IRC network that stays up without netsplits"
           - url: https://github.com/unrealircd/unrealircd
             description: "IRC server for chat networks"
           - url: https://github.com/solanum-ircd/solanum
+            description: "Scalable IRCv3 server, used with services"
           - url: https://github.com/ircd-hybrid/ircd-hybrid
+            description: "IRC server for POSIX systems"
       - name: IRC Clients
         repos:
           - url: https://github.com/glowing-bear/glowing-bear
           - url: https://github.com/kiwiirc/kiwiirc
           - url: https://github.com/quassel/quassel
           - url: https://github.com/thelounge/thelounge
+            description: "Web IRC client designed for your own server"
           - url: https://github.com/weechat/weechat
+            description: "Modular chat client, with IRC as one plugin"
           - url: https://github.com/znc/znc
+            description: "IRC bouncer that keeps your connection"
           - url: https://github.com/amiantos/lurker
             description: "IRC bouncer and client"
       - name: Mail Transfer
@@ -653,8 +669,9 @@ categories:
           - url: https://github.com/corecode/dma
             description: "Small mail transfer agent for home and office"
           - url: https://github.com/haraka/Haraka
+            description: "SMTP server in Node.js, built from plugins"
           - url: https://github.com/OpenSMTPD/OpenSMTPD
-            description: "This is official OpenSMTPD Portable repository"
+            description: "Server for the SMTP mail protocol"
       - name: Mailing Lists
         repos:
           - url: https://github.com/dittofeed/dittofeed
