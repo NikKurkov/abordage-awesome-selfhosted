@@ -233,14 +233,17 @@ categories:
       - url: https://github.com/ArchiveBox/ArchiveBox
         description: "Saves web pages and their assets"
       - url: https://github.com/archivesspace/archivesspace
+        description: "Manages archives, manuscripts, and digital objects"
       - url: https://github.com/wabarc/wayback
         description: "Saves pages to web archives and plays them back"
       - url: https://github.com/webrecorder/browsertrix-crawler
         description: "Crawls sites into browser archives"
       - url: https://github.com/Ray-D-Song/web-archive
+        description: "Saves pages as HTML files on Cloudflare Workers"
       - url: https://github.com/hamsterbase/hamsterbase
+        description: "Saves and reads web pages, with encrypted sync"
       - url: https://github.com/Own-Data-Privateer/hoardy-web
-        description: "Archives pages you have visited"
+        description: "Captures pages in the background as you browse"
   - name: Automation
     repos:
       - url: https://github.com/activepieces/activepieces
@@ -248,8 +251,9 @@ categories:
       - url: https://github.com/apache/airflow
         description: "Schedules and monitors data pipelines"
       - url: https://github.com/automatisch/automatisch
-        description: "Business automation tool that lets you connect different"
+        description: "Connects services such as Slack into workflows"
       - url: https://github.com/cvhariharan/flowctl
+        description: "Lets people run approved workflows from one binary"
       - url: https://github.com/dagucloud/dagu
         description: "Workflow runner for scripts, SSH, and containers"
       - url: https://github.com/dgtlmoon/changedetection.io
@@ -257,11 +261,11 @@ categories:
       - url: https://github.com/fccview/cronmaster
         description: "Web UI for cron jobs, with live logs"
       - url: https://github.com/flohoss/gocron
-        description: "Task scheduler built with Go and Vue.js that allows users to specify"
+        description: "Runs YAML jobs on a cron schedule, with a web UI"
       - url: https://github.com/huginn/huginn
         description: "Create agents that monitor and act on your behalf"
       - url: https://github.com/jhuckaby/Cronicle
-        description: "Distributed task scheduler and runner with a web based UI"
+        description: "Distributed task scheduler, version 1 ends in 2026"
       - url: https://github.com/kestra-io/kestra
         description: "Orchestrates workflows from events and schedules"
       - url: https://github.com/kibitzr/kibitzr
@@ -274,7 +278,7 @@ categories:
       - url: https://github.com/semaphoreui/semaphore
         description: "Web UI for Ansible, Terraform, and PowerShell"
       - url: https://github.com/StackStorm/st2
-        description: "StackStorm (aka \"IFTTT for Ops\") is event-driven automation"
+        description: "Takes actions across your tools when events arrive"
       - url: https://github.com/windmill-labs/windmill
         description: "Code-first platform for workflows, apps and AI agents"
       - url: https://github.com/openspug/spug
@@ -286,18 +290,20 @@ categories:
   - name: Backup
     repos:
       - url: https://github.com/duplicati/duplicati
+        description: "Stores encrypted incremental backups on remote storage"
       - url: https://github.com/garethgeorge/backrest
+        description: "Web UI that schedules restic backups and restores files"
       - url: https://github.com/kopia/kopia
         description: "Backup tool with encryption and incremental copies"
       - url: https://github.com/restic/restic
       - url: https://github.com/borgbackup/borg
-        description: "Deduplicating backup program"
+        description: "Deduplicating backup program, and Borg 2 is still in beta"
       - url: https://github.com/jonhadfield/soba
-        description: "Encrypted backups of Git repositories"
+        description: "Backs up Git repositories from GitHub, GitLab, and others"
       - url: https://github.com/Darkdragon14/VolumeVault
         description: "Backs up Docker volumes and host paths"
       - url: https://github.com/rhoopr/kei
-        description: "Local copies of cloud photos and videos"
+        description: "Backs up an iCloud Photos library to a folder"
   - name: Blogging
     repos:
       - url: https://github.com/antville/antville
@@ -305,19 +311,26 @@ categories:
       - url: https://github.com/flatpressblog/flatpress
         description: "Blog engine in PHP, with no database"
       - url: https://github.com/havenweb/haven
+        description: "Private blog shared with chosen people, with RSS"
       - url: https://github.com/idno/idno
+        description: "Social publishing platform"
       - url: https://github.com/mataroablog/mataroa
       - url: https://github.com/pluxml/PluXml
+        description: "Flat-file CMS for sites, with no database"
       - url: https://github.com/rikhuijzer/bloglite
+        description: "Microblog like Twitter or Bluesky, written in Markdown"
       - url: https://github.com/s9y/serendipity
+        description: "PHP blog with an expandable framework"
       - url: https://github.com/TryGhost/Ghost
-        description: "Independent technology for publishing, memberships, subscriptions"
+        description: "Publishing platform for memberships and subscriptions"
       - url: https://github.com/writefreely/writefreely
         description: "Publishing site for writers, in Markdown"
       - url: https://github.com/xenocrat/chyrp-lite
+        description: "Hosts a blog or a tumbleblog on your web server"
       - url: https://github.com/lin-snow/Ech0
-        description: "Short posts, like a personal status page"
+        description: "Personal microblog you can share and discuss"
       - url: https://github.com/typecho/typecho
+        description: "PHP blog with Markdown, plugins, and themes"
       - url: https://github.com/talen8/FlecBlog
         description: "Blog engine with posts and comments"
   - name: Booking
