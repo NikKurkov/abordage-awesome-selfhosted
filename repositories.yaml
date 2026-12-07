@@ -446,8 +446,6 @@ categories:
             description: "CMS for websites, blogs, and shops"
           - url: https://github.com/joomla/joomla-cms
             description: "CMS that builds websites and online applications"
-          - url: https://github.com/LaWebcapsule/d9
-            description: "Maintained fork of Directus 9"
           - url: https://github.com/modxcms/revolution
             description: "CMS for multilingual sites, blogs, and APIs"
           - url: https://github.com/pimcore/pimcore
@@ -507,6 +505,8 @@ categories:
           - url: https://github.com/ponzu-cms/ponzu
           - url: https://github.com/webiny/webiny-js
             description: "Serverless CMS and application framework"
+          - url: https://github.com/LaWebcapsule/d9
+            description: "Maintained fork of Directus 9"
       - name: Git-based
         repos:
           - url: https://github.com/decaporg/decap-cms
