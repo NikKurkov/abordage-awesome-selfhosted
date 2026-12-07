@@ -302,10 +302,10 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Saves web pages and their assets [ArchiveBox/ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) ☆`29,164`
 - Saves pages to web archives and plays them back [wabarc/wayback](https://github.com/wabarc/wayback) ☆`2,265`
 - Crawls sites into browser archives [webrecorder/browsertrix-crawler](https://github.com/webrecorder/browsertrix-crawler) ☆`1,211`
-- Selfhost web archiving and sharing service. [Ray-D-Song/web-archive](https://github.com/Ray-D-Song/web-archive) ☆`931`
-- Self-hosted, local-first web archive application. [hamsterbase/hamsterbase](https://github.com/hamsterbase/hamsterbase) ☆`675`
-- ArchivesSpace, the archives management tool [archivesspace/archivesspace](https://github.com/archivesspace/archivesspace) ☆`450`
-- Archives pages you have visited [Own-Data-Privateer/hoardy-web](https://github.com/Own-Data-Privateer/hoardy-web) ☆`149`
+- Saves pages as HTML files on Cloudflare Workers [Ray-D-Song/web-archive](https://github.com/Ray-D-Song/web-archive) ☆`931`
+- Saves and reads web pages, with encrypted sync [hamsterbase/hamsterbase](https://github.com/hamsterbase/hamsterbase) ☆`675`
+- Manages archives, manuscripts, and digital objects [archivesspace/archivesspace](https://github.com/archivesspace/archivesspace) ☆`450`
+- Captures pages in the background as you browse [Own-Data-Privateer/hoardy-web](https://github.com/Own-Data-Privateer/hoardy-web) ☆`149`
 ## Automation
 
 - Create agents that monitor and act on your behalf [huginn/huginn](https://github.com/huginn/huginn) ☆`50,721`
@@ -315,43 +315,42 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Workflow automation that connects your services [activepieces/activepieces](https://github.com/activepieces/activepieces) ☆`25,914`
 - Code-first platform for workflows, apps and AI agents [windmill-labs/windmill](https://github.com/windmill-labs/windmill) ☆`19,002`
 - Web UI for Ansible, Terraform, and PowerShell [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) ☆`14,520`
-- Business automation tool that lets you connect different [automatisch/automatisch](https://github.com/automatisch/automatisch) ☆`14,040`
+- Connects services such as Slack into workflows [automatisch/automatisch](https://github.com/automatisch/automatisch) ☆`14,040`
 - Operations panel for hosts and deploys [openspug/spug](https://github.com/openspug/spug) ☆`11,126`
-- StackStorm (aka "IFTTT for Ops") is event-driven automation [StackStorm/st2](https://github.com/StackStorm/st2) ☆`6,572`
-- Distributed task scheduler and runner with a web based UI [jhuckaby/Cronicle](https://github.com/jhuckaby/Cronicle) ☆`5,886`
+- Takes actions across your tools when events arrive [StackStorm/st2](https://github.com/StackStorm/st2) ☆`6,572`
+- Distributed task scheduler, version 1 ends in 2026 [jhuckaby/Cronicle](https://github.com/jhuckaby/Cronicle) ☆`5,886`
 - Workflow runner for scripts, SSH, and containers [dagucloud/dagu](https://github.com/dagucloud/dagu) ☆`4,765`
 - Web buttons that run shell commands you defined [OliveTin/OliveTin](https://github.com/OliveTin/OliveTin) ☆`3,906`
 - Watches European housing sites and sends alerts [orangecoding/fredy](https://github.com/orangecoding/fredy) ☆`1,680`
 - Web UI for cron jobs, with live logs [fccview/cronmaster](https://github.com/fccview/cronmaster) ☆`1,418`
 - Runs operational tasks from YAML definitions [ovh/utask](https://github.com/ovh/utask) ☆`1,414`
 - Personal Web Assistant [kibitzr/kibitzr](https://github.com/kibitzr/kibitzr) ☆`720`
-- Task scheduler built with Go and Vue.js that allows users to specify [flohoss/gocron](https://github.com/flohoss/gocron) ☆`632`
-- An open source self-service workflow execution platform [cvhariharan/flowctl](https://github.com/cvhariharan/flowctl) ☆`354`
+- Runs YAML jobs on a cron schedule, with a web UI [flohoss/gocron](https://github.com/flohoss/gocron) ☆`632`
+- Lets people run approved workflows from one binary [cvhariharan/flowctl](https://github.com/cvhariharan/flowctl) ☆`354`
 - Runs and schedules Python scripts [hassancs91/PyRun](https://github.com/hassancs91/PyRun) ☆`175`
 - Job scheduler with history and retries [ptweezy/cronstable](https://github.com/ptweezy/cronstable) ☆`141`
 ## Backup
 
 - Fast, secure, efficient backup program [restic/restic](https://github.com/restic/restic) ☆`37,729`
-- Store securely encrypted backups in the cloud! [duplicati/duplicati](https://github.com/duplicati/duplicati) ☆`15,245`
+- Stores encrypted incremental backups on remote storage [duplicati/duplicati](https://github.com/duplicati/duplicati) ☆`15,245`
 - Backup tool with encryption and incremental copies [kopia/kopia](https://github.com/kopia/kopia) ☆`15,047`
-- Deduplicating backup program [borgbackup/borg](https://github.com/borgbackup/borg) ☆`13,992`
-- Backrest is a web UI and orchestrator for restic backup. [garethgeorge/backrest](https://github.com/garethgeorge/backrest) ☆`8,061`
-- Encrypted backups of Git repositories [jonhadfield/soba](https://github.com/jonhadfield/soba) ☆`177`
-- Local copies of cloud photos and videos [rhoopr/kei](https://github.com/rhoopr/kei) ☆`165`
+- Deduplicating backup program, and Borg 2 is still in beta [borgbackup/borg](https://github.com/borgbackup/borg) ☆`13,992`
+- Web UI that schedules restic backups and restores files [garethgeorge/backrest](https://github.com/garethgeorge/backrest) ☆`8,061`
+- Backs up Git repositories from GitHub, GitLab, and others [jonhadfield/soba](https://github.com/jonhadfield/soba) ☆`177`
+- Backs up an iCloud Photos library to a folder [rhoopr/kei](https://github.com/rhoopr/kei) ☆`165`
 - Backs up Docker volumes and host paths [Darkdragon14/VolumeVault](https://github.com/Darkdragon14/VolumeVault) ☆`108`
 ## Blogging
 
-- Independent technology for publishing, memberships, subscriptions [TryGhost/Ghost](https://github.com/TryGhost/Ghost) ☆`55,983`
-- A PHP Blogging Platform. Simple and Powerful. [typecho/typecho](https://github.com/typecho/typecho) ☆`12,459`
+- Publishing platform for memberships and subscriptions [TryGhost/Ghost](https://github.com/TryGhost/Ghost) ☆`55,983`
+- PHP blog with Markdown, plugins, and themes [typecho/typecho](https://github.com/typecho/typecho) ☆`12,459`
 - Publishing site for writers, in Markdown [writefreely/writefreely](https://github.com/writefreely/writefreely) ☆`5,302`
-- Short posts, like a personal status page [lin-snow/Ech0](https://github.com/lin-snow/Ech0) ☆`2,147`
-- A social publishing platform. [idno/idno](https://github.com/idno/idno) ☆`1,128`
-- Self-hostable private blogging [havenweb/haven](https://github.com/havenweb/haven) ☆`822`
-- An ultra-lightweight blogging engine, written in PHP. [xenocrat/chyrp-lite](https://github.com/xenocrat/chyrp-lite) ☆`500`
+- Personal microblog you can share and discuss [lin-snow/Ech0](https://github.com/lin-snow/Ech0) ☆`2,147`
+- Social publishing platform [idno/idno](https://github.com/idno/idno) ☆`1,128`
+- Private blog shared with chosen people, with RSS [havenweb/haven](https://github.com/havenweb/haven) ☆`822`
+- Hosts a blog or a tumbleblog on your web server [xenocrat/chyrp-lite](https://github.com/xenocrat/chyrp-lite) ☆`500`
 - Naked blogging platform [mataroablog/mataroa](https://github.com/mataroablog/mataroa) ☆`373`
-- An efficient (micro)blogging service that you can self-host [rikhuijzer/bloglite](https://github.com/rikhuijzer/bloglite) ☆`343`
-- A CMS to create lightweight websites with ease and without database. [pluxml/PluXml](https://github.com/pluxml/PluXml) ☆`234`
-- A PHP blog software [s9y/Serendipity](https://github.com/s9y/Serendipity) ☆`229`
+- Microblog like Twitter or Bluesky, written in Markdown [rikhuijzer/bloglite](https://github.com/rikhuijzer/bloglite) ☆`343`
+- PHP blog with an expandable framework [s9y/Serendipity](https://github.com/s9y/Serendipity) ☆`229`
 - Blog engine in PHP, with no database [flatpressblog/flatpress](https://github.com/flatpressblog/flatpress) ☆`219`
 - Blog engine with posts and comments [talen8/FlecBlog](https://github.com/talen8/FlecBlog) ☆`124`
 - Blog host for many sites [antville/antville](https://github.com/antville/antville) ☆`90`
@@ -468,6 +467,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - A flat-file content management system and template engine [marcantondahmen/automad](https://github.com/marcantondahmen/automad) ☆`969`
 - Flat-file CMS in a handful of PHP files [WonderCMS/wondercms](https://github.com/WonderCMS/wondercms) ☆`749`
 - Flat-file CMS for websites and ebooks [typemill/typemill](https://github.com/typemill/typemill) ☆`625`
+- Flat-file CMS for sites, with no database [pluxml/PluXml](https://github.com/pluxml/PluXml) ☆`234`
 - CMS for sites written in Markdown and Twig [Pushword/Pushword](https://github.com/Pushword/Pushword) ☆`30`
 ## Commerce
 
@@ -2034,7 +2034,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Backend for auth, databases, and storage [appwrite/appwrite](https://github.com/appwrite/appwrite) ☆`58,893`
 1. Notes app that syncs across your devices [laurent22/joplin](https://github.com/laurent22/joplin) ☆`57,483`
 1. Odoo. Open Source Apps To Grow Your Business. [odoo/odoo](https://github.com/odoo/odoo) ☆`56,340`
-1. Independent technology for publishing, memberships, subscriptions [TryGhost/Ghost](https://github.com/TryGhost/Ghost) ☆`55,983`
+1. Publishing platform for memberships and subscriptions [TryGhost/Ghost](https://github.com/TryGhost/Ghost) ☆`55,983`
 1. API gateway for LLM providers [QuantumNous/new-api](https://github.com/QuantumNous/new-api) ☆`53,063`
 1. Panel for Xray proxy inbounds [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) ☆`51,320`
 1. Ask questions about company data and chart the answers [metabase/metabase](https://github.com/metabase/metabase) ☆`50,813`
