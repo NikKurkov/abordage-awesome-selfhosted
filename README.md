@@ -425,35 +425,35 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Content management system for websites [drupal/drupal](https://github.com/drupal/drupal) ☆`4,305`
 - Product data, assets, and web content [pimcore/pimcore](https://github.com/pimcore/pimcore) ☆`3,893`
 - Java portal and content platform [liferay/liferay-portal](https://github.com/liferay/liferay-portal) ☆`2,268`
-- A self hosted Web publishing platform on Rails. [publify/publify](https://github.com/publify/publify) ☆`1,850`
+- Publishing site on Rails, built around a blog [publify/publify](https://github.com/publify/publify) ☆`1,850`
 - CMS on the Laravel framework [wintercms/winter](https://github.com/wintercms/winter) ☆`1,522`
-- MODX Revolution - Content Management Framework [modxcms/revolution](https://github.com/modxcms/revolution) ☆`1,415`
+- CMS for multilingual sites, blogs, and APIs [modxcms/revolution](https://github.com/modxcms/revolution) ☆`1,415`
 - Content management system on Symfony [sulu/sulu](https://github.com/sulu/sulu) ☆`1,360`
 - CMS for websites, blogs, and shops [givanz/Vvveb](https://github.com/givanz/Vvveb) ☆`1,333`
 - Content management system in PHP [TYPO3/typo3](https://github.com/TYPO3/typo3) ☆`1,226`
-- Fork is an easy to use open source CMS using Symfony Components. [forkcms/forkcms](https://github.com/forkcms/forkcms) ☆`1,173`
+- CMS built with Symfony components [forkcms/forkcms](https://github.com/forkcms/forkcms) ☆`1,173`
 - CMS with an API for custom sites [processwire/processwire](https://github.com/processwire/processwire) ☆`1,163`
-- Backdrop core code repository. [backdrop/backdrop](https://github.com/backdrop/backdrop) ☆`1,054`
-- Official repository for Concrete CMS development [concretecms/concretecms](https://github.com/concretecms/concretecms) ☆`855`
+- CMS for blogs, galleries, and intranets [backdrop/backdrop](https://github.com/backdrop/backdrop) ☆`1,054`
+- Web content management system [concretecms/concretecms](https://github.com/concretecms/concretecms) ☆`855`
 - Content management system [textpattern/textpattern](https://github.com/textpattern/textpattern) ☆`884`
 - Newsroom system for writing and publishing stories [superdesk/superdesk](https://github.com/superdesk/superdesk) ☆`760`
-- Bolt core [bolt/core](https://github.com/bolt/core) ☆`592`
-- Contao Open Source CMS [contao/contao](https://github.com/contao/contao) ☆`453`
-- REDAXO, a PHP-based CMS since 2004. Both simple and flexible. [redaxo/core](https://github.com/redaxo/core) ☆`357`
-- Community Content Service Repository [Alfresco/alfresco-community-repo](https://github.com/Alfresco/alfresco-community-repo) ☆`246`
-- D9 - openSource maintenance of directus [LaWebcapsule/d9](https://github.com/LaWebcapsule/d9) ☆`187`
+- Website CMS that can also run headless [bolt/core](https://github.com/bolt/core) ☆`592`
+- CMS for websites and web applications [contao/contao](https://github.com/contao/contao) ☆`453`
+- Website CMS with custom content modules [redaxo/core](https://github.com/redaxo/core) ☆`357`
+- Content repository for Alfresco Community [Alfresco/alfresco-community-repo](https://github.com/Alfresco/alfresco-community-repo) ☆`246`
 - Website builder you host yourself [buildingopen/openpage](https://github.com/buildingopen/openpage) ☆`148`
 
 <a id="cms--headless"></a>
 **Headless**
 
 - Headless CMS with an API for your content [strapi/strapi](https://github.com/strapi/strapi) ☆`73,672`
-- Fullstack Next.js framework, giving you instant backend [payloadcms/payload](https://github.com/payloadcms/payload) ☆`46,146`
+- Next.js CMS that installs inside your app [payloadcms/payload](https://github.com/payloadcms/payload) ☆`46,146`
 - Headless CMS for Node.js, with a GraphQL API [keystonejs/keystone](https://github.com/keystonejs/keystone) ☆`9,999`
 - Serverless CMS and application framework [webiny/webiny-js](https://github.com/webiny/webiny-js) ☆`8,061`
-- Headless CMS and Content Managment Hub [Squidex/squidex](https://github.com/Squidex/squidex) ☆`2,518`
-- Cockpit Core - Content Platform [Cockpit-HQ/Cockpit](https://github.com/Cockpit-HQ/Cockpit) ☆`765`
+- Headless CMS with an API for your own UI [Squidex/squidex](https://github.com/Squidex/squidex) ☆`2,518`
+- Headless CMS with GraphQL and REST APIs [Cockpit-HQ/Cockpit](https://github.com/Cockpit-HQ/Cockpit) ☆`765`
 - API creation middleware with an admin interface [thomas4019/expressa](https://github.com/thomas4019/expressa) ☆`451`
+- Maintained fork of Directus 9 [LaWebcapsule/d9](https://github.com/LaWebcapsule/d9) ☆`187`
 
 <a id="cms--git-based"></a>
 **Git-based**
@@ -468,9 +468,9 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Flat-file**
 
 - Flat-file CMS [getgrav/grav](https://github.com/getgrav/grav) ☆`15,742`
-- Simple, Fast, Secure, Flat-File CMS [bludit/bludit](https://github.com/bludit/bludit) ☆`1,480`
-- Simple and fast databaseless PHP blogging platform, and Flat-File CMS [danpros/htmly](https://github.com/danpros/htmly) ☆`1,370`
-- A flat-file content management system and template engine [marcantondahmen/automad](https://github.com/marcantondahmen/automad) ☆`969`
+- Flat-file CMS in PHP, stored as JSON [bludit/bludit](https://github.com/bludit/bludit) ☆`1,480`
+- Databaseless PHP blog and flat-file CMS [danpros/htmly](https://github.com/danpros/htmly) ☆`1,370`
+- Flat-file CMS and template engine [marcantondahmen/automad](https://github.com/marcantondahmen/automad) ☆`969`
 - Flat-file CMS in a handful of PHP files [WonderCMS/wondercms](https://github.com/WonderCMS/wondercms) ☆`749`
 - Flat-file CMS for websites and ebooks [typemill/typemill](https://github.com/typemill/typemill) ☆`625`
 - Flat-file CMS for sites, with no database [pluxml/PluXml](https://github.com/pluxml/PluXml) ☆`234`
@@ -479,11 +479,11 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Commerce platform you can extend [medusajs/medusa](https://github.com/medusajs/medusa) ☆`37,658`
 - E-commerce and marketplace platform on Laravel [bagisto/bagisto](https://github.com/bagisto/bagisto) ☆`28,462`
-- Saleor Core: the high performance, composable, headless commerce API. [saleor/saleor](https://github.com/saleor/saleor) ☆`23,637`
+- Headless commerce API that speaks GraphQL [saleor/saleor](https://github.com/saleor/saleor) ☆`23,637`
 - Headless commerce platform with a REST API [spree/spree](https://github.com/spree/spree) ☆`15,876`
 - E-commerce platform for an online store [magento/magento2](https://github.com/magento/magento2) ☆`12,246`
 - Online store on WordPress [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) ☆`10,622`
-- Typescript E-commerce Platform [evershopcommerce/evershop](https://github.com/evershopcommerce/evershop) ☆`10,578`
+- TypeScript store with GraphQL and React [evershopcommerce/evershop](https://github.com/evershopcommerce/evershop) ☆`10,578`
 - Online store for merchants and customers [PrestaShop/PrestaShop](https://github.com/PrestaShop/PrestaShop) ☆`9,273`
 - Online store [opencart/opencart](https://github.com/opencart/opencart) ☆`8,246`
 - E-commerce framework on Symfony [Sylius/Sylius](https://github.com/Sylius/Sylius) ☆`8,579`
@@ -2055,7 +2055,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Team chat with bridges to other networks [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ☆`46,625`
 1. Implementation of the Tailscale control server [juanfont/headscale](https://github.com/juanfont/headscale) ☆`46,506`
 1. One-of-a-kind resume builder that keeps [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ☆`46,396`
-1. Fullstack Next.js framework, giving you instant backend [payloadcms/payload](https://github.com/payloadcms/payload) ☆`46,146`
+1. Next.js CMS that installs inside your app [payloadcms/payload](https://github.com/payloadcms/payload) ☆`46,146`
 1. Composable payments platform PCI compliant SaaS and Self-host [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ☆`45,974`
 1. The API and AI Gateway [Kong/kong](https://github.com/Kong/kong) ☆`44,455`
 1. Self-hosted game stream host for Moonlight. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,418`
