@@ -335,38 +335,46 @@ categories:
     repos:
       - url: https://github.com/alextselegidis/easyappointments
         description: "Appointment scheduling on your own server"
-      - url: https://github.com/alfio-event/alf.io
-        description: "Reserves tickets and tracks who attends an event"
       - url: https://github.com/calcom/cal.diy
         description: "Community Cal.com for personal scheduling, not production"
-      - url: https://github.com/chobbledotcom/tickets
-        description: "Sells tickets without a per-ticket fee"
-      - url: https://github.com/HiEventsDev/hi.events
-        description: "Event pages and ticket sales"
       - url: https://github.com/LibreBooking/librebooking
         description: "Schedules rooms and shared resources"
       - url: https://github.com/lukevella/rallly
         description: "Polls to find a time that works for a group"
-      - url: https://github.com/OpenSlides/OpenSlides
-        description: "Manages an assembly agenda, motions, and elections"
       - url: https://github.com/Qloapps/QloApps
         description: "Hotel booking site and reservation manager"
       - url: https://github.com/seatsurfing/seatsurfing
         description: "Desk and room booking for an office"
-      - url: https://github.com/pretix/pretix
-        description: "Ticket shop for conferences and concerts"
       - url: https://github.com/JeromeDevome/GRR
         description: "Manages and reserves resources"
-      - url: https://github.com/aaronpk/Meetable
-        description: "Lists upcoming events and offers an iCal feed"
       - url: https://github.com/olivierlambert/calrs
         description: "Guests book a slot from a link to your calendar"
-      - url: https://github.com/classiebit/eventmie
-        description: "Events and tickets on your own site"
       - url: https://github.com/karanshukla/openresto
         description: "Table booking for restaurants"
       - url: https://github.com/byceps/byceps
         description: "LAN party site with tickets and seating"
+  - name: Events
+    repos:
+      - url: https://github.com/HiEventsDev/hi.events
+        description: "Event pages and ticket sales"
+      - url: https://github.com/pretix/pretix
+        description: "Ticket shop for conferences and concerts"
+      - url: https://github.com/alfio-event/alf.io
+        description: "Reserves tickets and tracks who attends an event"
+      - url: https://github.com/classiebit/eventmie
+        description: "Events and tickets on your own site"
+      - url: https://github.com/chobbledotcom/tickets
+        description: "Sells tickets without a per-ticket fee"
+      - url: https://github.com/aaronpk/Meetable
+        description: "Lists upcoming events and offers an iCal feed"
+      - url: https://github.com/lowercasename/gathio
+      - url: https://github.com/polaroi8d/cactoide
+        description: "Event page with RSVPs"
+      - url: https://github.com/letsrevel/revel-backend
+        description: "Event tickets and memberships for venues"
+      - url: https://github.com/eventschedule/eventschedule
+        description: "Publishes events and sells tickets"
+      - url: https://github.com/evroon/bracket
   - name: Bookmarks
     repos:
       - url: https://github.com/AlexSciFier/neonlink
@@ -831,6 +839,8 @@ categories:
         description: "Event management for conferences and meetings"
       - url: https://github.com/openSUSE/osem
       - url: https://github.com/pretalx/pretalx
+      - url: https://github.com/OpenSlides/OpenSlides
+        description: "Manages an assembly agenda, motions, and elections"
   - name: Business
     subcategories:
       - name: ERP
@@ -2238,18 +2248,7 @@ categories:
           - url: https://github.com/OpnForm/OpnForm
           - url: https://github.com/didi/xiaoju-survey
             description: "Survey builder for forms"
-      - name: Events
-        repos:
           - url: https://github.com/ClaperCo/Claper
-          - url: https://github.com/eventschedule/eventschedule
-            description: "Publishes events and sells tickets"
-          - url: https://github.com/evroon/bracket
-          - url: https://github.com/letsrevel/revel-backend
-            description: "Event tickets and memberships for venues"
-          - url: https://github.com/lowercasename/gathio
-          - url: https://github.com/Wingysam/Christmas-Community
-          - url: https://github.com/polaroi8d/cactoide
-            description: "Event page with RSVPs"
   - name: Radio
     repos:
       - url: https://github.com/wavelog/wavelog
@@ -2653,3 +2652,4 @@ categories:
         description: "Requests audiobooks for a media server"
       - url: https://github.com/wishthis/wishthis
         description: "Shared wishlists that hide claimed gifts"
+      - url: https://github.com/Wingysam/Christmas-Community
