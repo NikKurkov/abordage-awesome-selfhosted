@@ -430,23 +430,32 @@ categories:
       - name: Sites
         repos:
           - url: https://github.com/Alfresco/alfresco-community-repo
+            description: "Content repository for Alfresco Community"
           - url: https://github.com/apostrophecms/apostrophe
             description: "Content management framework for Node.js"
           - url: https://github.com/backdrop/backdrop
+            description: "CMS for blogs, galleries, and intranets"
           - url: https://github.com/bolt/core
+            description: "Website CMS that can also run headless"
           - url: https://github.com/concretecms/concretecms
+            description: "Web content management system"
           - url: https://github.com/contao/contao
+            description: "CMS for websites and web applications"
           - url: https://github.com/CouchCMS/CouchCMS
           - url: https://github.com/givanz/Vvveb
             description: "CMS for websites, blogs, and shops"
           - url: https://github.com/joomla/joomla-cms
             description: "CMS that builds websites and online applications"
           - url: https://github.com/LaWebcapsule/d9
+            description: "Maintained fork of Directus 9"
           - url: https://github.com/modxcms/revolution
+            description: "CMS for multilingual sites, blogs, and APIs"
           - url: https://github.com/pimcore/pimcore
             description: "Product data, assets, and web content"
           - url: https://github.com/publify/publify
+            description: "Publishing site on Rails, built around a blog"
           - url: https://github.com/redaxo/core
+            description: "Website CMS with custom content modules"
           - url: https://github.com/superdesk/superdesk
             description: "Newsroom system for writing and publishing stories"
           - url: https://github.com/textpattern/textpattern
@@ -473,6 +482,7 @@ categories:
           - url: https://github.com/sulu/sulu
             description: "Content management system on Symfony"
           - url: https://github.com/forkcms/forkcms
+            description: "CMS built with Symfony components"
           - url: https://github.com/processwire/processwire
             description: "CMS with an API for custom sites"
           - url: https://github.com/liferay/liferay-portal
@@ -484,11 +494,13 @@ categories:
       - name: Headless
         repos:
           - url: https://github.com/Cockpit-HQ/Cockpit
+            description: "Headless CMS with GraphQL and REST APIs"
           - url: https://github.com/keystonejs/keystone
             description: "Headless CMS for Node.js, with a GraphQL API"
           - url: https://github.com/payloadcms/payload
-            description: "Fullstack Next.js framework, giving you instant backend"
+            description: "Next.js CMS that installs inside your app"
           - url: https://github.com/Squidex/squidex
+            description: "Headless CMS with an API for your own UI"
           - url: https://github.com/strapi/strapi
             description: "Headless CMS with an API for your content"
           - url: https://github.com/thomas4019/expressa
@@ -510,10 +522,13 @@ categories:
       - name: Flat-file
         repos:
           - url: https://github.com/bludit/bludit
+            description: "Flat-file CMS in PHP, stored as JSON"
           - url: https://github.com/danpros/htmly
+            description: "Databaseless PHP blog and flat-file CMS"
           - url: https://github.com/getgrav/grav
             description: "Flat-file CMS"
           - url: https://github.com/marcantondahmen/automad
+            description: "Flat-file CMS and template engine"
           - url: https://github.com/Pushword/Pushword
             description: "CMS for sites written in Markdown and Twig"
           - url: https://github.com/typemill/typemill
@@ -531,6 +546,7 @@ categories:
         description: "E-commerce and marketplace platform on Laravel"
       - url: https://github.com/coreshop/CoreShop
       - url: https://github.com/evershopcommerce/evershop
+        description: "TypeScript store with GraphQL and React"
       - url: https://github.com/gp247-official/s-cart
         description: "Online store on Laravel"
       - url: https://github.com/magento/magento2
@@ -546,6 +562,7 @@ categories:
       - url: https://github.com/revive-adserver/revive-adserver
         description: "Ad server for publishers"
       - url: https://github.com/saleor/saleor
+        description: "Headless commerce API that speaks GraphQL"
       - url: https://github.com/shopware/shopware
         description: "Online store for merchants"
       - url: https://github.com/shurco/mycart
