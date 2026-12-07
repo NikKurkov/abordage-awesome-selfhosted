@@ -118,6 +118,8 @@ categories:
             description: "Web analytics, uptime monitoring, and server status"
           - url: https://github.com/Open-Web-Analytics/Open-Web-Analytics
             description: "Tracks events, heatmaps, and session recordings"
+          - url: https://github.com/d8a-tech/d8a
+            description: "Receives GA4 and Matomo tracking and writes tables"
       - name: Product Analytics
         repos:
           - url: https://github.com/aptabase/aptabase
@@ -134,8 +136,6 @@ categories:
             description: "Analytics database for queries on fresh data"
           - url: https://github.com/apache/superset
             description: "Explores data and builds charts"
-          - url: https://github.com/d8a-tech/d8a
-            description: "Receives GA4 and Matomo tracking and writes tables"
           - url: https://github.com/getredash/redash
             description: "Queries, charts, and shares data from many sources"
           - url: https://github.com/jortilles/EDA
@@ -166,14 +166,10 @@ categories:
             description: "Container UI for Docker, Swarm, Podman, and Kubernetes"
           - url: https://github.com/sandstorm-io/sandstorm
             description: "Runs a suite of web apps from hardened packages"
-          - url: https://github.com/syncloud/platform
-            description: "Image that installs popular apps on a device"
           - url: https://github.com/teleclimber/Dropserver
             description: "Platform for small personal web apps"
           - url: https://github.com/websoft9/websoft9
             description: "Web panel that installs open source apps"
-          - url: https://github.com/bashrc2/libreserver
-            description: "Server system for mail, chat, wikis, and social apps"
           - url: https://github.com/homeserverhq/hshq
             description: "Installer for a home server, mail, and public sites"
           - url: https://github.com/runtipi/runtipi
@@ -188,14 +184,14 @@ categories:
             description: "Deploys apps from Git to your server"
           - url: https://github.com/goktugcy/everyos
             description: "Web panel for the host, containers, and backups"
+          - url: https://github.com/louislam/dockge
+            description: "Manager for Docker Compose stacks"
       - name: Provisioning
         repos:
           - url: https://github.com/GhostWriters/DockSTARTer
             description: "Menu that sets up apps in Docker"
           - url: https://github.com/ibizaman/selfhostblocks
             description: "Modular server management based on NixOS modules"
-          - url: https://github.com/louislam/dockge
-            description: "Manager for Docker Compose stacks"
           - url: https://github.com/mother-of-all-self-hosting/mash-playbook
             description: "Ansible playbook that installs services"
           - url: https://github.com/nodiscc/xsrv
@@ -228,6 +224,10 @@ categories:
             description: "Operating system for a personal server"
           - url: https://github.com/YunoHost/yunohost
             description: "Operating system that simplifies server administration"
+          - url: https://github.com/syncloud/platform
+            description: "Image that installs popular apps on a device"
+          - url: https://github.com/bashrc2/libreserver
+            description: "Server system for mail, chat, wikis, and social apps"
   - name: Archiving
     repos:
       - url: https://github.com/ArchiveBox/ArchiveBox
