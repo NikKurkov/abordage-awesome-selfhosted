@@ -8,6 +8,7 @@ categories:
       - url: https://github.com/foodcoops/foodsoft
         description: "Orders and stock for a member-run food coop"
       - url: https://github.com/foodcoopshop/foodcoopshop
+        description: "Web shop for food coops and local shops"
       - url: https://github.com/juntagrico/juntagrico
         description: "Members, shares, and deliveries for a vegetable cooperative"
       - url: https://github.com/martinhrvn/hive-pal
@@ -15,9 +16,11 @@ categories:
       - url: https://github.com/openfoodfoundation/openfoodnetwork
         description: "Marketplace for local food producers"
       - url: https://github.com/OpenOlitor/openolitor-server
+        description: "Server backend for the OpenOlitor admin platform"
       - url: https://github.com/teikei/teikei
         description: "Map of community-supported farms"
       - url: https://github.com/farmOS/farmOS
+        description: "Manages a farm, plans the work, and keeps records"
       - url: https://github.com/danielbrendel/hortusfox-web
         description: "Shared inventory and care log for plants"
       - url: https://github.com/usetania/tania-core
@@ -27,20 +30,21 @@ categories:
   - name: AI
     repos:
       - url: https://github.com/agenta-ai/agenta
-        description: "Workspace for building and evaluating agents"
+        description: "Workspace where a team builds agents by chatting"
       - url: https://github.com/av/harbor
         description: "CLI that starts a local stack of LLM tools"
       - url: https://github.com/defilantech/LLMKube
-        description: "Runs language models on a Kubernetes GPU cluster"
+        description: "Kubernetes operator for models on NVIDIA, AMD, and Apple Silicon"
       - url: https://github.com/infiniflow/ragflow
         description: "Retrieval-augmented generation over your documents"
       - url: https://github.com/ItzCrazyKns/Vane
+        description: "Answers from the web on your hardware and cites sources"
       - url: https://github.com/khoj-ai/khoj
-        description: "Meet Pipali - our AI coworker that runs on your computer"
+        description: "Answers from your documents and the web, and runs agents"
       - url: https://github.com/langflow-ai/langflow
         description: "Visual builder for AI agents and workflows"
       - url: https://github.com/LearningCircuit/local-deep-research
-        description: "AI-powered research assistant for deep, agentic"
+        description: "Researches across search engines and cites sources"
       - url: https://github.com/LibreChat-AI/LibreChat
         description: "Chat UI for many models, with agents and tools"
       - url: https://github.com/Mintplex-Labs/anything-llm
@@ -48,29 +52,33 @@ categories:
       - url: https://github.com/mudler/LocalAI
         description: "OpenAI-compatible API for models on your hardware"
       - url: https://github.com/ollama/ollama
-        description: "Runs open language models on your own machine"
+        description: "Runs open models on your machine or in the cloud"
       - url: https://github.com/onyx-dot-app/onyx
-        description: "AI Platform - AI Chat with advanced features that works"
+        description: "Indexes team apps so chat and agents can use them"
       - url: https://github.com/pablocaeg/sloptotal
-        description: "AI text detector and ChatGPT detector: 23 engines, one calibrated"
+        description: "Scores text with 23 detectors and one combined verdict"
       - url: https://github.com/vllm-project/vllm
         description: "High-throughput and memory-efficient inference and serving engine"
       - url: https://github.com/lutzroeder/netron
         description: "Viewer for neural network model files"
       - url: https://github.com/leon-ai/leon
+        description: "Personal assistant that remembers what matters to you"
       - url: https://github.com/comet-ml/opik
         description: "Traces and evaluates LLM applications"
       - url: https://github.com/langfuse/langfuse
         description: "Traces and evaluates LLM applications"
       - url: https://github.com/mnfst/llm-gateway
+        description: "Sends each request to the right model through one API"
       - url: https://github.com/AUTOMATIC1111/stable-diffusion-webui
+        description: "Generates and edits Stable Diffusion images"
       - url: https://github.com/Comfy-Org/ComfyUI
         description: "Node editor for image and video generation"
       - url: https://github.com/oobabooga/textgen
-        description: "Web UI for running local language models"
+        description: "Desktop app for local language models, with an API"
       - url: https://github.com/SillyTavern/SillyTavern
+        description: "Local chat UI for language models, images, and speech"
       - url: https://github.com/invoke-ai/InvokeAI
-        description: "Web UI for generating images locally"
+        description: "Generates images and video, with a canvas and nodes"
       - url: https://github.com/chatchat-space/Langchain-Chatchat
         description: "Knowledge base and chat UI for local models"
   - name: Analytics
@@ -80,32 +88,35 @@ categories:
           - url: https://github.com/allinurl/goaccess
             description: "Web log analyzer with a live report"
           - url: https://github.com/arp242/goatcounter
+            description: "Web analytics that does not identify individual visitors"
           - url: https://github.com/explodingcamera/liwan
+            description: "Web analytics in one binary, with no database to run"
           - url: https://github.com/HitKeep/hitkeep
-            description: "100%, AI-native web analytics with cookieless tracking, open exports"
+            description: "Cookieless analytics of traffic, conversions, AI referrals, and exports"
           - url: https://github.com/Litlyx/litlyx
             description: "Web analytics without cookies"
           - url: https://github.com/matomo-org/matomo
             description: "Web analytics you host yourself"
           - url: https://github.com/offen/offen
+            description: "Opt-in analytics where visitors can read their own data"
           - url: https://github.com/orangecoloured/analog
           - url: https://github.com/plausible/analytics
             description: "Web analytics without cookies"
           - url: https://github.com/prismelabs/analytics
             description: "Web analytics that does not use cookies"
           - url: https://github.com/rybbit-io/rybbit
-            description: "Rybbit - and privacy-friendly alternative to Google Analytics"
+            description: "Cookie-free web analytics with session replay and funnels"
           - url: https://github.com/Swetrix/selfhosting
             description: "Docker Compose setup for Swetrix analytics"
           - url: https://github.com/umami-software/umami
             description: "Web analytics without cookies"
           - url: https://github.com/usefathom/fathom
           - url: https://github.com/milesmcc/shynet
-            description: "Web analytics stored on your server"
+            description: "Cookie-free web analytics that works without JavaScript"
           - url: https://github.com/msgbyte/tianji
-            description: "Web analytics, uptime, and a status page"
+            description: "Web analytics, uptime monitoring, and server status"
           - url: https://github.com/Open-Web-Analytics/Open-Web-Analytics
-            description: "Web analytics for page views"
+            description: "Tracks events, heatmaps, and session recordings"
       - name: Product Analytics
         repos:
           - url: https://github.com/aptabase/aptabase
