@@ -164,19 +164,19 @@ Free software you run on your own server instead of a hosted service. This aweso
 ## Agriculture
 
 - Shared inventory and care log for plants [danielbrendel/hortusfox-web](https://github.com/danielbrendel/hortusfox-web) ☆`1,704`
-- FarmOS: A web-based farm record keeping application. [farmOS/farmOS](https://github.com/farmOS/farmOS) ☆`1,398`
+- Manages a farm, plans the work, and keeps records [farmOS/farmOS](https://github.com/farmOS/farmOS) ☆`1,398`
 - Marketplace for local food producers [openfoodfoundation/openfoodnetwork](https://github.com/openfoodfoundation/openfoodnetwork) ☆`1,309`
 - Orders and stock for a member-run food coop [foodcoops/foodsoft](https://github.com/foodcoops/foodsoft) ☆`361`
-- Open source software for food coops and local shops [foodcoopshop/foodcoopshop](https://github.com/foodcoopshop/foodcoopshop) ☆`124`
+- Web shop for food coops and local shops [foodcoopshop/foodcoopshop](https://github.com/foodcoopshop/foodcoopshop) ☆`124`
 - Members and deliveries for a food community [csa-admin-org/csa-admin](https://github.com/csa-admin-org/csa-admin) ☆`83`
 - Map of community-supported farms [teikei/teikei](https://github.com/teikei/teikei) ☆`66`
 - Members, shares, and deliveries for a vegetable cooperative [juntagrico/juntagrico](https://github.com/juntagrico/juntagrico) ☆`55`
 - Tracks hives, apiaries, and inspections [martinhrvn/hive-pal](https://github.com/martinhrvn/hive-pal) ☆`41`
-- Server Backend der OpenOlitor Administrationsplattform [OpenOlitor/openolitor-server](https://github.com/OpenOlitor/openolitor-server) ☆`19`
+- Server backend for the OpenOlitor admin platform [OpenOlitor/openolitor-server](https://github.com/OpenOlitor/openolitor-server) ☆`19`
 ## AI
 
-- Runs open language models on your own machine [ollama/ollama](https://github.com/ollama/ollama) ☆`189,307`
-- Stable Diffusion web UI [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ☆`165,409`
+- Runs open models on your machine or in the cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`189,307`
+- Generates and edits Stable Diffusion images [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ☆`165,409`
 - Visual builder for AI agents and workflows [langflow-ai/langflow](https://github.com/langflow-ai/langflow) ☆`157,117`
 - Node editor for image and video generation [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) ☆`150,173`
 - High-throughput and memory-efficient inference and serving engine [vllm-project/vllm](https://github.com/vllm-project/vllm) ☆`98,292`
@@ -184,23 +184,23 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Chat with your documents, for several users [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) ☆`68,949`
 - OpenAI-compatible API for models on your hardware [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,719`
 - Chat UI for many models, with agents and tools [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`47,907`
-- Web UI for running local language models [oobabooga/textgen](https://github.com/oobabooga/textgen) ☆`47,756`
+- Desktop app for local language models, with an API [oobabooga/textgen](https://github.com/oobabooga/textgen) ☆`47,756`
 - Knowledge base and chat UI for local models [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) ☆`38,718`
-- Vane is an AI-powered answering engine. [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) ☆`38,418`
+- Answers from the web on your hardware and cites sources [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) ☆`38,418`
 - Traces and evaluates LLM applications [langfuse/langfuse](https://github.com/langfuse/langfuse) ☆`38,262`
-- Meet Pipali - our AI coworker that runs on your computer [khoj-ai/khoj](https://github.com/khoj-ai/khoj) ☆`38,368`
-- LLM Frontend for Power Users. [SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern) ☆`36,454`
-- AI Platform - AI Chat with advanced features that works [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) ☆`33,688`
+- Answers from your documents and the web, and runs agents [khoj-ai/khoj](https://github.com/khoj-ai/khoj) ☆`38,368`
+- Local chat UI for language models, images, and speech [SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern) ☆`36,454`
+- Indexes team apps so chat and agents can use them [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) ☆`33,688`
 - Viewer for neural network model files [lutzroeder/netron](https://github.com/lutzroeder/netron) ☆`33,767`
-- Web UI for generating images locally [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) ☆`29,244`
+- Generates images and video, with a canvas and nodes [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) ☆`29,244`
 - Traces and evaluates LLM applications [comet-ml/opik](https://github.com/comet-ml/opik) ☆`23,572`
-- Leon is your open-source personal assistant. [leon-ai/leon](https://github.com/leon-ai/leon) ☆`17,762`
-- AI-powered research assistant for deep, agentic [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) ☆`9,742`
-- Open Source LLM Gateway [mnfst/llm-gateway](https://github.com/mnfst/llm-gateway) ☆`7,676`
-- Workspace for building and evaluating agents [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) ☆`4,968`
+- Personal assistant that remembers what matters to you [leon-ai/leon](https://github.com/leon-ai/leon) ☆`17,762`
+- Researches across search engines and cites sources [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) ☆`9,742`
+- Sends each request to the right model through one API [mnfst/llm-gateway](https://github.com/mnfst/llm-gateway) ☆`7,676`
+- Workspace where a team builds agents by chatting [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) ☆`4,968`
 - CLI that starts a local stack of LLM tools [av/harbor](https://github.com/av/harbor) ☆`3,292`
-- Runs language models on a Kubernetes GPU cluster [defilantech/LLMKube](https://github.com/defilantech/LLMKube) ☆`278`
-- AI text detector and ChatGPT detector: 23 engines, one calibrated [pablocaeg/sloptotal](https://github.com/pablocaeg/sloptotal) ☆`184`
+- Kubernetes operator for models on NVIDIA, AMD, and Apple Silicon [defilantech/LLMKube](https://github.com/defilantech/LLMKube) ☆`278`
+- Scores text with 23 detectors and one combined verdict [pablocaeg/sloptotal](https://github.com/pablocaeg/sloptotal) ☆`184`
 ## Analytics
 
 
@@ -211,16 +211,16 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Web analytics without cookies [plausible/analytics](https://github.com/plausible/analytics) ☆`30,027`
 - Web analytics you host yourself [matomo-org/matomo](https://github.com/matomo-org/matomo) ☆`22,085`
 - Web log analyzer with a live report [allinurl/goaccess](https://github.com/allinurl/goaccess) ☆`21,190`
-- Rybbit - and privacy-friendly alternative to Google Analytics [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) ☆`13,411`
-- Easy web analytics. No tracking of personal data. [arp242/goatcounter](https://github.com/arp242/goatcounter) ☆`6,222`
-- Web analytics stored on your server [milesmcc/shynet](https://github.com/milesmcc/shynet) ☆`3,155`
-- Web analytics, uptime, and a status page [msgbyte/tianji](https://github.com/msgbyte/tianji) ☆`3,131`
-- Web analytics for page views [Open-Web-Analytics/Open-Web-Analytics](https://github.com/Open-Web-Analytics/Open-Web-Analytics) ☆`2,700`
+- Cookie-free web analytics with session replay and funnels [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) ☆`13,411`
+- Web analytics that does not identify individual visitors [arp242/goatcounter](https://github.com/arp242/goatcounter) ☆`6,222`
+- Cookie-free web analytics that works without JavaScript [milesmcc/shynet](https://github.com/milesmcc/shynet) ☆`3,155`
+- Web analytics, uptime monitoring, and server status [msgbyte/tianji](https://github.com/msgbyte/tianji) ☆`3,131`
+- Tracks events, heatmaps, and session recordings [Open-Web-Analytics/Open-Web-Analytics](https://github.com/Open-Web-Analytics/Open-Web-Analytics) ☆`2,700`
 - Web analytics without cookies [Litlyx/litlyx](https://github.com/Litlyx/litlyx) ☆`1,746`
-- Offen Fair Web Analytics [offen/offen](https://github.com/offen/offen) ☆`984`
-- Liwan - Lightweight Analytics [explodingcamera/liwan](https://github.com/explodingcamera/liwan) ☆`237`
+- Opt-in analytics where visitors can read their own data [offen/offen](https://github.com/offen/offen) ☆`984`
+- Web analytics in one binary, with no database to run [explodingcamera/liwan](https://github.com/explodingcamera/liwan) ☆`237`
 - Web analytics that does not use cookies [prismelabs/analytics](https://github.com/prismelabs/analytics) ☆`135`
-- 100%, AI-native web analytics with cookieless tracking, open exports [HitKeep/hitkeep](https://github.com/HitKeep/hitkeep) ☆`109`
+- Cookieless analytics of traffic, conversions, AI referrals, and exports [HitKeep/hitkeep](https://github.com/HitKeep/hitkeep) ☆`109`
 - Docker Compose setup for Swetrix analytics [Swetrix/selfhosting](https://github.com/Swetrix/selfhosting) ☆`76`
 - A minimal analytics tool to self-host. [orangecoloured/analog](https://github.com/orangecoloured/analog) ☆`56`
 
@@ -1994,8 +1994,8 @@ Free software you run on your own server instead of a hosted service. This aweso
 > The most starred projects in this list, sorted by GitHub stars.
 
 1. A feature-rich command-line audio/video downloader [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ☆`213,316`
-1. Runs open language models on your own machine [ollama/ollama](https://github.com/ollama/ollama) ☆`189,307`
-1. Stable Diffusion web UI [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ☆`165,409`
+1. Runs open models on your machine or in the cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`189,307`
+1. Generates and edits Stable Diffusion images [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ☆`165,409`
 1. Visual builder for AI agents and workflows [langflow-ai/langflow](https://github.com/langflow-ai/langflow) ☆`157,117`
 1. Node editor for image and video generation [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) ☆`150,173`
 1. Virtual whiteboard for sketching hand-drawn like diagrams [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) ☆`136,969`
@@ -2049,7 +2049,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Chat UI for many models, with agents and tools [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`47,907`
 1. Schedules and monitors data pipelines [apache/airflow](https://github.com/apache/airflow) ☆`47,851`
 1. Best way to save what you love [imputnet/cobalt](https://github.com/imputnet/cobalt) ☆`47,775`
-1. Web UI for running local language models [oobabooga/textgen](https://github.com/oobabooga/textgen) ☆`47,756`
+1. Desktop app for local language models, with an API [oobabooga/textgen](https://github.com/oobabooga/textgen) ☆`47,756`
 1. Knowledge workspace for notes and documents [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) ☆`47,561`
 1. File server with resumable uploads and WebDAV [9001/copyparty](https://github.com/9001/copyparty) ☆`47,560`
 1. Everything is RSSible [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) ☆`47,557`
@@ -2084,8 +2084,8 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Open Source Alternative to Vercel, Netlify and Heroku. [Dokploy/dokploy](https://github.com/Dokploy/dokploy) ☆`38,917`
 1. Knowledge base and chat UI for local models [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) ☆`38,718`
 1. A self-hosted dashboard that puts all your feeds in one place [glanceapp/glance](https://github.com/glanceapp/glance) ☆`38,506`
-1. Vane is an AI-powered answering engine. [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) ☆`38,418`
-1. Meet Pipali - our AI coworker that runs on your computer [khoj-ai/khoj](https://github.com/khoj-ai/khoj) ☆`38,368`
+1. Answers from the web on your hardware and cites sources [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) ☆`38,418`
+1. Answers from your documents and the web, and runs agents [khoj-ai/khoj](https://github.com/khoj-ai/khoj) ☆`38,368`
 1. Traces and evaluates LLM applications [langfuse/langfuse](https://github.com/langfuse/langfuse) ☆`38,262`
 1. NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,259`
 1. Identity and access management for applications [keycloak/keycloak](https://github.com/keycloak/keycloak) ☆`38,249`
