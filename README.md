@@ -222,14 +222,15 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Web analytics that does not use cookies [prismelabs/analytics](https://github.com/prismelabs/analytics) ☆`135`
 - Cookieless analytics of traffic, conversions, AI referrals, and exports [HitKeep/hitkeep](https://github.com/HitKeep/hitkeep) ☆`109`
 - Docker Compose setup for Swetrix analytics [Swetrix/selfhosting](https://github.com/Swetrix/selfhosting) ☆`76`
-- A minimal analytics tool to self-host. [orangecoloured/analog](https://github.com/orangecoloured/analog) ☆`56`
+- Receives GA4 and Matomo tracking and writes tables [d8a-tech/d8a](https://github.com/d8a-tech/d8a) ☆`64`
+- Minimal analytics tool [orangecoloured/analog](https://github.com/orangecoloured/analog) ☆`56`
 
 <a id="analytics--product-analytics"></a>
 **Product Analytics**
 
-- Leading platform for building self-driving products [PostHog/posthog](https://github.com/PostHog/posthog) ☆`41,389`
+- Collects analytics, errors, and session replays [PostHog/posthog](https://github.com/PostHog/posthog) ☆`41,389`
 - Product analytics for events and funnels [Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel) ☆`7,356`
-- Product analytics you host and own [Countly/countly-server](https://github.com/Countly/countly-server) ☆`5,929`
+- Product analytics and customer engagement [Countly/countly-server](https://github.com/Countly/countly-server) ☆`5,929`
 - Analytics for mobile, desktop, and web apps [aptabase/aptabase](https://github.com/aptabase/aptabase) ☆`1,888`
 
 <a id="analytics--reports"></a>
@@ -237,15 +238,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Explores data and builds charts [apache/superset](https://github.com/apache/superset) ☆`75,808`
 - Ask questions about company data and chart the answers [metabase/metabase](https://github.com/metabase/metabase) ☆`50,813`
-- Make Your Company Data Driven [getredash/redash](https://github.com/getredash/redash) ☆`28,913`
-- Apache Druid: a high performance real-time analytics database. [apache/druid](https://github.com/apache/druid) ☆`14,101`
+- Queries, charts, and shares data from many sources [getredash/redash](https://github.com/getredash/redash) ☆`28,913`
+- Analytics database for queries on fresh data [apache/druid](https://github.com/apache/druid) ☆`14,101`
 - Report designer with charts and print layouts [jeecgboot/jimureport](https://github.com/jeecgboot/jimureport) ☆`8,650`
 - Reports and charts from SQL queries [evidence-dev/evidence](https://github.com/evidence-dev/evidence) ☆`7,173`
-- Business intelligence made simple [ankane/blazer](https://github.com/ankane/blazer) ☆`4,805`
+- Charts and dashboards from SQL queries [ankane/blazer](https://github.com/ankane/blazer) ☆`4,805`
 - Charts connected directly to your databases [chartbrew/chartbrew](https://github.com/chartbrew/chartbrew) ☆`4,099`
-- Visualize and share your data. All in SQL. Powered by DuckDB. [taleshape-com/shaper](https://github.com/taleshape-com/shaper) ☆`1,285`
+- SQL dashboards and reports on DuckDB [taleshape-com/shaper](https://github.com/taleshape-com/shaper) ☆`1,285`
 - Analytics and dashboards for non-technical users [jortilles/EDA](https://github.com/jortilles/EDA) ☆`217`
-- Warehouse-native Analytics compatible with Google Analytics and Matomo [d8a-tech/d8a](https://github.com/d8a-tech/d8a) ☆`64`
 ## App Platforms
 
 
@@ -253,27 +253,25 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Panels**
 
 - Platform for deploying apps on your own servers [coollabsio/coolify](https://github.com/coollabsio/coolify) ☆`67,900`
-- Open Source Alternative to Vercel, Netlify and Heroku. [Dokploy/dokploy](https://github.com/Dokploy/dokploy) ☆`38,917`
-- Making Docker and Kubernetes management easy. [portainer/portainer](https://github.com/portainer/portainer) ☆`38,967`
+- Deploys applications, databases, and servers [Dokploy/dokploy](https://github.com/Dokploy/dokploy) ☆`38,917`
+- Container UI for Docker, Swarm, Podman, and Kubernetes [portainer/portainer](https://github.com/portainer/portainer) ☆`38,967`
 - Dashboard for apps on a home server [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS) ☆`37,807`
-- Deploys apps with a Git push [dokku/dokku](https://github.com/dokku/dokku) ☆`32,256`
-- Scalable PaaS (automated Docker+nginx) - aka Heroku on Steroids [caprover/caprover](https://github.com/caprover/caprover) ☆`15,206`
+- PaaS that builds and manages apps with Docker [dokku/dokku](https://github.com/dokku/dokku) ☆`32,256`
+- Manager for Docker Compose stacks [louislam/dockge](https://github.com/louislam/dockge) ☆`24,964`
+- Deploys apps and databases with Docker and nginx [caprover/caprover](https://github.com/caprover/caprover) ☆`15,206`
 - Installs apps on a home server [runtipi/runtipi](https://github.com/runtipi/runtipi) ☆`9,757`
-- Server that runs apps in isolated grains [sandstorm-org/sandstorm](https://github.com/sandstorm-org/sandstorm) ☆`7,080`
+- Runs a suite of web apps from hardened packages [sandstorm-org/sandstorm](https://github.com/sandstorm-org/sandstorm) ☆`7,080`
 - Panel for apps on Kubernetes [kubero-dev/kubero](https://github.com/kubero-dev/kubero) ☆`4,486`
-- Applications self-hosting and DevOps platform [Websoft9/websoft9](https://github.com/Websoft9/websoft9) ☆`2,133`
-- Run popular services on your device with one click [syncloud/platform](https://github.com/syncloud/platform) ☆`435`
+- Web panel that installs open source apps [Websoft9/websoft9](https://github.com/Websoft9/websoft9) ☆`2,133`
 - Web panel for the host, containers, and backups [goktugcy/everyos](https://github.com/goktugcy/everyos) ☆`193`
 - Deploys apps from Git to your server [hackclub/orchard](https://github.com/hackclub/orchard) ☆`182`
 - Platform for small personal web apps [teleclimber/Dropserver](https://github.com/teleclimber/Dropserver) ☆`94`
-- HomeServer Infrastructure and Integrated Installer [homeserverhq/hshq](https://github.com/homeserverhq/hshq) ☆`73`
-- Real internet services, not corporate promises [bashrc2/libreserver](https://github.com/bashrc2/libreserver) ☆`55`
+- Installer for a home server, mail, and public sites [homeserverhq/hshq](https://github.com/homeserverhq/hshq) ☆`73`
 
 <a id="app-platforms--provisioning"></a>
 **Provisioning**
 
-- Proxmox VE Helper-Scripts (Community Edition) [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ☆`30,265`
-- Manager for Docker Compose stacks [louislam/dockge](https://github.com/louislam/dockge) ☆`24,964`
+- One-command installs for Proxmox containers and VMs [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ☆`30,265`
 - Menu that sets up apps in Docker [GhostWriters/DockSTARTer](https://github.com/GhostWriters/DockSTARTer) ☆`2,574`
 - Ansible playbook that installs services [mother-of-all-self-hosting/mash-playbook](https://github.com/mother-of-all-self-hosting/mash-playbook) ☆`1,181`
 - Modular server management based on NixOS modules [ibizaman/selfhostblocks](https://github.com/ibizaman/selfhostblocks) ☆`524`
@@ -284,19 +282,21 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Postgres database with auth, storage, and APIs [supabase/supabase](https://github.com/supabase/supabase) ☆`115,909`
 - Backend for auth, databases, and storage [appwrite/appwrite](https://github.com/appwrite/appwrite) ☆`58,893`
-- Parse Server for Node.js / Express [parse-community/parse-server](https://github.com/parse-community/parse-server) ☆`21,401`
-- The Open Source Firebase Alternative with GraphQL. [nhost/nhost](https://github.com/nhost/nhost) ☆`9,404`
+- Backend you add to a Node.js app, or run alone [parse-community/parse-server](https://github.com/parse-community/parse-server) ☆`21,401`
+- Postgres backend with a GraphQL API [nhost/nhost](https://github.com/nhost/nhost) ☆`9,404`
 - Backend for auth and data, as one executable [trailbaseio/trailbase](https://github.com/trailbaseio/trailbase) ☆`5,798`
-- Backend for data, auth, and files [butterbase-ai/butterbase](https://github.com/butterbase-ai/butterbase) ☆`3,035`
+- Postgres backend with auth, files, and an LLM gateway [butterbase-ai/butterbase](https://github.com/butterbase-ai/butterbase) ☆`3,035`
 
 <a id="app-platforms--images"></a>
 **Images**
 
 - Network-attached storage based on Debian [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault) ☆`7,138`
-- Lightweight justice for your single-board computer! [MichaIng/DietPi](https://github.com/MichaIng/DietPi) ☆`6,497`
-- Debian system that installs self-hosted apps [YunoHost/yunohost](https://github.com/YunoHost/yunohost) ☆`3,002`
+- Debian for single-board computers, with an app menu [MichaIng/DietPi](https://github.com/MichaIng/DietPi) ☆`6,497`
+- Operating system that simplifies server administration [YunoHost/yunohost](https://github.com/YunoHost/yunohost) ☆`3,002`
 - Nextcloud image for a Raspberry Pi and other boards [nextcloud/nextcloudpi](https://github.com/nextcloud/nextcloudpi) ☆`2,962`
 - Operating system for a personal server [Start9Labs/start-technologies](https://github.com/Start9Labs/start-technologies) ☆`2,006`
+- Image that installs popular apps on a device [syncloud/platform](https://github.com/syncloud/platform) ☆`435`
+- Server system for mail, chat, wikis, and social apps [bashrc2/libreserver](https://github.com/bashrc2/libreserver) ☆`55`
 ## Archiving
 
 - Saves web pages and their assets [ArchiveBox/ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) ☆`29,164`
@@ -2066,7 +2066,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. QBittorrent BitTorrent client [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,248`
 1. Free and Open Source Enterprise Resource Planning (ERP) [frappe/erpnext](https://github.com/frappe/erpnext) ☆`41,908`
 1. Collection of handy online tools for developers, with great UX. [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ☆`41,437`
-1. Leading platform for building self-driving products [PostHog/posthog](https://github.com/PostHog/posthog) ☆`41,389`
+1. Collects analytics, errors, and session replays [PostHog/posthog](https://github.com/PostHog/posthog) ☆`41,389`
 1. Builds internal tools and admin panels [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) ☆`41,365`
 1. Builds admin panels and internal tools [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) ☆`41,346`
 1. Customer support inbox and live chat [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) ☆`41,075`
@@ -2080,8 +2080,8 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Build your personal knowledge base with Trilium Notes [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) ☆`39,315`
 1. Network-wide ads & trackers blocking DNS server [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ☆`39,087`
 1. Git hosting and CI on your own server [harness/harness](https://github.com/harness/harness) ☆`39,041`
-1. Making Docker and Kubernetes management easy. [portainer/portainer](https://github.com/portainer/portainer) ☆`38,967`
-1. Open Source Alternative to Vercel, Netlify and Heroku. [Dokploy/dokploy](https://github.com/Dokploy/dokploy) ☆`38,917`
+1. Container UI for Docker, Swarm, Podman, and Kubernetes [portainer/portainer](https://github.com/portainer/portainer) ☆`38,967`
+1. Deploys applications, databases, and servers [Dokploy/dokploy](https://github.com/Dokploy/dokploy) ☆`38,917`
 1. Knowledge base and chat UI for local models [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) ☆`38,718`
 1. A self-hosted dashboard that puts all your feeds in one place [glanceapp/glance](https://github.com/glanceapp/glance) ☆`38,506`
 1. Answers from the web on your hardware and cites sources [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) ☆`38,418`
