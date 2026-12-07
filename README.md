@@ -273,6 +273,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - One-command installs for Proxmox containers and VMs [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ☆`30,265`
 - Menu that sets up apps in Docker [GhostWriters/DockSTARTer](https://github.com/GhostWriters/DockSTARTer) ☆`2,574`
+- Ansible roles for Debian and Ubuntu hosts [debops/debops](https://github.com/debops/debops) ☆`1,431`
 - Ansible playbook that installs services [mother-of-all-self-hosting/mash-playbook](https://github.com/mother-of-all-self-hosting/mash-playbook) ☆`1,181`
 - Modular server management based on NixOS modules [ibizaman/selfhostblocks](https://github.com/ibizaman/selfhostblocks) ☆`524`
 - Ansible setup for services on your own server [nodiscc/xsrv](https://github.com/nodiscc/xsrv) ☆`414`
@@ -490,14 +491,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Headless commerce platform built with TypeScript, NestJS, React [vendurehq/vendure](https://github.com/vendurehq/vendure) ☆`8,637`
 - E-commerce framework on Rails [solidusio/solidus](https://github.com/solidusio/solidus) ☆`5,350`
 - Online shop and marketplace on Laravel [aimeos/aimeos](https://github.com/aimeos/aimeos) ☆`5,482`
-- Point of Sale is a web based point of sale application [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos) ☆`4,545`
+- Web point of sale for a shop counter [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos) ☆`4,545`
 - Online store for merchants [shopware/shopware](https://github.com/shopware/shopware) ☆`3,487`
 - Ad server for publishers [revive-adserver/revive-adserver](https://github.com/revive-adserver/revive-adserver) ☆`1,528`
 - Point of sale for a shop [Blair2004/NexoPOS](https://github.com/Blair2004/NexoPOS) ☆`1,312`
 - E-commerce framework [thelia/thelia](https://github.com/thelia/thelia) ☆`885`
 - Online store on Laravel [gp247-official/s-cart](https://github.com/gp247-official/s-cart) ☆`737`
-- MyCart - shopping cart in 1 file with card and cryptocurrency payment [shurco/mycart](https://github.com/shurco/mycart) ☆`363`
-- CoreShop - Pimcore enhanced eCommerce [coreshop/CoreShop](https://github.com/coreshop/CoreShop) ☆`291`
+- Shopping cart in one file, with a built-in database [shurco/mycart](https://github.com/shurco/mycart) ☆`363`
+- Online store built on Pimcore [coreshop/CoreShop](https://github.com/coreshop/CoreShop) ☆`291`
 - Classifieds and marketplace [mindstellar/shopclass](https://github.com/mindstellar/shopclass) ☆`118`
 ## Communication
 
@@ -510,19 +511,18 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Mail and collaboration server [stalwartlabs/stalwart](https://github.com/stalwartlabs/stalwart) ☆`16,771`
 - Mail server with newsletters [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail) ☆`16,523`
 - Mail server and webmail for one domain [mail-in-a-box/mailinabox](https://github.com/mail-in-a-box/mailinabox) ☆`15,490`
-- Mailcow: dockerized - + = [mailcow/mailcow-dockerized](https://github.com/mailcow/mailcow-dockerized) ☆`13,913`
-- Insular email distribution - mail server as Docker images [Mailu/Mailu](https://github.com/Mailu/Mailu) ☆`7,652`
-- The SimpleLogin back-end and web app [simple-login/app](https://github.com/simple-login/app) ☆`7,186`
-- Composable all-in-one mail server. [foxcpp/maddy](https://github.com/foxcpp/maddy) ☆`6,145`
-- Mail server aimed at small, quiet deployments [mjl-/mox](https://github.com/mjl-/mox) ☆`5,990`
+- Mail server packaged for Docker [mailcow/mailcow-dockerized](https://github.com/mailcow/mailcow-dockerized) ☆`13,913`
+- Mail server as a set of Docker images [Mailu/Mailu](https://github.com/Mailu/Mailu) ☆`7,652`
+- Email aliases that hide your real address [simple-login/app](https://github.com/simple-login/app) ☆`7,186`
+- All-in-one mail server with SMTP and IMAP [foxcpp/maddy](https://github.com/foxcpp/maddy) ☆`6,145`
+- Low-maintenance mail server for your own domains [mjl-/mox](https://github.com/mjl-/mox) ☆`5,990`
 - Anonymous email forwarding [anonaddy/anonaddy](https://github.com/anonaddy/anonaddy) ☆`4,972`
-- Mail hosting made simple [modoboa/modoboa](https://github.com/modoboa/modoboa) ☆`3,545`
-- Private EMail Server [Jinnrry/PMail](https://github.com/Jinnrry/PMail) ☆`2,480`
-- Opinionated email server [zone-eu/wildduck](https://github.com/zone-eu/wildduck) ☆`2,116`
+- Mail hosting platform with an admin panel [modoboa/modoboa](https://github.com/modoboa/modoboa) ☆`3,545`
+- Personal mail server in a single file [Jinnrry/PMail](https://github.com/Jinnrry/PMail) ☆`2,480`
+- Scalable IMAP and POP3 mail server [zone-eu/wildduck](https://github.com/zone-eu/wildduck) ☆`2,116`
 - Mail server for Linux and BSD [iredmail/iRedMail](https://github.com/iredmail/iRedMail) ☆`1,861`
-- DebOps - Your Debian-based data center in a box [debops/debops](https://github.com/debops/debops) ☆`1,431`
 - Dovecot mail server [dovecot/core](https://github.com/dovecot/core) ☆`1,301`
-- DavMail POP/IMAP/SMTP/CalDAV/CardDAV/LDAP Exchange and Office 365 [mguessan/davmail](https://github.com/mguessan/davmail) ☆`782`
+- Lets any mail client talk to Exchange and Office 365 [mguessan/davmail](https://github.com/mguessan/davmail) ☆`782`
 - Mail server and secure gateway [deeztek/Hermes-Secure-Email-Gateway](https://github.com/deeztek/Hermes-Secure-Email-Gateway) ☆`144`
 - Mail server with SMTP, IMAP, and webmail [chenyuwebwawa/OpenMail](https://github.com/chenyuwebwawa/OpenMail) ☆`116`
 
@@ -537,27 +537,27 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="communication--irc-servers"></a>
 **IRC Servers**
 
-- A modern IRC server (daemon/ircd) written in Go. [ergochat/ergo](https://github.com/ergochat/ergo) ☆`3,380`
+- IRC server in Go, with accounts and history [ergochat/ergo](https://github.com/ergochat/ergo) ☆`3,380`
 - Internet Relay Chat (IRCv3) server for UNIX-like and Windows [inspircd/inspircd](https://github.com/inspircd/inspircd) ☆`1,364`
-- Free, portable and lightweight Internet Relay Chat server [ngircd/ngircd](https://github.com/ngircd/ngircd) ☆`587`
+- IRC server for small or private networks [ngircd/ngircd](https://github.com/ngircd/ngircd) ☆`587`
 - IRC server for chat networks [unrealircd/unrealircd](https://github.com/unrealircd/unrealircd) ☆`533`
-- An IRCd for unified networks [solanum-ircd/solanum](https://github.com/solanum-ircd/solanum) ☆`268`
-- A lightweight, high-performance internet relay chat daemon. [ircd-hybrid/ircd-hybrid](https://github.com/ircd-hybrid/ircd-hybrid) ☆`200`
-- RobustIRC - an IRC network without netsplits, implemented in Go [robustirc/robustirc](https://github.com/robustirc/robustirc) ☆`194`
+- Scalable IRCv3 server, used with services [solanum-ircd/solanum](https://github.com/solanum-ircd/solanum) ☆`268`
+- IRC server for POSIX systems [ircd-hybrid/ircd-hybrid](https://github.com/ircd-hybrid/ircd-hybrid) ☆`200`
+- IRC network that stays up without netsplits [robustirc/robustirc](https://github.com/robustirc/robustirc) ☆`194`
 
 <a id="communication--irc-clients"></a>
 **IRC Clients**
 
-- Modern, responsive, cross-platform, self-hosted web IRC client [thelounge/thelounge](https://github.com/thelounge/thelounge) ☆`6,385`
-- The extensible chat client. [weechat/weechat](https://github.com/weechat/weechat) ☆`3,424`
-- Official repository for the ZNC IRC bouncer [znc/znc](https://github.com/znc/znc) ☆`2,132`
+- Web IRC client designed for your own server [thelounge/thelounge](https://github.com/thelounge/thelounge) ☆`6,385`
+- Modular chat client, with IRC as one plugin [weechat/weechat](https://github.com/weechat/weechat) ☆`3,424`
+- IRC bouncer that keeps your connection [znc/znc](https://github.com/znc/znc) ☆`2,132`
 - IRC bouncer and client [amiantos/lurker](https://github.com/amiantos/lurker) ☆`122`
 
 <a id="communication--mail-transfer"></a>
 **Mail Transfer**
 
-- A fast, highly extensible, and event driven SMTP server [haraka/Haraka](https://github.com/haraka/Haraka) ☆`5,650`
-- This is official OpenSMTPD Portable repository [OpenSMTPD/OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD) ☆`591`
+- SMTP server in Node.js, built from plugins [haraka/Haraka](https://github.com/haraka/Haraka) ☆`5,650`
+- Server for the SMTP mail protocol [OpenSMTPD/OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD) ☆`591`
 - Small mail transfer agent for home and office [corecode/dma](https://github.com/corecode/dma) ☆`267`
 
 <a id="communication--mailing-lists"></a>
