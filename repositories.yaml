@@ -315,8 +315,6 @@ categories:
       - url: https://github.com/idno/idno
         description: "Social publishing platform"
       - url: https://github.com/mataroablog/mataroa
-      - url: https://github.com/pluxml/PluXml
-        description: "Flat-file CMS for sites, with no database"
       - url: https://github.com/rikhuijzer/bloglite
         description: "Microblog like Twitter or Bluesky, written in Markdown"
       - url: https://github.com/s9y/serendipity
@@ -499,6 +497,8 @@ categories:
           - url: https://github.com/WonderCMS/wondercms
             description: "Flat-file CMS in a handful of PHP files"
           - url: https://github.com/picocms/Pico
+          - url: https://github.com/pluxml/PluXml
+            description: "Flat-file CMS for sites, with no database"
   - name: Commerce
     repos:
       - url: https://github.com/aimeos/aimeos
