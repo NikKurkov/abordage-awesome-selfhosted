@@ -100,6 +100,7 @@ categories:
           - url: https://github.com/offen/offen
             description: "Opt-in analytics where visitors can read their own data"
           - url: https://github.com/orangecoloured/analog
+            description: "Minimal analytics tool"
           - url: https://github.com/plausible/analytics
             description: "Web analytics without cookies"
           - url: https://github.com/prismelabs/analytics
@@ -122,25 +123,27 @@ categories:
           - url: https://github.com/aptabase/aptabase
             description: "Analytics for mobile, desktop, and web apps"
           - url: https://github.com/Countly/countly-server
-            description: "Product analytics you host and own"
+            description: "Product analytics and customer engagement"
           - url: https://github.com/posthog/posthog
-            description: "Leading platform for building self-driving products"
+            description: "Collects analytics, errors, and session replays"
           - url: https://github.com/Openpanel-dev/openpanel
             description: "Product analytics for events and funnels"
       - name: Reports
         repos:
           - url: https://github.com/apache/druid
+            description: "Analytics database for queries on fresh data"
           - url: https://github.com/apache/superset
             description: "Explores data and builds charts"
           - url: https://github.com/d8a-tech/d8a
-            description: "Warehouse-native Analytics compatible with Google Analytics and Matomo"
+            description: "Receives GA4 and Matomo tracking and writes tables"
           - url: https://github.com/getredash/redash
-            description: "Make Your Company Data Driven"
+            description: "Queries, charts, and shares data from many sources"
           - url: https://github.com/jortilles/EDA
             description: "Analytics and dashboards for non-technical users"
           - url: https://github.com/metabase/metabase
             description: "Ask questions about company data and chart the answers"
           - url: https://github.com/taleshape-com/shaper
+            description: "SQL dashboards and reports on DuckDB"
           - url: https://github.com/chartbrew/chartbrew
             description: "Charts connected directly to your databases"
           - url: https://github.com/evidence-dev/evidence
@@ -148,30 +151,37 @@ categories:
           - url: https://github.com/jeecgboot/jimureport
             description: "Report designer with charts and print layouts"
           - url: https://github.com/ankane/blazer
+            description: "Charts and dashboards from SQL queries"
   - name: App Platforms
     subcategories:
       - name: Panels
         repos:
           - url: https://github.com/caprover/caprover
+            description: "Deploys apps and databases with Docker and nginx"
           - url: https://github.com/coollabsio/coolify
             description: "Platform for deploying apps on your own servers"
           - url: https://github.com/Dokploy/dokploy
+            description: "Deploys applications, databases, and servers"
           - url: https://github.com/portainer/portainer
+            description: "Container UI for Docker, Swarm, Podman, and Kubernetes"
           - url: https://github.com/sandstorm-io/sandstorm
-            description: "Server that runs apps in isolated grains"
+            description: "Runs a suite of web apps from hardened packages"
           - url: https://github.com/syncloud/platform
+            description: "Image that installs popular apps on a device"
           - url: https://github.com/teleclimber/Dropserver
             description: "Platform for small personal web apps"
           - url: https://github.com/websoft9/websoft9
-            description: "Applications self-hosting and DevOps platform"
+            description: "Web panel that installs open source apps"
           - url: https://github.com/bashrc2/libreserver
+            description: "Server system for mail, chat, wikis, and social apps"
           - url: https://github.com/homeserverhq/hshq
+            description: "Installer for a home server, mail, and public sites"
           - url: https://github.com/runtipi/runtipi
             description: "Installs apps on a home server"
           - url: https://github.com/IceWhaleTech/CasaOS
             description: "Dashboard for apps on a home server"
           - url: https://github.com/dokku/dokku
-            description: "Deploys apps with a Git push"
+            description: "PaaS that builds and manages apps with Docker"
           - url: https://github.com/kubero-dev/kubero
             description: "Panel for apps on Kubernetes"
           - url: https://github.com/hackclub/orchard
@@ -191,9 +201,11 @@ categories:
           - url: https://github.com/nodiscc/xsrv
             description: "Ansible setup for services on your own server"
           - url: https://github.com/community-scripts/ProxmoxVE
+            description: "One-command installs for Proxmox containers and VMs"
       - name: Backends
         repos:
           - url: https://github.com/parse-community/parse-server
+            description: "Backend you add to a Node.js app, or run alone"
           - url: https://github.com/supabase/supabase
             description: "Postgres database with auth, storage, and APIs"
           - url: https://github.com/appwrite/appwrite
@@ -201,11 +213,13 @@ categories:
           - url: https://github.com/trailbaseio/trailbase
             description: "Backend for auth and data, as one executable"
           - url: https://github.com/nhost/nhost
+            description: "Postgres backend with a GraphQL API"
           - url: https://github.com/butterbase-ai/butterbase
-            description: "Backend for data, auth, and files"
+            description: "Postgres backend with auth, files, and an LLM gateway"
       - name: Images
         repos:
           - url: https://github.com/MichaIng/DietPi
+            description: "Debian for single-board computers, with an app menu"
           - url: https://github.com/nextcloud/nextcloudpi
             description: "Nextcloud image for a Raspberry Pi and other boards"
           - url: https://github.com/openmediavault/openmediavault
@@ -213,7 +227,7 @@ categories:
           - url: https://github.com/Start9Labs/start-technologies
             description: "Operating system for a personal server"
           - url: https://github.com/YunoHost/yunohost
-            description: "Debian system that installs self-hosted apps"
+            description: "Operating system that simplifies server administration"
   - name: Archiving
     repos:
       - url: https://github.com/ArchiveBox/ArchiveBox
