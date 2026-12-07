@@ -32,6 +32,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [Backup](#backup)
 - [Blogging](#blogging)
 - [Booking](#booking)
+- [Events](#events)
 - [Bookmarks](#bookmarks)
 - [Calendar](#calendar)
 - [CMS](#cms)
@@ -133,7 +134,6 @@ Free software you run on your own server instead of a hosted service. This aweso
 - [Pastebins](#pastebins)
 - [Polls](#polls)
   - [Surveys](#polls--surveys)
-  - [Events](#polls--events)
 - [Radio](#radio)
 - [Recipes](#recipes)
 - [Remote Access](#remote-access)
@@ -356,49 +356,55 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Blog host for many sites [antville/antville](https://github.com/antville/antville) ☆`90`
 ## Booking
 
-- Scheduling infrastructure for absolutely everyone. [calcom/cal.diy](https://github.com/calcom/cal.diy) ☆`50,615`
-- Free and hotel management and reservation system to take a hotel [Qloapps/QloApps](https://github.com/Qloapps/QloApps) ☆`14,558`
+- Community Cal.com for personal scheduling, not production [calcom/cal.diy](https://github.com/calcom/cal.diy) ☆`50,615`
+- Hotel booking site and reservation manager [Qloapps/QloApps](https://github.com/Qloapps/QloApps) ☆`14,558`
 - Polls to find a time that works for a group [lukevella/rallly](https://github.com/lukevella/rallly) ☆`5,404`
 - Appointment scheduling on your own server [alextselegidis/easyappointments](https://github.com/alextselegidis/easyappointments) ☆`4,531`
-- Event pages and ticket sales [HiEventsDev/Hi.Events](https://github.com/HiEventsDev/Hi.Events) ☆`4,219`
-- Ticket shop for conferences and concerts [pretix/pretix](https://github.com/pretix/pretix) ☆`2,591`
-- Alf.io - The ticket reservation system for conferences, trade [alfio-event/alf.io](https://github.com/alfio-event/alf.io) ☆`1,634`
 - Schedules rooms and shared resources [LibreBooking/librebooking](https://github.com/LibreBooking/librebooking) ☆`862`
-- The digital motion and assembly system [OpenSlides/OpenSlides](https://github.com/OpenSlides/OpenSlides) ☆`669`
-- Booking calendar for appointments [olivierlambert/calrs](https://github.com/olivierlambert/calrs) ☆`388`
+- Guests book a slot from a link to your calendar [olivierlambert/calrs](https://github.com/olivierlambert/calrs) ☆`388`
 - Desk and room booking for an office [seatsurfing/seatsurfing](https://github.com/seatsurfing/seatsurfing) ☆`322`
-- Events and tickets on your own site [classiebit/eventmie](https://github.com/classiebit/eventmie) ☆`188`
-- An event listing website [aaronpk/Meetable](https://github.com/aaronpk/Meetable) ☆`172`
-- GRR Officiel - Copyright Team DEVOME [JeromeDevome/GRR](https://github.com/JeromeDevome/GRR) ☆`115`
+- Manages and reserves resources [JeromeDevome/GRR](https://github.com/JeromeDevome/GRR) ☆`115`
 - LAN party site with tickets and seating [byceps/byceps](https://github.com/byceps/byceps) ☆`114`
 - Table booking for restaurants [karanshukla/openresto](https://github.com/karanshukla/openresto) ☆`108`
+## Events
+
+- Event pages and ticket sales [HiEventsDev/Hi.Events](https://github.com/HiEventsDev/Hi.Events) ☆`4,219`
+- Ticket shop for conferences and concerts [pretix/pretix](https://github.com/pretix/pretix) ☆`2,591`
+- Selfhosted tournament system [evroon/bracket](https://github.com/evroon/bracket) ☆`1,763`
+- Reserves tickets and tracks who attends an event [alfio-event/alf.io](https://github.com/alfio-event/alf.io) ☆`1,634`
+- Self-destructing, shareable, no-registration event pages [lowercasename/gathio](https://github.com/lowercasename/gathio) ☆`467`
+- Event page with RSVPs [polaroi8d/cactoide](https://github.com/polaroi8d/cactoide) ☆`397`
+- Events and tickets on your own site [classiebit/eventmie](https://github.com/classiebit/eventmie) ☆`188`
+- Lists upcoming events and offers an iCal feed [aaronpk/Meetable](https://github.com/aaronpk/Meetable) ☆`172`
+- Event tickets and memberships for venues [letsrevel/revel-backend](https://github.com/letsrevel/revel-backend) ☆`122`
+- Publishes events and sells tickets [eventschedule/eventschedule](https://github.com/eventschedule/eventschedule) ☆`106`
 - Sells tickets without a per-ticket fee [chobbledotcom/tickets](https://github.com/chobbledotcom/tickets) ☆`38`
 ## Bookmarks
 
 - Saves links, notes, images, and PDFs [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) ☆`31,061`
 - Shared bookmarks, with notes and saved copies [linkwarden/linkwarden](https://github.com/linkwarden/linkwarden) ☆`20,627`
 - Read-later app for articles [omnivore-app/omnivore](https://github.com/omnivore-app/omnivore) ☆`16,448`
-- Simple bookmark manager built with Go [go-shiori/shiori](https://github.com/go-shiori/shiori) ☆`11,886`
+- Saves bookmarks from the command line or the web [go-shiori/shiori](https://github.com/go-shiori/shiori) ☆`11,886`
 - Bookmark manager with a small interface [sissbruecker/linkding](https://github.com/sissbruecker/linkding) ☆`11,498`
-- Personal mini-web in text [jarun/buku](https://github.com/jarun/buku) ☆`7,262`
+- Command-line manager for a private bookmark file [jarun/buku](https://github.com/jarun/buku) ☆`7,262`
 - Personal bookmarking service [shaarli/Shaarli](https://github.com/shaarli/Shaarli) ☆`3,927`
 - Bookmark archive you can organize and share [Kovah/LinkAce](https://github.com/Kovah/LinkAce) ☆`3,355`
-- Bookmark manager for the wizards [goniszewski/grimoire](https://github.com/goniszewski/grimoire) ☆`2,908`
+- Saves links locally and searches them later [goniszewski/grimoire](https://github.com/goniszewski/grimoire) ☆`2,908`
 - Bookmark manager for large private collections [denho/faved](https://github.com/denho/faved) ☆`1,374`
-- Espial is an open-source, web-based bookmarking server. [jonschoning/espial](https://github.com/jonschoning/espial) ☆`931`
-- A self-hosted bookmark management tool. [beromir/Servas](https://github.com/beromir/Servas) ☆`846`
-- Simple self-hosted bookmark service. [AlexSciFier/neonlink](https://github.com/AlexSciFier/neonlink) ☆`424`
+- Bookmark server for several user accounts [jonschoning/espial](https://github.com/jonschoning/espial) ☆`931`
+- Bookmark manager with tags, groups, and several users [beromir/Servas](https://github.com/beromir/Servas) ☆`846`
+- Bookmark service with tags and search [AlexSciFier/neonlink](https://github.com/AlexSciFier/neonlink) ☆`424`
 - Federated bookmark manager [bouncepaw/betula](https://github.com/bouncepaw/betula) ☆`141`
-- Landing page for when you open browsers / live bookmarks in go. [arran4/gobookmarks](https://github.com/arran4/gobookmarks) ☆`22`
+- Start page that renders bookmarks from a text file [arran4/gobookmarks](https://github.com/arran4/gobookmarks) ☆`22`
 ## Calendar
 
-- A simple CalDAV (calendar) and CardDAV (contact) server. [Kozea/Radicale](https://github.com/Kozea/Radicale) ☆`5,280`
-- Baïkal is a Calendar+Contacts server [sabre-io/Baikal](https://github.com/sabre-io/Baikal) ☆`3,391`
-- Sabre/dav is a CalDAV, CardDAV and WebDAV framework for PHP [sabre-io/dav](https://github.com/sabre-io/dav) ☆`1,732`
+- Shares calendars and contacts over CalDAV and CardDAV [Kozea/Radicale](https://github.com/Kozea/Radicale) ☆`5,280`
+- CalDAV and CardDAV server for calendars and contacts [sabre-io/Baikal](https://github.com/sabre-io/Baikal) ☆`3,391`
+- PHP framework for WebDAV, CalDAV, and CardDAV servers [sabre-io/dav](https://github.com/sabre-io/dav) ☆`1,732`
 - Copies events between calendars [ridafkih/keeper.sh](https://github.com/ridafkih/keeper.sh) ☆`1,494`
 - CalDAV and CardDAV server with an admin UI [tchapi/davis](https://github.com/tchapi/davis) ☆`773`
 - Web UI for CalDAV tasks and calendars [intri-in/manage-my-damn-life-nextjs](https://github.com/intri-in/manage-my-damn-life-nextjs) ☆`655`
-- A CalDAV/CardDAV server backed by Git [jelmer/xandikos](https://github.com/jelmer/xandikos) ☆`612`
+- CalDAV and CardDAV server that stores data in Git [jelmer/xandikos](https://github.com/jelmer/xandikos) ☆`612`
 - Calendar and tasks with CalDAV [sysoppl/Calendar-CE](https://github.com/sysoppl/Calendar-CE) ☆`101`
 ## CMS
 
@@ -412,7 +418,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - TypeScript CMS based on Astro [emdash-cms/emdash](https://github.com/emdash-cms/emdash) ☆`14,740`
 - Enterprise CMS on Django [django-cms/django-cms](https://github.com/django-cms/django-cms) ☆`10,684`
 - Modular CMS on ASP.NET Core [OrchardCMS/OrchardCore](https://github.com/OrchardCMS/OrchardCore) ☆`8,235`
-- Home of the Joomla! Content Management System [joomla/joomla-cms](https://github.com/joomla/joomla-cms) ☆`5,174`
+- CMS that builds websites and online applications [joomla/joomla-cms](https://github.com/joomla/joomla-cms) ☆`5,174`
 - .NET content management system for websites [umbraco/Umbraco-CMS](https://github.com/umbraco/Umbraco-CMS) ☆`5,293`
 - CMS framework for Django [stephenmcd/mezzanine](https://github.com/stephenmcd/mezzanine) ☆`4,812`
 - Content management framework for Node.js [apostrophecms/apostrophe](https://github.com/apostrophecms/apostrophe) ☆`4,680`
@@ -709,6 +715,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Event management for conferences and meetings [indico/indico](https://github.com/indico/indico) ☆`2,136`
 - Conference planning tool: CfP, scheduling, speaker management [pretalx/pretalx](https://github.com/pretalx/pretalx) ☆`963`
+- Manages an assembly agenda, motions, and elections [OpenSlides/OpenSlides](https://github.com/OpenSlides/OpenSlides) ☆`669`
 - Motions and amendments for meetings [CatoTH/antragsgruen](https://github.com/CatoTH/antragsgruen) ☆`152`
 ## Business
 
@@ -1702,19 +1709,9 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Beautiful Open-Source Form Builder [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) ☆`4,054`
 - LimeSurvey - A, survey platform [LimeSurvey/LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) ☆`3,812`
 - Survey builder for forms [didi/xiaoju-survey](https://github.com/didi/xiaoju-survey) ☆`3,807`
+- The ultimate tool to interact with your audience [ClaperCo/Claper](https://github.com/ClaperCo/Claper) ☆`839`
 - Listen to your users during product development with ClearFlask [clearflask/clearflask](https://github.com/clearflask/clearflask) ☆`455`
 - A web application for scheduling meetings and general polling. [fsinfuhh/Bitpoll](https://github.com/fsinfuhh/Bitpoll) ☆`321`
-
-<a id="polls--events"></a>
-**Events**
-
-- Selfhosted tournament system [evroon/bracket](https://github.com/evroon/bracket) ☆`1,763`
-- The ultimate tool to interact with your audience [ClaperCo/Claper](https://github.com/ClaperCo/Claper) ☆`839`
-- Self-destructing, shareable, no-registration event pages [lowercasename/gathio](https://github.com/lowercasename/gathio) ☆`467`
-- Christmas lists for families [Wingysam/Christmas-Community](https://github.com/Wingysam/Christmas-Community) ☆`425`
-- Event page with RSVPs [polaroi8d/cactoide](https://github.com/polaroi8d/cactoide) ☆`397`
-- Event tickets and memberships for venues [letsrevel/revel-backend](https://github.com/letsrevel/revel-backend) ☆`122`
-- Publishes events and sells tickets [eventschedule/eventschedule](https://github.com/eventschedule/eventschedule) ☆`106`
 ## Radio
 
 - Logbook for amateur radio contacts [wavelog/wavelog](https://github.com/wavelog/wavelog) ☆`607`
@@ -1983,6 +1980,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Requests audiobooks for a media server [markbeep/AudioBookRequest](https://github.com/markbeep/AudioBookRequest) ☆`731`
 - Wishlists you share with friends and family [cmintey/wishlist](https://github.com/cmintey/wishlist) ☆`714`
+- Christmas lists for families [Wingysam/Christmas-Community](https://github.com/Wingysam/Christmas-Community) ☆`425`
 - Shared wishlists that hide claimed gifts [wishthis/wishthis](https://github.com/wishthis/wishthis) ☆`310`
 - Shared wishlists that hide claimed gifts [aunefyren/poenskelisten](https://github.com/aunefyren/poenskelisten) ☆`219`
 
@@ -2041,7 +2039,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Create agents that monitor and act on your behalf [huginn/huginn](https://github.com/huginn/huginn) ☆`50,721`
 1. OpenAI-compatible API for models on your hardware [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,719`
 1. Your self-hosted, globally interconnected microblogging community [mastodon/mastodon](https://github.com/mastodon/mastodon) ☆`50,693`
-1. Scheduling infrastructure for absolutely everyone. [calcom/cal.diy](https://github.com/calcom/cal.diy) ☆`50,615`
+1. Community Cal.com for personal scheduling, not production [calcom/cal.diy](https://github.com/calcom/cal.diy) ☆`50,615`
 1. Turns scans into a searchable document archive [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) ☆`49,004`
 1. Low-code platform for enterprise apps [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) ☆`48,740`
 1. A platform for community discussion. Free, open, simple. [discourse/discourse](https://github.com/discourse/discourse) ☆`48,164`
