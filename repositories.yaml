@@ -194,6 +194,8 @@ categories:
             description: "Modular server management based on NixOS modules"
           - url: https://github.com/mother-of-all-self-hosting/mash-playbook
             description: "Ansible playbook that installs services"
+          - url: https://github.com/debops/debops
+            description: "Ansible roles for Debian and Ubuntu hosts"
           - url: https://github.com/nodiscc/xsrv
             description: "Ansible setup for services on your own server"
           - url: https://github.com/community-scripts/ProxmoxVE
@@ -589,8 +591,6 @@ categories:
       - name: Email Suites
         repos:
           - url: https://github.com/anonaddy/anonaddy
-          - url: https://github.com/debops/debops
-            description: "Ansible roles for Debian and Ubuntu hosts"
           - url: https://github.com/docker-mailserver/docker-mailserver
             description: "Mail server in Docker, configured by files"
           - url: https://github.com/foxcpp/maddy
