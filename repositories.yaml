@@ -336,8 +336,9 @@ categories:
       - url: https://github.com/alextselegidis/easyappointments
         description: "Appointment scheduling on your own server"
       - url: https://github.com/alfio-event/alf.io
-        description: "Alf.io - The ticket reservation system for conferences, trade"
+        description: "Reserves tickets and tracks who attends an event"
       - url: https://github.com/calcom/cal.diy
+        description: "Community Cal.com for personal scheduling, not production"
       - url: https://github.com/chobbledotcom/tickets
         description: "Sells tickets without a per-ticket fee"
       - url: https://github.com/HiEventsDev/hi.events
@@ -347,16 +348,19 @@ categories:
       - url: https://github.com/lukevella/rallly
         description: "Polls to find a time that works for a group"
       - url: https://github.com/OpenSlides/OpenSlides
+        description: "Manages an assembly agenda, motions, and elections"
       - url: https://github.com/Qloapps/QloApps
-        description: "Free and hotel management and reservation system to take a hotel"
+        description: "Hotel booking site and reservation manager"
       - url: https://github.com/seatsurfing/seatsurfing
         description: "Desk and room booking for an office"
       - url: https://github.com/pretix/pretix
         description: "Ticket shop for conferences and concerts"
       - url: https://github.com/JeromeDevome/GRR
+        description: "Manages and reserves resources"
       - url: https://github.com/aaronpk/Meetable
+        description: "Lists upcoming events and offers an iCal feed"
       - url: https://github.com/olivierlambert/calrs
-        description: "Booking calendar for appointments"
+        description: "Guests book a slot from a link to your calendar"
       - url: https://github.com/classiebit/eventmie
         description: "Events and tickets on your own site"
       - url: https://github.com/karanshukla/openresto
@@ -366,12 +370,17 @@ categories:
   - name: Bookmarks
     repos:
       - url: https://github.com/AlexSciFier/neonlink
+        description: "Bookmark service with tags and search"
       - url: https://github.com/beromir/Servas
+        description: "Bookmark manager with tags, groups, and several users"
       - url: https://github.com/denho/faved
         description: "Bookmark manager for large private collections"
       - url: https://github.com/go-shiori/shiori
+        description: "Saves bookmarks from the command line or the web"
       - url: https://github.com/jarun/Buku
+        description: "Command-line manager for a private bookmark file"
       - url: https://github.com/jonschoning/espial
+        description: "Bookmark server for several user accounts"
       - url: https://github.com/karakeep-app/karakeep
         description: "Saves links, notes, images, and PDFs"
       - url: https://github.com/Kovah/LinkAce
@@ -383,9 +392,11 @@ categories:
       - url: https://github.com/sissbruecker/linkding
         description: "Bookmark manager with a small interface"
       - url: https://github.com/arran4/gobookmarks
+        description: "Start page that renders bookmarks from a text file"
       - url: https://github.com/omnivore-app/omnivore
         description: "Read-later app for articles"
       - url: https://github.com/goniszewski/grimoire
+        description: "Saves links locally and searches them later"
       - url: https://github.com/bouncepaw/betula
         description: "Federated bookmark manager"
   - name: Calendar
@@ -393,11 +404,15 @@ categories:
       - url: https://github.com/intri-in/manage-my-damn-life-nextjs
         description: "Web UI for CalDAV tasks and calendars"
       - url: https://github.com/jelmer/xandikos
+        description: "CalDAV and CardDAV server that stores data in Git"
       - url: https://github.com/Kozea/Radicale
+        description: "Shares calendars and contacts over CalDAV and CardDAV"
       - url: https://github.com/ridafkih/keeper.sh
         description: "Copies events between calendars"
       - url: https://github.com/sabre-io/Baikal
+        description: "CalDAV and CardDAV server for calendars and contacts"
       - url: https://github.com/sabre-io/dav
+        description: "PHP framework for WebDAV, CalDAV, and CardDAV servers"
       - url: https://github.com/tchapi/davis
         description: "CalDAV and CardDAV server with an admin UI"
       - url: https://github.com/sysoppl/Calendar-CE
@@ -417,6 +432,7 @@ categories:
           - url: https://github.com/givanz/Vvveb
             description: "CMS for websites, blogs, and shops"
           - url: https://github.com/joomla/joomla-cms
+            description: "CMS that builds websites and online applications"
           - url: https://github.com/LaWebcapsule/d9
           - url: https://github.com/modxcms/revolution
           - url: https://github.com/pimcore/pimcore
