@@ -677,44 +677,56 @@ categories:
           - url: https://github.com/dittofeed/dittofeed
             description: "Sends email, SMS, and other customer messages"
           - url: https://github.com/knadh/listmonk
-            description: "High performance, newsletter and mailing list manager"
+            description: "Newsletter and mailing list manager in one binary"
           - url: https://github.com/mautic/mautic
+            description: "Automates marketing campaigns for a business"
           - url: https://github.com/pentacent/keila
+            description: "Sends newsletters and collects sign-ups"
           - url: https://github.com/phpList/phplist3
             description: "Manager for email campaigns and newsletters"
           - url: https://github.com/sympa-community/sympa
+            description: "Mailing list manager with moderation and archives"
           - url: https://github.com/dcodesdev/LetterSpace
             description: "Newsletters for your own list"
       - name: Chat
         repos:
           - url: https://github.com/conversejs/converse.js
+            description: "XMPP chat client for the browser"
           - url: https://github.com/42wim/matterbridge
           - url: https://github.com/balzack/databag
+            description: "Federated messenger with encrypted topics"
           - url: https://github.com/element-hq/element-web
+            description: "Matrix client for web and desktop"
           - url: https://github.com/element-hq/synapse
+            description: "Matrix homeserver you run on your own server"
           - url: https://github.com/fluxerapp/fluxer
             description: "Free and instant messaging and VoIP chat app built for friends"
           - url: https://github.com/globaleaks/globaleaks-whistleblowing-software
-            description: "Platform for anonymous reports"
+            description: "Anonymous whistleblowing platform"
           - url: https://github.com/hyphanet/fred
+            description: "Peer-to-peer network for private publishing"
           - url: https://github.com/jeremyckahn/chitchatter
             description: "Secure peer-to-peer chat that is serverless, decentralized"
           - url: https://github.com/matrix-construct/tuwunel
+            description: "Matrix homeserver in Rust, successor to conduwuit"
           - url: https://github.com/mattermost/mattermost
             description: "Team chat for an organization"
           - url: https://github.com/RetroShare/RetroShare
           - url: https://github.com/rmyndharis/OpenWA
+            description: "WhatsApp API gateway you host yourself"
           - url: https://github.com/RocketChat/Rocket.Chat
-            description: "Team chat with bridges to other networks"
+            description: "Team chat with voice calls and federation"
           - url: https://github.com/SAMA-Communications/sama-server
-            description: "SAMA - but Advanced Messaging Alternative chat server"
+            description: "Chat server as an alternative to XMPP"
           - url: https://github.com/simplex-chat/simplex-chat
-            description: "SimpleX - the first messaging network operating without"
+            description: "Messaging network with no user identifiers"
           - url: https://github.com/SpectrumIM/spectrum2
           - url: https://github.com/stoatchat/self-hosted
+            description: "Docker files that deploy a full Stoat instance"
           - url: https://github.com/tinode/chat
             description: "Instant messaging server with a JSON API"
           - url: https://github.com/TokTok/c-toxcore
+            description: "Library for the serverless Tox messenger"
           - url: https://github.com/zulip/zulip
             description: "Team chat organized by topics"
           - url: https://github.com/TheZwiss/backspace
@@ -722,15 +734,18 @@ categories:
       - name: Notifications
         repos:
           - url: https://github.com/binwiederhier/ntfy
+            description: "Sends push notifications over HTTP PUT or POST"
           - url: https://github.com/caronc/apprise
             description: "Sends notifications to many services"
           - url: https://github.com/gotify/server
             description: "Server for sending and receiving messages in real-time per WebSocket"
           - url: https://github.com/notifo-io/notifo
           - url: https://github.com/novuhq/novu
+            description: "Sends product and agent messages to many channels"
           - url: https://github.com/pushbits/server
-            description: "Receive your important notifications immediately, over Matrix"
+            description: "Relays push notifications to you over Matrix"
           - url: https://github.com/appleboy/gorush
+            description: "Push notification server written in Go"
           - url: https://github.com/devkitshq/notifkit
             description: "Notification gateway for email, SMS, and push"
       - name: Live Chat
@@ -750,9 +765,11 @@ categories:
       - name: SIP
         repos:
           - url: https://github.com/asterisk/asterisk
+            description: "Phone system and telephony toolkit"
           - url: https://github.com/BelledonneCommunications/flexisip
             description: "SIP proxy and push gateway for VoIP"
           - url: https://github.com/fonoster/routr
+            description: "SIP proxy, location server, and registrar"
           - url: https://github.com/fusionpbx/fusionpbx
             description: "Web UI for a multi-tenant phone system"
           - url: https://github.com/kamailio/kamailio
@@ -760,18 +777,23 @@ categories:
           - url: https://github.com/OpenSIPS/opensips
             description: "SIP server for voice over IP"
           - url: https://github.com/signalwire/freeswitch
-            description: "Telecom stack for voice and video calls"
+            description: "Telecom stack for voice calls over IP"
           - url: https://github.com/sipcapture/homer
+            description: "Captures SIP and VoIP traffic for review"
           - url: https://github.com/restsend/rustpbx
+            description: "Phone system in Rust, controlled over HTTP"
       - name: Forums
         repos:
           - url: https://github.com/debiki/talkyard
             description: "Forum with chat and comments"
           - url: https://github.com/discourse/discourse
+            description: "Community forum with real-time discussion"
           - url: https://github.com/flarum/flarum
+            description: "Forum software for a website community"
           - url: https://github.com/loomio/loomio
           - url: https://github.com/mybb/mybb
           - url: https://github.com/NodeBB/NodeBB
+            description: "Forum on Node.js with real-time discussions"
           - url: https://github.com/NuSkooler/enigma-bbs
           - url: https://github.com/phpbb/phpbb
             description: "Bulletin board for a web community"
