@@ -1359,60 +1359,60 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Server for Squeezebox and compatible players [LMS-Community/slimserver](https://github.com/LMS-Community/slimserver) ☆`1,840`
 - Streams a music collection, with Subsonic and MusicBrainz [epoupon/lms](https://github.com/epoupon/lms) ☆`1,705`
 - Raspberry Pi audio player with a web interface for MPD [moode-player/moode](https://github.com/moode-player/moode) ☆`1,470`
-- Scrobble plays from multiple sources to multiple clients [FoxxMD/multi-scrobbler](https://github.com/FoxxMD/multi-scrobbler) ☆`1,427`
-- LibreTime: Radio Broadcast & Automation Platform [libretime/libretime](https://github.com/libretime/libretime) ☆`945`
+- Sends what you play from many sources to many services [FoxxMD/multi-scrobbler](https://github.com/FoxxMD/multi-scrobbler) ☆`1,427`
+- Runs an online or over-the-air radio station [libretime/libretime](https://github.com/libretime/libretime) ☆`945`
 - Serves audiobooks from folders on disk [izderadicka/audioserve](https://github.com/izderadicka/audioserve) ☆`867`
 - Music recommendations from your library [TheWicklowWolf/Lidify](https://github.com/TheWicklowWolf/Lidify) ☆`614`
-- Supysonic is a Python implementation of the Subsonic server API. [spl0k/supysonic](https://github.com/spl0k/supysonic) ☆`290`
+- Subsonic music server written in Python [spl0k/supysonic](https://github.com/spl0k/supysonic) ☆`290`
 - Music server for a folder of files [ParsonLabs/parson](https://github.com/ParsonLabs/parson) ☆`156`
-- BotWave - Your Raspberry Pi FM Network [dpipstudio/botwave](https://github.com/dpipstudio/botwave) ☆`149`
+- Broadcasts audio over FM from a Raspberry Pi [dpipstudio/botwave](https://github.com/dpipstudio/botwave) ☆`149`
 
 <a id="media--podcasts"></a>
 **Podcasts**
 
 - Podcast downloader and library [akhilrex/podgrab](https://github.com/akhilrex/podgrab) ☆`1,992`
 - Podcast server for a household [madeofpendletonwool/PinePods](https://github.com/madeofpendletonwool/PinePods) ☆`1,124`
-- A sleek and efficient podcast downloader. [SamTV12345/PodFetch](https://github.com/SamTV12345/PodFetch) ☆`526`
-- Vod2Pod-RSS converts a YouTube or Twitch channel into a podcast [madiele/vod2pod-rss](https://github.com/madiele/vod2pod-rss) ☆`396`
+- Downloads podcasts and plays them in the browser [SamTV12345/PodFetch](https://github.com/SamTV12345/PodFetch) ☆`526`
+- Turns a YouTube or Twitch channel into a podcast [madiele/vod2pod-rss](https://github.com/madiele/vod2pod-rss) ☆`396`
 
 <a id="media--managers"></a>
 **Managers**
 
-- Smart PVR for newsgroup and bittorrent users. [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr) ☆`17,976`
-- API Support for your favorite torrent trackers [Jackett/Jackett](https://github.com/Jackett/Jackett) ☆`16,496`
-- Peach: Local-first video metadata scraper and media manager. [peach-mitao/peach](https://github.com/peach-mitao/peach) ☆`15,672`
-- Movie organizer/manager for usenet and torrent users. [Radarr/Radarr](https://github.com/Radarr/Radarr) ☆`14,963`
+- Grabs new TV episodes from Usenet and BitTorrent [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr) ☆`17,976`
+- Proxies tracker searches for Sonarr, Radarr, and others [Jackett/Jackett](https://github.com/Jackett/Jackett) ☆`16,496`
+- Scrapes video metadata and manages the local library [peach-mitao/peach](https://github.com/peach-mitao/peach) ☆`15,672`
+- Grabs movies from Usenet and BitTorrent [Radarr/Radarr](https://github.com/Radarr/Radarr) ☆`14,963`
 - Media requests for Jellyfin, Plex, and Emby [seerr-team/seerr](https://github.com/seerr-team/seerr) ☆`13,462`
 - Indexer manager for the arr apps [Prowlarr/Prowlarr](https://github.com/Prowlarr/Prowlarr) ☆`7,734`
-- A Python based monitoring and tracking tool for Plex Media Server. [Tautulli/Tautulli](https://github.com/Tautulli/Tautulli) ☆`6,654`
-- Looks and smells like Sonarr but made for music. [Lidarr/Lidarr](https://github.com/Lidarr/Lidarr) ☆`5,876`
-- Your next YouTube media manager [kieraneglin/pinchflat](https://github.com/kieraneglin/pinchflat) ☆`5,494`
+- Monitors a Plex server and what people watch [Tautulli/Tautulli](https://github.com/Tautulli/Tautulli) ☆`6,654`
+- Grabs music from Usenet and BitTorrent [Lidarr/Lidarr](https://github.com/Lidarr/Lidarr) ☆`5,876`
 - Downloads subtitles for Sonarr and Radarr [morpheus65535/bazarr](https://github.com/morpheus65535/bazarr) ☆`4,477`
 - BitTorrent indexer and DHT crawler [bitmagnet-io/bitmagnet](https://github.com/bitmagnet-io/bitmagnet) ☆`4,498`
-- Want a Movie or TV Show on Plex/Emby/Jellyfin? Use Ombi! [Ombi-app/Ombi](https://github.com/Ombi-app/Ombi) ☆`4,110`
-- SABnzbd - The automated Usenet download tool [sabnzbd/sabnzbd](https://github.com/sabnzbd/sabnzbd) ☆`3,214`
-- Automatic Video Library Manager for TV Shows [pymedusa/Medusa](https://github.com/pymedusa/Medusa) ☆`2,006`
-- Web application for automatically downloading TV & Movies (w/ VPN) [lardbit/nefarious](https://github.com/lardbit/nefarious) ☆`1,320`
+- Lets people request movies, shows, and music [Ombi-app/Ombi](https://github.com/Ombi-app/Ombi) ☆`4,110`
+- Downloads, checks, and unpacks Usenet files [sabnzbd/sabnzbd](https://github.com/sabnzbd/sabnzbd) ☆`3,214`
+- Finds TV episodes and files them with metadata [pymedusa/Medusa](https://github.com/pymedusa/Medusa) ☆`2,006`
+- Downloads movies and TV, with an optional VPN [lardbit/nefarious](https://github.com/lardbit/nefarious) ☆`1,320`
 - Translates subtitle files to a chosen language [lingarr-translate/lingarr](https://github.com/lingarr-translate/lingarr) ☆`924`
-- Plex media downloader that brings content from any server to yours! [Reaparr/Reaparr](https://github.com/Reaparr/Reaparr) ☆`703`
+- Downloads Plex media from another server to yours [Reaparr/Reaparr](https://github.com/Reaparr/Reaparr) ☆`703`
 - Removes media that nobody has watched [rfsbraz/deleterr](https://github.com/rfsbraz/deleterr) ☆`338`
 - Searches the arr apps for missing media [av1155/houndarr](https://github.com/av1155/houndarr) ☆`316`
 
 <a id="media--downloaders"></a>
 **Downloaders**
 
-- A feature-rich command-line audio/video downloader [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ☆`213,761`
-- Best way to save what you love [imputnet/cobalt](https://github.com/imputnet/cobalt) ☆`47,798`
+- Command-line downloader for audio and video from many sites [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ☆`213,761`
+- Downloads a public file from a pasted link [imputnet/cobalt](https://github.com/imputnet/cobalt) ☆`47,798`
 - API for Douyin and TikTok downloads [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) ☆`21,806`
 - Video downloader for YouTube and other sites (web UI for yt-dlp) [alexta69/metube](https://github.com/alexta69/metube) ☆`15,426`
-- The free and open-source Download Manager written in pure Python [pyload/pyload](https://github.com/pyload/pyload) ☆`3,924`
+- Downloads YouTube channels and playlists on a schedule [kieraneglin/pinchflat](https://github.com/kieraneglin/pinchflat) ☆`5,494`
+- Manages downloads from file hosts, with a web UI [pyload/pyload](https://github.com/pyload/pyload) ☆`3,924`
 - Syncs YouTube channels and playlists to a locally hosted media server [meeb/tubesync](https://github.com/meeb/tubesync) ☆`2,823`
 - Downloads and organizes YouTube videos [DialmasterOrg/Youtarr](https://github.com/DialmasterOrg/Youtarr) ☆`1,879`
-- Friendly video downloader managing single video URL [EgalitarianMonkey/hometube](https://github.com/EgalitarianMonkey/hometube) ☆`1,579`
+- Downloads videos into a Plex or Jellyfin library [EgalitarianMonkey/hometube](https://github.com/EgalitarianMonkey/hometube) ☆`1,579`
 - Downloads and plays video from several sites [franklioxygen/MyTube](https://github.com/franklioxygen/MyTube) ☆`1,317`
 - Music downloader with a built-in player [henriquesebastiao/downtify](https://github.com/henriquesebastiao/downtify) ☆`1,307`
-- Find and download missing Lidarr albums via yt-dlp. [TheWicklowWolf/LidaTube](https://github.com/TheWicklowWolf/LidaTube) ☆`367`
-- Download Video or Audio from YouTube channels on a schedule [TheWicklowWolf/ChannelTube](https://github.com/TheWicklowWolf/ChannelTube) ☆`340`
+- Finds missing Lidarr albums and downloads them with yt-dlp [TheWicklowWolf/LidaTube](https://github.com/TheWicklowWolf/LidaTube) ☆`367`
+- Syncs YouTube channels to disk with yt-dlp [TheWicklowWolf/ChannelTube](https://github.com/TheWicklowWolf/ChannelTube) ☆`340`
 - Web UI that downloads YouTube videos to the server [nbr23/youtube-dl-server](https://github.com/nbr23/youtube-dl-server) ☆`321`
 - API that downloads video with yt-dlp [Totonyus/ydl_api_ng](https://github.com/Totonyus/ydl_api_ng) ☆`240`
 - Download queue for video, audio, and subtitles [hyeonsangjeon/youtube-dl-nas](https://github.com/hyeonsangjeon/youtube-dl-nas) ☆`204`
@@ -1422,8 +1422,8 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="media--watchlists"></a>
 **Watchlists**
 
-- A self hosted media tracker. [FuzzyGrim/Yamtrack](https://github.com/FuzzyGrim/Yamtrack) ☆`3,907`
-- Roll your own tracker! [IgnisDa/ryot](https://github.com/IgnisDa/ryot) ☆`3,684`
+- Tracks movies, shows, anime, manga, and games [FuzzyGrim/Yamtrack](https://github.com/FuzzyGrim/Yamtrack) ☆`3,907`
+- Tracks books, shows, games, and workouts [IgnisDa/ryot](https://github.com/IgnisDa/ryot) ☆`3,684`
 - Watched list for all your content (movies, tv series, anime, games) [sbondCo/Watcharr](https://github.com/sbondCo/Watcharr) ☆`1,620`
 - Watchlist for movies and series [bonukai/MediaTracker](https://github.com/bonukai/MediaTracker) ☆`940`
 - Log of movies you watched, with ratings [leepeuker/movary](https://github.com/leepeuker/movary) ☆`795`
@@ -1991,7 +1991,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. A feature-rich command-line audio/video downloader [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ☆`213,761`
+1. Command-line downloader for audio and video from many sites [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ☆`213,761`
 1. Runs open models on your machine or in the cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`189,542`
 1. Generates and edits Stable Diffusion images [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ☆`165,412`
 1. Visual builder for AI agents and workflows [langflow-ai/langflow](https://github.com/langflow-ai/langflow) ☆`157,151`
@@ -2046,7 +2046,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Git service you run from one binary [gogs/gogs](https://github.com/gogs/gogs) ☆`48,036`
 1. Chat UI for many models, with agents and tools [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`47,954`
 1. Schedules and monitors data pipelines [apache/airflow](https://github.com/apache/airflow) ☆`47,867`
-1. Best way to save what you love [imputnet/cobalt](https://github.com/imputnet/cobalt) ☆`47,798`
+1. Downloads a public file from a pasted link [imputnet/cobalt](https://github.com/imputnet/cobalt) ☆`47,798`
 1. Desktop app for local language models, with an API [oobabooga/textgen](https://github.com/oobabooga/textgen) ☆`47,756`
 1. Aggregates many sources and serves them as RSS [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) ☆`47,590`
 1. Knowledge workspace for notes and documents [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) ☆`47,587`
