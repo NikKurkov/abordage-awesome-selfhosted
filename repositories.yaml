@@ -1521,6 +1521,10 @@ categories:
             description: "Web UI for qBittorrent"
           - url: https://github.com/BioHazard786/warpdrop
             description: "Peer-to-peer file drop over WebRTC"
+          - url: https://github.com/SnapDrop/snapdrop
+            description: "Shares files with nearby devices in the browser"
+          - url: https://github.com/tonyantony300/dashbeam
+            description: "Sends files directly between devices, with no cloud copy"
       - name: Sync
         repos:
           - url: https://github.com/bcpierce00/unison
@@ -1576,12 +1580,8 @@ categories:
           - url: https://github.com/Tanq16/local-content-share
             description: "Shares files on the local network"
           - url: https://github.com/TobySuch/Shifter
-          - url: https://github.com/tonyantony300/dashbeam
-            description: "Sends files directly between devices, with no cloud copy"
           - url: https://github.com/TuroYT/snowshare
             description: "Secure file and link sharing platform built with Next.js, Prisma"
-          - url: https://github.com/SnapDrop/snapdrop
-            description: "Shares files with nearby devices in the browser"
           - url: https://github.com/damian-krychowski/plikshare
             description: "File sharing on disk or S3"
   - name: Games
