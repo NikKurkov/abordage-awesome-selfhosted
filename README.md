@@ -1239,28 +1239,28 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Identity and access management for applications [keycloak/keycloak](https://github.com/keycloak/keycloak) ☆`38,280`
 - Single sign-on and multi-factor portal for web apps [authelia/authelia](https://github.com/authelia/authelia) ☆`29,856`
-- The authentication glue you need. [goauthentik/authentik](https://github.com/goauthentik/authentik) ☆`26,595`
-- ZITADEL - Identity infrastructure, simplified for you. [zitadel/zitadel](https://github.com/zitadel/zitadel) ☆`15,734`
+- Signs users in with SAML, OAuth, LDAP, and RADIUS [goauthentik/authentik](https://github.com/goauthentik/authentik) ☆`26,595`
+- Signs users in with passkeys, OIDC, SAML, and SCIM [zitadel/zitadel](https://github.com/zitadel/zitadel) ☆`15,734`
 - Proxy that adds OAuth login [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy) ☆`15,441`
 - Identity service for SSO and users [casdoor/casdoor](https://github.com/casdoor/casdoor) ☆`15,051`
 - Login and user management service [logto-io/logto](https://github.com/logto-io/logto) ☆`15,038`
-- Apereo CAS - Identity & Single Sign On for all earthlings and beyond. [apereo/cas](https://github.com/apereo/cas) ☆`11,410`
-- Light LDAP implementation [lldap/lldap](https://github.com/lldap/lldap) ☆`6,711`
-- Kanidm: A simple, secure, and fast identity management platform [kanidm/kanidm](https://github.com/kanidm/kanidm) ☆`5,642`
+- Single sign-on over CAS, SAML, OAuth, and OpenID [apereo/cas](https://github.com/apereo/cas) ☆`11,410`
+- LDAP login server with a web page for users [lldap/lldap](https://github.com/lldap/lldap) ☆`6,711`
+- Stores users and signs them in for your other apps [kanidm/kanidm](https://github.com/kanidm/kanidm) ☆`5,642`
 - Monorepo for Mozilla Accounts (formerly Firefox Accounts) [mozilla/fxa](https://github.com/mozilla/fxa) ☆`697`
 ## Inventory
 
 - Groceries and household stock for a home [grocy/grocy](https://github.com/grocy/grocy) ☆`9,736`
-- Open Source Inventory Management System [inventree/InvenTree](https://github.com/inventree/InvenTree) ☆`8,071`
+- Tracks parts and stock, with a web UI and an API [inventree/InvenTree](https://github.com/inventree/InvenTree) ☆`8,071`
 - Home inventory and organization [sysadminsmedia/homebox](https://github.com/sysadminsmedia/homebox) ☆`8,068`
 - Warehouse management for stock and orders [GreaterWMS/GreaterWMS](https://github.com/GreaterWMS/GreaterWMS) ☆`4,481`
-- Keep track of your inventory of 3D-printer filament spools. [Donkie/Spoolman](https://github.com/Donkie/Spoolman) ☆`3,146`
+- Tracks 3D-printer filament spools and how much is left [Donkie/Spoolman](https://github.com/Donkie/Spoolman) ☆`3,146`
 - Inventory for electronic parts [Part-DB/Part-DB-server](https://github.com/Part-DB/Part-DB-server) ☆`1,879`
 - Tracks warranties and their expiry dates [sassanix/Warracker](https://github.com/sassanix/Warracker) ☆`1,587`
 - Catalog for collections of any kind [benjaminjonard/koillection](https://github.com/benjaminjonard/koillection) ☆`1,367`
-- A Stupid Simple Asset Tracker [DumbWareio/DumbAssets](https://github.com/DumbWareio/DumbAssets) ☆`1,248`
-- Collection management platform for collectors [Kyonew/DVinyl](https://github.com/Kyonew/DVinyl) ☆`318`
-- Self-hosted home inventory management. Track everything. Lose nothing. [lmmendes/attic](https://github.com/lmmendes/attic) ☆`186`
+- Tracks assets, their parts, warranties, and upkeep [DumbWareio/DumbAssets](https://github.com/DumbWareio/DumbAssets) ☆`1,248`
+- Catalogs records, books, films, games, and other things [Kyonew/DVinyl](https://github.com/Kyonew/DVinyl) ☆`318`
+- Catalogs what a household owns, and where it sits [lmmendes/attic](https://github.com/lmmendes/attic) ☆`186`
 - Pantry tracker with expiry dates [dadaloop82/EverShelf](https://github.com/dadaloop82/EverShelf) ☆`161`
 - Warehouse inventory [Inventoros/Inventoros](https://github.com/Inventoros/Inventoros) ☆`121`
 - Inventory manager for parts and stock [Epic-Breakfast-Productions/OpenQuarterMaster](https://github.com/Epic-Breakfast-Productions/OpenQuarterMaster) ☆`83`
@@ -1268,34 +1268,34 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Workspace for notes, wikis, and projects [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ☆`80,115`
 - Knowledge workspace for notes and documents [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) ☆`47,587`
-- NOW MANAGED ON CODEBERG [BookStackApp/BookStack](https://github.com/BookStackApp/BookStack) ☆`19,161`
+- Stores and organizes documentation [BookStackApp/BookStack](https://github.com/BookStackApp/BookStack) ☆`19,161`
 - Collaborative editor for a team's documents [suitenumerique/docs](https://github.com/suitenumerique/docs) ☆`17,026`
 - Malleable knowledge base for you and your team [silverbulletmd/silverbullet](https://github.com/silverbulletmd/silverbullet) ☆`6,755`
-- Your Self-Hosted Knowledge Base [gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) ☆`2,899`
-- Search and browse documents and data; find the people and companies [alephdata/aleph](https://github.com/alephdata/aleph) ☆`2,524`
+- Writes and organizes markdown notes on your server [gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) ☆`2,899`
+- Searches documents and structured data, and the people in them [alephdata/aleph](https://github.com/alephdata/aleph) ☆`2,524`
 - Local-first workspace for documents, tables, and files [ontola/atomic-server](https://github.com/ontola/atomic-server) ☆`1,647`
-- Most popular electronic lab notebook for research labs [elabftw/elabftw](https://github.com/elabftw/elabftw) ☆`1,510`
-- Host your docs. Simple. Versioned. Fancy. [docat-org/docat](https://github.com/docat-org/docat) ☆`916`
-- Knowledgehouse for your company [marmotdata/marmot](https://github.com/marmotdata/marmot) ☆`649`
+- Lab notebook for experiments, plus a database of lab objects [elabftw/elabftw](https://github.com/elabftw/elabftw) ☆`1,510`
+- Hosts documentation projects, each in several versions [docat-org/docat](https://github.com/docat-org/docat) ☆`916`
+- Catalogs tables, dashboards, and pipelines, and their owners [marmotdata/marmot](https://github.com/marmotdata/marmot) ☆`649`
 - Shared mind maps for a team [b310-digital/teammapper](https://github.com/b310-digital/teammapper) ☆`533`
 - Knowledge base in PHP and MySQL [michaelstaake/LibreKB](https://github.com/michaelstaake/LibreKB) ☆`63`
 ## Language
 
-- Free and Machine Translation API [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) ☆`17,933`
-- Style and Grammar Checker for 25+ Languages [languagetool-org/languagetool](https://github.com/languagetool-org/languagetool) ☆`15,340`
-- An open-source, self-hosted Japanese Immersion Toolkit [svdC1/mirumoji](https://github.com/svdC1/mirumoji) ☆`46`
+- Translates text with Argos, not Google or Azure [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) ☆`17,933`
+- Checks style and grammar in more than 25 languages [languagetool-org/languagetool](https://github.com/languagetool-org/languagetool) ☆`15,340`
+- Tools for learning Japanese through immersion [svdC1/mirumoji](https://github.com/svdC1/mirumoji) ☆`46`
 ## Learning
 
-- Moodle - the world's open source learning platform [moodle/moodle](https://github.com/moodle/moodle) ☆`7,693`
-- The open LMS by Instructure, Inc. [instructure/canvas-lms](https://github.com/instructure/canvas-lms) ☆`6,941`
+- Learning site for teachers, administrators, and students [moodle/moodle](https://github.com/moodle/moodle) ☆`7,693`
+- Learning management system from Instructure [instructure/canvas-lms](https://github.com/instructure/canvas-lms) ☆`6,941`
 - Learning platform for courses and classes [chamilo/chamilo-lms](https://github.com/chamilo/chamilo-lms) ☆`1,034`
-- DOMjudge programming contest jury system [DOMjudge/domjudge](https://github.com/DOMjudge/domjudge) ☆`928`
+- Runs a programming contest with ICPC and IOI scoring [DOMjudge/domjudge](https://github.com/DOMjudge/domjudge) ☆`928`
 - School management for teachers, students, and parents [GibbonEdu/core](https://github.com/GibbonEdu/core) ☆`647`
-- GitHub repository for official ILIAS release branches [ILIAS-eLearning/ILIAS](https://github.com/ILIAS-eLearning/ILIAS) ☆`513`
-- Learning Management System OpenOlat [OpenOLAT/OpenOLAT](https://github.com/OpenOLAT/OpenOLAT) ☆`454`
-- RELATE is an Environment for Learning And TEaching [inducer/relate](https://github.com/inducer/relate) ☆`440`
-- Secure and automated exercises assessment platform using your own [INGInious/INGInious](https://github.com/INGInious/INGInious) ☆`244`
-- Open eClass [gunet/openeclass](https://github.com/gunet/openeclass) ☆`172`
+- Learning management system for courses on the web [ILIAS-eLearning/ILIAS](https://github.com/ILIAS-eLearning/ILIAS) ☆`513`
+- Web system for teaching, tests, and communication [OpenOLAT/OpenOLAT](https://github.com/OpenOLAT/OpenOLAT) ☆`454`
+- Courseware that grades code, with a calendar and grade book [inducer/relate](https://github.com/inducer/relate) ☆`440`
+- Grades student code in Docker, for Moodle or edX too [INGInious/INGInious](https://github.com/INGInious/INGInious) ☆`244`
+- Course site that stores and presents teaching materials [gunet/openeclass](https://github.com/gunet/openeclass) ☆`172`
 - Learning platform you host yourself [Selleo/mentingo](https://github.com/Selleo/mentingo) ☆`118`
 - Runs longitudinal studies on participants' phones [KL-Psychological-Methodology/ESMira](https://github.com/KL-Psychological-Methodology/ESMira) ☆`31`
 ## Manufacturing
