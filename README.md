@@ -633,73 +633,73 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Forum software for a website community [flarum/flarum](https://github.com/flarum/flarum) ☆`16,446`
 - Forum on Node.js with real-time discussions [NodeBB/NodeBB](https://github.com/NodeBB/NodeBB) ☆`15,260`
 - Forum application [rafalp/Misago](https://github.com/rafalp/Misago) ☆`2,779`
-- A classic Forum Software in Python using Flask. [flaskbb/flaskbb](https://github.com/flaskbb/flaskbb) ☆`2,663`
-- Loomio is a collaborative decision-making tool [loomio/loomio](https://github.com/loomio/loomio) ☆`2,638`
+- Forum in Python, built with Flask [flaskbb/flaskbb](https://github.com/flaskbb/flaskbb) ☆`2,663`
+- Groups discuss a proposal and vote on it [loomio/loomio](https://github.com/loomio/loomio) ☆`2,638`
 - Bulletin board for a web community [phpbb/phpbb](https://github.com/phpbb/phpbb) ☆`2,114`
 - Forum with chat and comments [debiki/talkyard](https://github.com/debiki/talkyard) ☆`1,814`
-- MyBB is a free and open source forum software. [mybb/mybb](https://github.com/mybb/mybb) ☆`1,250`
+- Forum software written in PHP [mybb/mybb](https://github.com/mybb/mybb) ☆`1,250`
 - Forum software for a web community [SimpleMachines/SMF](https://github.com/SimpleMachines/SMF) ☆`763`
-- ENiGMA½ BBS Software [NuSkooler/enigma-bbs](https://github.com/NuSkooler/enigma-bbs) ☆`684`
+- BBS software you run on Node.js [NuSkooler/enigma-bbs](https://github.com/NuSkooler/enigma-bbs) ☆`684`
 
 <a id="communication--networks"></a>
 **Networks**
 
-- Your self-hosted, globally interconnected microblogging community [mastodon/mastodon](https://github.com/mastodon/mastodon) ☆`50,693`
-- The ultimate agentic social media scheduling tool [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,284`
-- A decentralised discussion platform for communities. [LemmyNet/lemmy](https://github.com/LemmyNet/lemmy) ☆`14,702`
-- A privacy-aware, distributed, open source social network. [diaspora/diaspora](https://github.com/diaspora/diaspora) ☆`13,647`
+- Federated microblog for text, photos, and video [mastodon/mastodon](https://github.com/mastodon/mastodon) ☆`50,693`
+- Schedules social posts and shows analytics [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,284`
+- Federated forum for links and discussions [LemmyNet/lemmy](https://github.com/LemmyNet/lemmy) ☆`14,702`
+- Distributed social network built for privacy [diaspora/diaspora](https://github.com/diaspora/diaspora) ☆`13,647`
 - Federated social network [misskey-dev/misskey](https://github.com/misskey-dev/misskey) ☆`11,422`
-- Photo Sharing. For Everyone. [pixelfed/pixelfed](https://github.com/pixelfed/pixelfed) ☆`7,160`
+- Federated network for sharing photos [pixelfed/pixelfed](https://github.com/pixelfed/pixelfed) ☆`7,160`
 - Social network for a company or community [humhub/humhub](https://github.com/humhub/humhub) ☆`6,796`
-- Movim - Decentralized social platform [movim/movim](https://github.com/movim/movim) ☆`2,083`
-- A social networking engine in PHP/MySQL [Elgg/Elgg](https://github.com/Elgg/Elgg) ☆`1,680`
-- Friendica Communications Platform [friendica/friendica](https://github.com/friendica/friendica) ☆`1,703`
-- Social Network (OSSN) is a social [opensource-socialnetwork/opensource-socialnetwork](https://github.com/opensource-socialnetwork/opensource-socialnetwork) ☆`1,262`
+- Blogging and chat on top of XMPP [movim/movim](https://github.com/movim/movim) ☆`2,083`
+- Framework for building social websites [Elgg/Elgg](https://github.com/Elgg/Elgg) ☆`1,680`
+- Social network that reaches the fediverse [friendica/friendica](https://github.com/friendica/friendica) ☆`1,703`
+- Social network you host yourself [opensource-socialnetwork/opensource-socialnetwork](https://github.com/opensource-socialnetwork/opensource-socialnetwork) ☆`1,262`
 - Social features for a WordPress site [buddypress/buddypress](https://github.com/buddypress/buddypress) ☆`258`
 - ActivityPub bridge for a static site [importantimport/hatsu](https://github.com/importantimport/hatsu) ☆`259`
-- Free and social platform for local communities [carlnewton/habitat](https://github.com/carlnewton/habitat) ☆`163`
+- Social platform for a local community [carlnewton/habitat](https://github.com/carlnewton/habitat) ☆`163`
 
 <a id="communication--comments"></a>
 **Comments**
 
-- Comment engine [umputun/remark42](https://github.com/umputun/remark42) ☆`5,660`
-- A Disqus alternative [isso-comments/isso](https://github.com/isso-comments/isso) ☆`5,315`
-- A Simple, Safe Comment System [walinejs/waline](https://github.com/walinejs/waline) ☆`3,164`
-- Comment system with a lean backend [twikoojs/twikoo](https://github.com/twikoojs/twikoo) ☆`2,319`
+- Embeds comments in a blog or article [umputun/remark42](https://github.com/umputun/remark42) ☆`5,660`
+- Comment server meant to replace Disqus [isso-comments/isso](https://github.com/isso-comments/isso) ☆`5,315`
+- Comment system with its own backend [walinejs/waline](https://github.com/walinejs/waline) ☆`3,164`
+- Comment system you embed in a site [twikoojs/twikoo](https://github.com/twikoojs/twikoo) ☆`2,319`
 - Comment system for a blog or website [ArtalkJS/Artalk](https://github.com/ArtalkJS/Artalk) ☆`2,379`
-- A better commenting experience from Vox Media [coralproject/talk](https://github.com/coralproject/talk) ☆`2,008`
-- Comment system for static sites [devrsi0n/chirpy](https://github.com/devrsi0n/chirpy) ☆`601`
+- Comment platform with moderation tools [coralproject/talk](https://github.com/coralproject/talk) ☆`2,008`
+- Comment system built to skip tracking [devrsi0n/chirpy](https://github.com/devrsi0n/chirpy) ☆`601`
 
 <a id="communication--questions"></a>
 **Questions**
 
 - Question-and-answer site for a team or community [apache/answer](https://github.com/apache/answer) ☆`15,724`
-- The Stack Overflow clone for your team (self-hosted or hosted) [Erudika/scoold](https://github.com/Erudika/scoold) ☆`919`
-- Q&A-based community knowledge-sharing software [codidact/qpixel](https://github.com/codidact/qpixel) ☆`444`
+- Team question site inspired by Stack Overflow [Erudika/scoold](https://github.com/Erudika/scoold) ☆`919`
+- Question site that hosts many communities [codidact/qpixel](https://github.com/codidact/qpixel) ☆`444`
 
 <a id="communication--video-calls"></a>
 **Video Calls**
 
 - Video meetings in the browser [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) ☆`30,382`
-- End-to-end realtime stack for connecting humans and AI [livekit/livekit](https://github.com/livekit/livekit) ☆`22,542`
+- WebRTC server for voice, video, and AI [livekit/livekit](https://github.com/livekit/livekit) ☆`22,542`
 - Virtual classroom for live teaching [bigbluebutton/bigbluebutton](https://github.com/bigbluebutton/bigbluebutton) ☆`9,296`
-- Janus WebRTC Server [meetecho/janus-gateway](https://github.com/meetecho/janus-gateway) ☆`9,216`
+- General-purpose WebRTC server [meetecho/janus-gateway](https://github.com/meetecho/janus-gateway) ☆`9,216`
 - Low-latency voice chat [mumble-voip/mumble](https://github.com/mumble-voip/mumble) ☆`8,457`
 - Peer-to-peer video calls in the browser [miroslavpejic85/mirotalk](https://github.com/miroslavpejic85/mirotalk) ☆`4,874`
 - WebRTC video router for meetings [jitsi/jitsi-videobridge](https://github.com/jitsi/jitsi-videobridge) ☆`3,116`
-- WebRTC video conferencing platform for real-time [miroslavpejic85/mirotalksfu](https://github.com/miroslavpejic85/mirotalksfu) ☆`3,176`
-- The Galène videoconference server [jech/galene](https://github.com/jech/galene) ☆`1,460`
-- Mirror of Apache Openmeetings [apache/openmeetings](https://github.com/apache/openmeetings) ☆`693`
+- Video meetings routed by a media server [miroslavpejic85/mirotalksfu](https://github.com/miroslavpejic85/mirotalksfu) ☆`3,176`
+- Videoconference server that is easy to run [jech/galene](https://github.com/jech/galene) ☆`1,460`
+- Video meetings with a shared whiteboard [apache/openmeetings](https://github.com/apache/openmeetings) ☆`693`
 - Video conferencing on LiveKit [mynaparrot/plugNmeet-server](https://github.com/mynaparrot/plugNmeet-server) ☆`582`
 - One-to-one video calls in the browser [miroslavpejic85/mirotalkc2c](https://github.com/miroslavpejic85/mirotalkc2c) ☆`522`
 
 <a id="communication--webmail"></a>
 **Webmail**
 
-- The Roundcube Webmail suite [roundcube/roundcubemail](https://github.com/roundcube/roundcubemail) ☆`7,326`
+- Browser mail client for IMAP accounts [roundcube/roundcubemail](https://github.com/roundcube/roundcubemail) ☆`7,326`
 - All your email, from all your accounts, in one place [cypht-org/cypht](https://github.com/cypht-org/cypht) ☆`1,841`
-- Simple, modern & fast web-based email client [the-djmaze/snappymail](https://github.com/the-djmaze/snappymail) ☆`1,782`
-- Webmail client for JMAP [bulwarkmail/webmail](https://github.com/bulwarkmail/webmail) ☆`1,628`
+- Webmail client forked from RainLoop [the-djmaze/snappymail](https://github.com/the-djmaze/snappymail) ☆`1,782`
+- Webmail client for Stalwart over JMAP [bulwarkmail/webmail](https://github.com/bulwarkmail/webmail) ☆`1,628`
 - Webmail with calendar and contacts [kurrier-org/kurrier](https://github.com/kurrier-org/kurrier) ☆`1,081`
 
 <a id="communication--xmpp-servers"></a>
@@ -2038,7 +2038,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Ask questions about company data and chart the answers [metabase/metabase](https://github.com/metabase/metabase) ☆`50,842`
 1. Create agents that monitor and act on your behalf [huginn/huginn](https://github.com/huginn/huginn) ☆`50,735`
 1. OpenAI-compatible API for models on your hardware [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,719`
-1. Your self-hosted, globally interconnected microblogging community [mastodon/mastodon](https://github.com/mastodon/mastodon) ☆`50,693`
+1. Federated microblog for text, photos, and video [mastodon/mastodon](https://github.com/mastodon/mastodon) ☆`50,693`
 1. Community Cal.com for personal scheduling, not production [calcom/cal.diy](https://github.com/calcom/cal.diy) ☆`50,655`
 1. Turns scans into a searchable document archive [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) ☆`49,055`
 1. Low-code platform for enterprise apps [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) ☆`48,740`
@@ -2060,7 +2060,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Self-hosted game stream host for Moonlight. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,525`
 1. The API and AI Gateway [Kong/kong](https://github.com/Kong/kong) ☆`44,462`
 1. The Internet Computer! Free, Open-Source, and Self-Hostable. [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,330`
-1. The ultimate agentic social media scheduling tool [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,284`
+1. Schedules social posts and shows analytics [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,284`
 1. QBittorrent BitTorrent client [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,248`
 1. Free and Open Source Enterprise Resource Planning (ERP) [frappe/erpnext](https://github.com/frappe/erpnext) ☆`41,968`
 1. Collection of handy online tools for developers, with great UX. [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ☆`41,456`
