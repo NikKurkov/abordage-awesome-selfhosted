@@ -1860,6 +1860,8 @@ categories:
         description: "Local-first workspace for documents, tables, and files"
       - url: https://github.com/siyuan-note/siyuan
         description: "Knowledge workspace for notes and documents"
+      - url: https://github.com/TriliumNext/Trilium
+        description: "Hierarchical notes for a large personal knowledge base"
       - url: https://github.com/suitenumerique/docs
         description: "Collaborative editor for a team's documents"
       - url: https://github.com/silverbulletmd/silverbullet
@@ -2463,8 +2465,6 @@ categories:
         description: "Server for the Standard Notes clients"
       - url: https://github.com/Tenebrie/neverkin
         description: "Collaborative writing for a fictional world"
-      - url: https://github.com/TriliumNext/Trilium
-        description: "Hierarchical notes for a large personal knowledge base"
       - url: https://github.com/usememos/memos
         description: "Notes, captured quickly and kept on your server"
       - url: https://github.com/ericerkz/kept
