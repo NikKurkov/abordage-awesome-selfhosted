@@ -1525,6 +1525,8 @@ categories:
             description: "Shares files with nearby devices in the browser"
           - url: https://github.com/tonyantony300/dashbeam
             description: "Sends files directly between devices, with no cloud copy"
+          - url: https://github.com/hariharjeevan/cheezypizza
+            description: "Browser-to-browser file transfer over WebRTC"
       - name: Sync
         repos:
           - url: https://github.com/bcpierce00/unison
@@ -1553,8 +1555,6 @@ categories:
             description: "Hosts screenshots, pastes, and short links"
           - url: https://github.com/Forceu/gokapi
             description: "File sharing with expiry and encryption"
-          - url: https://github.com/hariharjeevan/cheezypizza
-            description: "Browser-to-browser file transfer over WebRTC"
           - url: https://github.com/HaschekSolutions/pictshare
             description: "Image host with resizing"
           - url: https://github.com/ihexxa/quickshare
