@@ -286,7 +286,9 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Backend you add to a Node.js app, or run alone [parse-community/parse-server](https://github.com/parse-community/parse-server) ☆`21,403`
 - Postgres backend with a GraphQL API [nhost/nhost](https://github.com/nhost/nhost) ☆`9,404`
 - Backend for auth and data, as one executable [trailbaseio/trailbase](https://github.com/trailbaseio/trailbase) ☆`5,798`
+- Generic JSON document store with sharing and synchronisation [Kinto/kinto](https://github.com/Kinto/kinto) ☆`4,425`
 - Postgres backend with auth, files, and an LLM gateway [butterbase-ai/butterbase](https://github.com/butterbase-ai/butterbase) ☆`3,035`
+- Multitenant backend for storing and querying objects [Erudika/para](https://github.com/Erudika/para) ☆`576`
 
 <a id="app-platforms--images"></a>
 **Images**
@@ -776,21 +778,19 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Database management in a single PHP file [vrana/adminer](https://github.com/vrana/adminer) ☆`7,983`
 - Database you build in the browser, without code [baserow/baserow](https://github.com/baserow/baserow) ☆`6,454`
 - Database studio in the browser [outerbase/studio](https://github.com/outerbase/studio) ☆`6,016`
-- Cloud Database Manager [dbeaver/cloudbeaver](https://github.com/dbeaver/cloudbeaver) ☆`5,260`
-- Spreadsheet-like interface that lets users of all [mathesar-foundation/mathesar](https://github.com/mathesar-foundation/mathesar) ☆`5,197`
-- Generic JSON document store with sharing and synchronisation [Kinto/kinto](https://github.com/Kinto/kinto) ☆`4,425`
-- Explore, document and optimize any database [azimuttapp/azimutt](https://github.com/azimuttapp/azimutt) ☆`2,204`
-- Secure Vault for Customer PII/PHI/PCI/KYC Records [securitybunker/databunker](https://github.com/securitybunker/databunker) ☆`1,499`
+- Web interface for managing SQL databases [dbeaver/cloudbeaver](https://github.com/dbeaver/cloudbeaver) ☆`5,260`
+- Spreadsheet interface for PostgreSQL data [mathesar-foundation/mathesar](https://github.com/mathesar-foundation/mathesar) ☆`5,197`
+- Explores a database schema and its data [azimuttapp/azimutt](https://github.com/azimuttapp/azimutt) ☆`2,204`
+- Stores and tokenizes personal records [securitybunker/databunker](https://github.com/securitybunker/databunker) ☆`1,499`
 - Database client for several engines, in the browser [libredb/libredb-studio](https://github.com/libredb/libredb-studio) ☆`1,393`
 - Draws a database schema and generates SQL [stackrender/stackrender](https://github.com/stackrender/stackrender) ☆`564`
-- The open source | Next Generation database editor [cin12211/orca-q](https://github.com/cin12211/orca-q) ☆`231`
+- Database editor for SQL engines and Redis [cin12211/orca-q](https://github.com/cin12211/orca-q) ☆`231`
 - Panel for running your own databases [databasifylabs/databasify](https://github.com/databasifylabs/databasify) ☆`147`
-- Low-code database framework that fits your needs [limbas/limbas](https://github.com/limbas/limbas) ☆`59`
 ## Design
 
 - Virtual whiteboard for sketching hand-drawn like diagrams [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) ☆`137,070`
 - Design and prototype tool for product teams [penpot/penpot](https://github.com/penpot/penpot) ☆`63,273`
-- Draw.io is a JavaScript, client-side editor for general diagramming. [jgraph/drawio](https://github.com/jgraph/drawio) ☆`9,795`
+- Diagram and whiteboard editor in the browser [jgraph/drawio](https://github.com/jgraph/drawio) ☆`9,795`
 - Shared whiteboard in the browser [lovasoa/whitebophir](https://github.com/lovasoa/whitebophir) ☆`2,697`
 ## Development
 
@@ -800,45 +800,42 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - API client that runs in the browser [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) ☆`81,051`
 - API gateway for LLM providers [QuantumNous/new-api](https://github.com/QuantumNous/new-api) ☆`53,063`
-- The API and AI Gateway [Kong/kong](https://github.com/Kong/kong) ☆`44,462`
+- API gateway for HTTP, LLM, and MCP traffic [Kong/kong](https://github.com/Kong/kong) ☆`44,462`
 - LLM API gateway and quota manager [songquanpeng/one-api](https://github.com/songquanpeng/one-api) ☆`37,526`
 - GraphQL API in front of your databases [hasura/graphql-engine](https://github.com/hasura/graphql-engine) ☆`32,119`
-- The Cloud-Native API Gateway and AI Gateway [apache/apisix](https://github.com/apache/apisix) ☆`17,405`
+- API gateway with dynamic routing and plugins [apache/apisix](https://github.com/apache/apisix) ☆`17,405`
 - Realtime messaging server for application clients [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) ☆`11,075`
-- API and AI Gateway supporting REST, GraphQL, TCP, gRPC and MCP [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk) ☆`10,910`
+- API gateway for REST, GraphQL, gRPC, and MCP [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk) ☆`10,910`
 - Framework for assembling an API gateway [luraproject/lura](https://github.com/luraproject/lura) ☆`6,809`
-- The open source and enterprise-ready webhooks service [svix/svix-webhooks](https://github.com/svix/svix-webhooks) ☆`3,522`
-- Realtime server for reliable two-way communication to power-up any [anycable/anycable](https://github.com/anycable/anycable) ☆`2,395`
-- Self-Hosted API Management for Builders [apioo/fusio](https://github.com/apioo/fusio) ☆`2,134`
+- Sends webhooks and retries failed deliveries [svix/svix-webhooks](https://github.com/svix/svix-webhooks) ☆`3,522`
+- Realtime server for WebSockets and SSE [anycable/anycable](https://github.com/anycable/anycable) ☆`2,395`
+- API gateway with a developer portal [apioo/fusio](https://github.com/apioo/fusio) ☆`2,134`
 - API layer in front of your databases [dreamfactorysoftware/dreamfactory](https://github.com/dreamfactorysoftware/dreamfactory) ☆`1,793`
 - Gateway in front of several LLM providers [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) ☆`1,457`
-- Multitenant backend for storing and querying objects [Erudika/para](https://github.com/Erudika/para) ☆`576`
-- Turn multiple data sources into a single GraphQL API [exogee-technology/graphweaver](https://github.com/exogee-technology/graphweaver) ☆`556`
+- Turns many data sources into one GraphQL API [exogee-technology/graphweaver](https://github.com/exogee-technology/graphweaver) ☆`556`
 - Hosts webhooks, APIs, and scheduled scripts [rapidforge-io/rapidforge](https://github.com/rapidforge-io/rapidforge) ☆`44`
-- Extensible API Gateway written in Go [capricont/aastro](https://github.com/capricont/aastro) ☆`25`
+- API gateway with plugins, configured in YAML [capricont/aastro](https://github.com/capricont/aastro) ☆`25`
 
 <a id="development--ci"></a>
 **CI**
 
-- Git hosting and CI on your own server [harness/harness](https://github.com/harness/harness) ☆`39,041`
-- Jenkins automation server [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) ☆`26,851`
+- Automation server for build and delivery pipelines [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) ☆`26,851`
 - CI engine for pipelines from your repositories [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) ☆`8,338`
-- CI system that runs pipelines from your repos [concourse/concourse](https://github.com/concourse/concourse) ☆`7,943`
+- Automation system that runs CI pipelines [concourse/concourse](https://github.com/concourse/concourse) ☆`7,943`
 - CI and deploy in one binary [huangchengsir/pipewright](https://github.com/huangchengsir/pipewright) ☆`180`
 
 <a id="development--editors"></a>
 **Editors**
 
 - VS Code in the browser [coder/code-server](https://github.com/coder/code-server) ☆`80,044`
-- Secure environments for developers and their agents [coder/coder](https://github.com/coder/coder) ☆`17,591`
-- JupyterLab computational environment. [jupyterlab/jupyterlab](https://github.com/jupyterlab/jupyterlab) ☆`15,444`
+- Cloud development environments and coding agents [coder/coder](https://github.com/coder/coder) ☆`17,591`
+- Environment for notebooks, terminals, and files [jupyterlab/jupyterlab](https://github.com/jupyterlab/jupyterlab) ☆`15,444`
 - Multi-user server for Jupyter notebooks [jupyterhub/jupyterhub](https://github.com/jupyterhub/jupyterhub) ☆`8,371`
-- Kubernetes based Cloud Development Environments for Enterprise Teams [eclipse-che/che](https://github.com/eclipse-che/che) ☆`7,173`
-- Automate code & data workflows with interactive Elixir [livebook-dev/livebook](https://github.com/livebook-dev/livebook) ☆`5,999`
-- RStudio is an integrated development environment (IDE) for R [rstudio/rstudio](https://github.com/rstudio/rstudio) ☆`5,113`
-- A Code Playground That Just Works! [live-codes/livecodes](https://github.com/live-codes/livecodes) ☆`1,538`
-- The best OSS remote pair programming app. [gethopp/hopp](https://github.com/gethopp/hopp) ☆`755`
-- A self-hosted browser-based cloud IDE, updated from Codiad IDE [Atheos/Atheos](https://github.com/Atheos/Atheos) ☆`679`
+- Cloud development environments on Kubernetes [eclipse-che/che](https://github.com/eclipse-che/che) ☆`7,173`
+- Interactive Elixir notebooks in the browser [livebook-dev/livebook](https://github.com/livebook-dev/livebook) ☆`5,999`
+- IDE for the R language, with editor and console [rstudio/rstudio](https://github.com/rstudio/rstudio) ☆`5,113`
+- Code playground in the browser, with no server [live-codes/livecodes](https://github.com/live-codes/livecodes) ☆`1,538`
+- Browser IDE, a maintained fork of Codiad [Atheos/Atheos](https://github.com/Atheos/Atheos) ☆`679`
 
 <a id="development--feature-flags"></a>
 **Feature Flags**
@@ -872,12 +869,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Web pages, forms, and charts written in SQL [sqlpage/SQLPage](https://github.com/sqlpage/SQLPage) ☆`2,589`
 - Free and open source no-code application builder [saltcorn/saltcorn](https://github.com/saltcorn/saltcorn) ☆`2,099`
 - REI3 - Free and open low code [r3-team/r3](https://github.com/r3-team/r3) ☆`587`
+- Low-code framework for database applications [limbas/limbas](https://github.com/limbas/limbas) ☆`59`
 
 <a id="development--git"></a>
 **Git**
 
 - Git hosting on your own server [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,533`
 - The painless way to host your own Git service [gogs/gogs](https://github.com/gogs/gogs) ☆`48,036`
+- Git hosting, CI, and development environments [harness/harness](https://github.com/harness/harness) ☆`39,041`
 - Git hosting with issues and CI [gitlabhq/gitlabhq](https://github.com/gitlabhq/gitlabhq) ☆`24,578`
 - The Unified and Autonomous Development Platform [theonedev/onedev](https://github.com/theonedev/onedev) ☆`15,395`
 - Git platform powered by Scala with easy installation, high [gitbucket/gitbucket](https://github.com/gitbucket/gitbucket) ☆`9,432`
@@ -1751,6 +1750,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Server side of the Guacamole remote desktop gateway [apache/guacamole-server](https://github.com/apache/guacamole-server) ☆`4,075`
 - Web SSH & Telnet (WebSSH & WebTelnet client) [nirui/sshwifty](https://github.com/nirui/sshwifty) ☆`3,132`
 - SSH access to machines behind NAT [shellhub-io/shellhub](https://github.com/shellhub-io/shellhub) ☆`2,264`
+- Screen sharing for remote pair programming [gethopp/hopp](https://github.com/gethopp/hopp) ☆`755`
 - SSH session manager [Priyanshu-1622/skiff](https://github.com/Priyanshu-1622/skiff) ☆`174`
 - Panel for WireGuard and AmneziaWG [Azumi67/WG_Panel](https://github.com/Azumi67/WG_Panel) ☆`105`
 - SSH server and gateway for standard SSH clients: OIDC Device [engity-com/bifroest](https://github.com/engity-com/bifroest) ☆`91`
@@ -2058,7 +2058,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Next.js CMS that installs inside your app [payloadcms/payload](https://github.com/payloadcms/payload) ☆`46,171`
 1. Composable payments platform PCI compliant SaaS and Self-host [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ☆`45,979`
 1. Self-hosted game stream host for Moonlight. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,525`
-1. The API and AI Gateway [Kong/kong](https://github.com/Kong/kong) ☆`44,462`
+1. API gateway for HTTP, LLM, and MCP traffic [Kong/kong](https://github.com/Kong/kong) ☆`44,462`
 1. The Internet Computer! Free, Open-Source, and Self-Hostable. [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,330`
 1. Schedules social posts and shows analytics [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,284`
 1. QBittorrent BitTorrent client [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,248`
@@ -2077,7 +2077,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Team chat for an organization [mattermost/mattermost](https://github.com/mattermost/mattermost) ☆`39,812`
 1. Build your personal knowledge base with Trilium Notes [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) ☆`39,361`
 1. Network-wide ads & trackers blocking DNS server [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ☆`39,135`
-1. Git hosting and CI on your own server [harness/harness](https://github.com/harness/harness) ☆`39,041`
+1. Git hosting, CI, and development environments [harness/harness](https://github.com/harness/harness) ☆`39,041`
 1. Container UI for Docker, Swarm, Podman, and Kubernetes [portainer/portainer](https://github.com/portainer/portainer) ☆`38,977`
 1. Deploys applications, databases, and servers [Dokploy/dokploy](https://github.com/Dokploy/dokploy) ☆`38,948`
 1. Knowledge base and chat UI for local models [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) ☆`38,718`
