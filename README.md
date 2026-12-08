@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-selfhosted?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-1,388-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-selfhosted?color=blue)](https://github.com/abordage/awesome-selfhosted/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-13,554,420-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-13,554,484-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-selfhosted)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -183,7 +183,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Retrieval-augmented generation over your documents [infiniflow/ragflow](https://github.com/infiniflow/ragflow) ☆`95,286`
 - Chat with your documents, for several users [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) ☆`68,991`
 - OpenAI-compatible API for models on your hardware [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,746`
-- Chat UI for many models, with agents and tools [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`47,907`
+- Chat UI for many models, with agents and tools [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`47,954`
 - Desktop app for local language models, with an API [oobabooga/textgen](https://github.com/oobabooga/textgen) ☆`47,756`
 - Knowledge base and chat UI for local models [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) ☆`38,724`
 - Answers from the web on your hardware and cites sources [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) ☆`38,446`
@@ -387,6 +387,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Saves links, notes, images, and PDFs [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) ☆`31,100`
 - Shared bookmarks, with notes and saved copies [linkwarden/linkwarden](https://github.com/linkwarden/linkwarden) ☆`20,637`
 - Read-later app for articles [omnivore-app/omnivore](https://github.com/omnivore-app/omnivore) ☆`16,452`
+- Saves web pages for later and extracts the content [wallabag/wallabag](https://github.com/wallabag/wallabag) ☆`13,085`
 - Saves bookmarks from the command line or the web [go-shiori/shiori](https://github.com/go-shiori/shiori) ☆`11,887`
 - Bookmark manager with a small interface [sissbruecker/linkding](https://github.com/sissbruecker/linkding) ☆`11,500`
 - Command-line manager for a private bookmark file [jarun/buku](https://github.com/jarun/buku) ☆`7,264`
@@ -396,6 +397,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Bookmark manager for large private collections [denho/faved](https://github.com/denho/faved) ☆`1,374`
 - Bookmark server for several user accounts [jonschoning/espial](https://github.com/jonschoning/espial) ☆`932`
 - Bookmark manager with tags, groups, and several users [beromir/Servas](https://github.com/beromir/Servas) ☆`845`
+- Saves articles to read later, including offline [ncarlier/readflow](https://github.com/ncarlier/readflow) ☆`476`
 - Bookmark service with tags and search [AlexSciFier/neonlink](https://github.com/AlexSciFier/neonlink) ☆`424`
 - Federated bookmark manager [bouncepaw/betula](https://github.com/bouncepaw/betula) ☆`141`
 - Start page that renders bookmarks from a text file [arran4/gobookmarks](https://github.com/arran4/gobookmarks) ☆`22`
@@ -741,7 +743,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Enterprise CRM that you host yourself [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) ☆`5,898`
 - CRM for leads, contacts, and sales [espocrm/espocrm](https://github.com/espocrm/espocrm) ☆`3,707`
 - Low-code platform for CRM and workflows [cortezaproject/corteza](https://github.com/cortezaproject/corteza) ☆`2,198`
-- CRM that AI agents can read and update [relaticle/relaticle](https://github.com/relaticle/relaticle) ☆`1,960`
+- CRM that AI agents can read and update [relaticle/relaticle](https://github.com/relaticle/relaticle) ☆`1,963`
 - OroCRM edition without the shop modules [oroinc/crm-application](https://github.com/oroinc/crm-application) ☆`1,016`
 - CRM with tasks, email, and analytics [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) ☆`659`
 - Groupware and CRM for an organization [Intermesh/groupoffice](https://github.com/Intermesh/groupoffice) ☆`290`
@@ -843,7 +845,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Feature flags that control a rollout [Unleash/unleash](https://github.com/Unleash/unleash) ☆`14,370`
 - Feature flags and remote configuration [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) ☆`10,630`
 - Feature flags stored in your Git repository [flipt-io/flipt](https://github.com/flipt-io/flipt) ☆`4,961`
-- Feature flags in your code, through a relay proxy [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) ☆`2,157`
+- Feature flags in your code, through a relay proxy [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) ☆`2,160`
 - Rolls a feature out and rolls it back [featbit/featbit](https://github.com/featbit/featbit) ☆`2,007`
 - Feature flags and remote configuration [Ryware/nona-config](https://github.com/Ryware/nona-config) ☆`53`
 
@@ -919,7 +921,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - DNS server you extend by chaining plugins [coredns/coredns](https://github.com/coredns/coredns) ☆`14,492`
 - DNS server that picks the fastest result [pymumu/smartdns](https://github.com/pymumu/smartdns) ☆`11,503`
 - Authoritative and recursive DNS server [TechnitiumSoftware/DnsServer](https://github.com/TechnitiumSoftware/DnsServer) ☆`10,550`
-- DNS proxy and ad blocker for the local network [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ☆`7,299`
+- DNS proxy and ad blocker for the local network [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ☆`7,304`
 - DNS resolver with ad blocking and local names [razvandimescu/numa](https://github.com/razvandimescu/numa) ☆`2,007`
 - Blocks ads on this machine with a hosts list [tanrax/maza-ad-blocking](https://github.com/tanrax/maza-ad-blocking) ☆`1,873`
 ## Documents
@@ -984,21 +986,20 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Turns scans into a searchable document archive [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) ☆`49,055`
 - Collects signatures on PDF documents [docusealco/docuseal](https://github.com/docusealco/docuseal) ☆`19,284`
 - Edits and merges PDFs in the browser, with no server [alam00000/bentopdf](https://github.com/alam00000/bentopdf) ☆`16,637`
-- The Open Source DocuSign Alternative. [documenso/documenso](https://github.com/documenso/documenso) ☆`16,029`
-- Developer-friendly API for converting many document formats [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) ☆`13,744`
-- The free & Open Source DocuSign alternative [OpenSignLabs/OpenSign](https://github.com/OpenSignLabs/OpenSign) ☆`7,397`
-- The minimalistic document archiving platform. [papra-hq/papra](https://github.com/papra-hq/papra) ☆`5,809`
-- Tools for PDFs, images, video, and audio [snapotter-hq/SnapOtter](https://github.com/snapotter-hq/SnapOtter) ☆`3,074`
+- Signs PDF documents [documenso/documenso](https://github.com/documenso/documenso) ☆`16,029`
+- Converts web pages and office files to PDF, then merges and signs [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) ☆`13,744`
+- Signs PDFs, with templates and a completion certificate [OpenSignLabs/OpenSign](https://github.com/OpenSignLabs/OpenSign) ☆`7,397`
+- Archives documents with tags and full-text search [papra-hq/papra](https://github.com/papra-hq/papra) ☆`5,809`
 - Document manager with full-text search [sismics/docs](https://github.com/sismics/docs) ☆`2,576`
 - Organizes documents and extracts their text [eikek/docspell](https://github.com/eikek/docspell) ☆`2,356`
-- A document management system [hashicorp-forge/hermes](https://github.com/hashicorp-forge/hermes) ☆`1,912`
+- Manages document drafts, approval, and publication [hashicorp-forge/hermes](https://github.com/hashicorp-forge/hermes) ☆`1,912`
 - Guided interviews that produce documents [jhpyle/docassemble](https://github.com/jhpyle/docassemble) ☆`1,022`
-- Free web software for signing PDF (alone or with others) and also [24eme/signaturepdf](https://github.com/24eme/signaturepdf) ☆`840`
-- Papermerge OSS [papermerge/papermerge-core](https://github.com/papermerge/papermerge-core) ☆`559`
-- Document Management System for private use with basic [jonashellmann/everydocs-core](https://github.com/jonashellmann/everydocs-core) ☆`443`
-- I, Librarian - open-source version of a PDF managing SaaS. [mkucej/i-librarian-free](https://github.com/mkucej/i-librarian-free) ☆`358`
-- Document management for small businesses. [simpledms/simpledms](https://github.com/simpledms/simpledms) ☆`171`
-- Turns Rocketbook scans into notes [gman-au/bottle-rocket-server](https://github.com/gman-au/bottle-rocket-server) ☆`16`
+- Signs PDFs with other people, and merges or compresses them [24eme/signaturepdf](https://github.com/24eme/signaturepdf) ☆`840`
+- Organizes scanned documents with OCR and full-text search [papermerge/papermerge-core](https://github.com/papermerge/papermerge-core) ☆`559`
+- Organizes private PDFs in folders, with full-text search [jonashellmann/everydocs-core](https://github.com/jonashellmann/everydocs-core) ☆`443`
+- Manages a PDF library, with OCR [mkucej/i-librarian-free](https://github.com/mkucej/i-librarian-free) ☆`358`
+- Sorts small-business documents with tags and workspaces [simpledms/simpledms](https://github.com/simpledms/simpledms) ☆`171`
+- Stores document scans from the mobile app [gman-au/bottle-rocket-server](https://github.com/gman-au/bottle-rocket-server) ☆`16`
 ## Domains
 
 - Tracker for the domain names you own [lissy93/domain-locker](https://github.com/lissy93/domain-locker) ☆`1,575`
@@ -1006,30 +1007,28 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Whois lookup for domains, IP addresses, and ASNs [KincaidYang/whois](https://github.com/KincaidYang/whois) ☆`66`
 ## Feed Readers
 
-- Everything is RSSible [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) ☆`47,590`
-- A free, self-hostable news aggregator… [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) ☆`16,736`
-- Application for saving web pages: Save and classify articles [wallabag/wallabag](https://github.com/wallabag/wallabag) ☆`13,085`
+- Aggregates many sources and serves them as RSS [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) ☆`47,590`
+- RSS aggregator that scrapes sites with no feed [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) ☆`16,736`
 - Minimalist and opinionated feed reader [miniflux/v2](https://github.com/miniflux/v2) ☆`10,019`
 - The RSS feed for websites missing it [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge) ☆`9,400`
-- Personal news reader that brings people together to talk about [samuelclay/NewsBlur](https://github.com/samuelclay/NewsBlur) ☆`7,716`
-- A self-hosted, anti-social RSS reader. [stringer-rss/stringer](https://github.com/stringer-rss/stringer) ☆`4,125`
-- Yet another rss reader [nkanaev/yarr](https://github.com/nkanaev/yarr) ☆`4,123`
+- News reader that learns what you like and shares stories [samuelclay/NewsBlur](https://github.com/samuelclay/NewsBlur) ☆`7,716`
+- RSS reader with no sharing and no recommendations [stringer-rss/stringer](https://github.com/stringer-rss/stringer) ☆`4,125`
+- Web feed aggregator in one binary, with no dependencies [nkanaev/yarr](https://github.com/nkanaev/yarr) ☆`4,123`
 - Private front-end for Reddit [redlib-org/redlib](https://github.com/redlib-org/redlib) ☆`4,063`
-- Google Reader inspired self-hosted personal RSS reader. [Athou/commafeed](https://github.com/Athou/commafeed) ☆`3,658`
-- A lightweight, self-hosted friendly RSS reader [0x2E/fusion](https://github.com/0x2E/fusion) ☆`2,464`
+- Personal RSS reader in the style of Google Reader [Athou/commafeed](https://github.com/Athou/commafeed) ☆`3,658`
+- RSS reader with search, a Fever API, and no AI [0x2E/fusion](https://github.com/0x2E/fusion) ☆`2,464`
 - Web reader for RSS and Atom feeds [tt-rss/tt-rss](https://github.com/tt-rss/tt-rss) ☆`901`
-- RSS reader with folders and search [pietheinstrengholt/rssmonster](https://github.com/pietheinstrengholt/rssmonster) ☆`581`
-- A Python feed reader library. [lemon24/reader](https://github.com/lemon24/reader) ☆`563`
-- Generate rich RSS feeds from Reddit, Hacker News, Lemmy, Mbin [johnwarne/upvote-rss](https://github.com/johnwarne/upvote-rss) ☆`530`
-- Saves articles to read later, including offline [ncarlier/readflow](https://github.com/ncarlier/readflow) ☆`476`
-- Forward RSS feeds to your email address, community maintained [rss2email/rss2email](https://github.com/rss2email/rss2email) ☆`463`
+- Groups reports of one event and explains the ranking [pietheinstrengholt/rssmonster](https://github.com/pietheinstrengholt/rssmonster) ☆`581`
+- Python library that retrieves, stores, and manages feeds [lemon24/reader](https://github.com/lemon24/reader) ☆`563`
+- Generates RSS of popular posts from Reddit, Lemmy, and Hacker News [johnwarne/upvote-rss](https://github.com/johnwarne/upvote-rss) ☆`530`
+- Emails you each new story from your feeds [rss2email/rss2email](https://github.com/rss2email/rss2email) ☆`463`
 - News reader with tags, scoring, and LLM [Tiendil/feeds.fun](https://github.com/Tiendil/feeds.fun) ☆`400`
 - Builds a static HTML page from RSS feeds [TheBigRoomXXL/tinyfeed](https://github.com/TheBigRoomXXL/tinyfeed) ☆`386`
-- A simple and smart (or stupid) feed reader [tontof/kriss_feed](https://github.com/tontof/kriss_feed) ☆`293`
+- PHP feed reader in one file, with no database [tontof/kriss_feed](https://github.com/tontof/kriss_feed) ☆`293`
 - Minimal RSS and Atom reader [LeedRSS/Leed](https://github.com/LeedRSS/Leed) ☆`237`
-- Turn any RSS/Atom feed into a beautiful email digest [slurdge/goeland](https://github.com/slurdge/goeland) ☆`211`
+- Turns RSS and Atom feeds into an email digest [slurdge/goeland](https://github.com/slurdge/goeland) ☆`211`
 - RSS reader in one binary [kue02/Krss](https://github.com/kue02/Krss) ☆`150`
-- Self-hosted RSS multi-tool [shouya/rss-funnel](https://github.com/shouya/rss-funnel) ☆`161`
+- Filters, merges, and rewrites feeds, or builds one from HTML [shouya/rss-funnel](https://github.com/shouya/rss-funnel) ☆`161`
 ## Files
 
 
@@ -1038,12 +1037,12 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - File server with resumable uploads and WebDAV [9001/copyparty](https://github.com/9001/copyparty) ☆`47,579`
 - Web file manager for many storage backends [mickael-kerjean/filestash](https://github.com/mickael-kerjean/filestash) ☆`14,967`
-- Web File Browser [gtsteffaniak/filebrowser](https://github.com/gtsteffaniak/filebrowser) ☆`9,551`
+- Web file manager with multiple sources, sharing, and preview [gtsteffaniak/filebrowser](https://github.com/gtsteffaniak/filebrowser) ☆`9,551`
 - Serves files and directories over HTTP [svenstaro/miniserve](https://github.com/svenstaro/miniserve) ☆`8,212`
 - Single-file PHP file manager [prasathmani/tinyfilemanager](https://github.com/prasathmani/tinyfilemanager) ☆`6,032`
 - File manager that organizes by tags [tagspaces/tagspaces](https://github.com/tagspaces/tagspaces) ☆`5,417`
-- Powerful Multi-User File Manager [filegator/filegator](https://github.com/filegator/filegator) ☆`3,095`
-- Directory Lister is the way to expose the contents [DirectoryLister/DirectoryLister](https://github.com/DirectoryLister/DirectoryLister) ☆`2,547`
+- Web file manager for many users, with roles and home folders [filegator/filegator](https://github.com/filegator/filegator) ☆`3,095`
+- Browses and shares the files in a web folder [DirectoryLister/DirectoryLister](https://github.com/DirectoryLister/DirectoryLister) ☆`2,547`
 - File storage, sync, and sharing [Sync-in/server](https://github.com/Sync-in/server) ☆`1,999`
 - Web file manager with WebDAV and sharing [error311/FileRise](https://github.com/error311/FileRise) ☆`1,030`
 - A minimalist file manager with streaming capabilities [zer0tonin/Mikochi](https://github.com/zer0tonin/Mikochi) ☆`385`
@@ -1057,7 +1056,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Nextcloud server, a safe home for all your data [nextcloud/server](https://github.com/nextcloud/server) ☆`37,757`
 - File management and sharing system, supports multiple storage [cloudreve/cloudreve](https://github.com/cloudreve/cloudreve) ☆`29,047`
 - File sync and sharing, with custom file properties [haiwen/seafile](https://github.com/haiwen/seafile) ☆`15,519`
-- SFTP, FTP, and WebDAV server [drakkan/sftpgo](https://github.com/drakkan/sftpgo) ☆`12,905`
+- SFTP, FTP, and WebDAV server [drakkan/sftpgo](https://github.com/drakkan/sftpgo) ☆`12,910`
 - OwnCloud web server core (Files, DAV, etc.) [owncloud/core](https://github.com/owncloud/core) ☆`8,856`
 - Platform for file management, sharing and collaboration [opencloud-eu/opencloud](https://github.com/opencloud-eu/opencloud) ☆`6,484`
 - Future-proof content collaboration platform [pydio/cells](https://github.com/pydio/cells) ☆`2,259`
@@ -1104,7 +1103,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Share files nearby and beyond. [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) ☆`10,463`
 - Shares files over Tor [onionshare/onionshare](https://github.com/onionshare/onionshare) ☆`7,256`
 - File upload server, compatible with ShareX [diced/zipline](https://github.com/diced/zipline) ☆`3,541`
-- File sharing with expiry and encryption [Forceu/Gokapi](https://github.com/Forceu/Gokapi) ☆`3,049`
+- File sharing with expiry and encryption [Forceu/Gokapi](https://github.com/Forceu/Gokapi) ☆`3,050`
 - Blazing fast file vault written in TypeScript! [chibisafe/chibisafe](https://github.com/chibisafe/chibisafe) ☆`2,822`
 - Share files with your clients, from your own server [projectsend/projectsend](https://github.com/projectsend/projectsend) ☆`2,077`
 - Simple open source self-hosted file sharing solution. [psi-4ward/psitransfer](https://github.com/psi-4ward/psitransfer) ☆`1,989`
@@ -1875,6 +1874,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Collection of small tools in the browser [iib0011/omni-tools](https://github.com/iib0011/omni-tools) ☆`10,863`
 - Thumbor is an open-source photo thumbnail service by globo.com [thumbor/thumbor](https://github.com/thumbor/thumbor) ☆`10,534`
 - Fast, secure image processing server and Go library, using libvips [cshum/imagor](https://github.com/cshum/imagor) ☆`4,073`
+- Compresses, converts, and transcribes PDFs and media files [snapotter-hq/SnapOtter](https://github.com/snapotter-hq/SnapOtter) ☆`3,074`
 - Hosts and shares terminal recordings [asciinema/asciinema-server](https://github.com/asciinema/asciinema-server) ☆`2,510`
 - Tours and checklists inside a web app [usertour/usertour](https://github.com/usertour/usertour) ☆`2,342`
 - Syncs the clipboard across your devices [Sathvik-Rao/ClipCascade](https://github.com/Sathvik-Rao/ClipCascade) ☆`2,005`
@@ -2044,11 +2044,11 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Low-code platform for enterprise apps [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) ☆`48,753`
 1. Community forum with real-time discussion [discourse/discourse](https://github.com/discourse/discourse) ☆`48,169`
 1. Git service you run from one binary [gogs/gogs](https://github.com/gogs/gogs) ☆`48,036`
-1. Chat UI for many models, with agents and tools [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`47,907`
+1. Chat UI for many models, with agents and tools [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`47,954`
 1. Schedules and monitors data pipelines [apache/airflow](https://github.com/apache/airflow) ☆`47,867`
 1. Best way to save what you love [imputnet/cobalt](https://github.com/imputnet/cobalt) ☆`47,798`
 1. Desktop app for local language models, with an API [oobabooga/textgen](https://github.com/oobabooga/textgen) ☆`47,756`
-1. Everything is RSSible [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) ☆`47,590`
+1. Aggregates many sources and serves them as RSS [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) ☆`47,590`
 1. Knowledge workspace for notes and documents [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) ☆`47,587`
 1. File server with resumable uploads and WebDAV [9001/copyparty](https://github.com/9001/copyparty) ☆`47,579`
 1. Interactive HTTP and HTTPS proxy [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) ☆`47,391`
