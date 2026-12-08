@@ -208,6 +208,10 @@ categories:
             description: "Postgres database with auth, storage, and APIs"
           - url: https://github.com/appwrite/appwrite
             description: "Backend for auth, databases, and storage"
+          - url: https://github.com/Kinto/kinto
+            description: "Generic JSON document store with sharing and synchronisation"
+          - url: https://github.com/erudika/para
+            description: "Multitenant backend for storing and querying objects"
           - url: https://github.com/trailbaseio/trailbase
             description: "Backend for auth and data, as one executable"
           - url: https://github.com/nhost/nhost
@@ -1019,8 +1023,6 @@ categories:
         description: "Database diagram editor and SQL generator"
       - url: https://github.com/libredb/libredb-studio
         description: "Database client for several engines, in the browser"
-      - url: https://github.com/limbas/limbas
-        description: "Low-code framework for database applications"
       - url: https://github.com/mathesar-foundation/mathesar
         description: "Spreadsheet interface for PostgreSQL data"
       - url: https://github.com/securitybunker/databunker
@@ -1036,8 +1038,6 @@ categories:
       - url: https://github.com/vrana/adminer
       - url: https://github.com/azimuttapp/azimutt
         description: "Explores a database schema and its data"
-      - url: https://github.com/Kinto/kinto
-        description: "Generic JSON document store with sharing and synchronisation"
       - url: https://github.com/apitable/apitable
         description: "Spreadsheet database for a team"
       - url: https://github.com/outerbase/studio
@@ -1069,8 +1069,6 @@ categories:
             description: "API layer in front of your databases"
           - url: https://github.com/ENTERPILOT/GoModel
             description: "Gateway in front of several LLM providers"
-          - url: https://github.com/erudika/para
-            description: "Multitenant backend for storing and querying objects"
           - url: https://github.com/exogee-technology/graphweaver
             description: "Turns many data sources into one GraphQL API"
           - url: https://github.com/hasura/graphql-engine
@@ -1097,8 +1095,6 @@ categories:
         repos:
           - url: https://github.com/concourse/concourse
             description: "Automation system that runs CI pipelines"
-          - url: https://github.com/harness/harness
-            description: "Git hosting, CI, and development environments"
           - url: https://github.com/woodpecker-ci/woodpecker
             description: "CI engine for pipelines from your repositories"
           - url: https://github.com/jenkinsci/jenkins
@@ -1114,8 +1110,6 @@ categories:
             description: "Cloud development environments and coding agents"
           - url: https://github.com/eclipse-che/che
             description: "Cloud development environments on Kubernetes"
-          - url: https://github.com/gethopp/hopp
-            description: "Screen sharing for remote pair programming"
           - url: https://github.com/jupyterhub/jupyterhub
           - url: https://github.com/jupyterlab/jupyterlab
             description: "Environment for notebooks, terminals, and files"
@@ -1165,6 +1159,8 @@ categories:
           - url: https://github.com/r3-team/r3
           - url: https://github.com/jeecgboot/JeecgBoot
             description: "Low-code platform for enterprise apps"
+          - url: https://github.com/limbas/limbas
+            description: "Low-code framework for database applications"
           - url: https://github.com/Budibase/budibase
             description: "Low-code builder for internal tools"
       - name: Git
@@ -1186,6 +1182,8 @@ categories:
           - url: https://github.com/theonedev/onedev
           - url: https://github.com/gitlabhq/gitlabhq
             description: "Git hosting with issues and CI"
+          - url: https://github.com/harness/harness
+            description: "Git hosting, CI, and development environments"
       - name: Trackers
         repos:
           - url: https://github.com/3xpyth0n/ideon
@@ -2397,6 +2395,8 @@ categories:
       - url: https://github.com/m1k1o/neko
       - url: https://github.com/screego/server
         description: "Low-latency screen sharing over WebRTC"
+      - url: https://github.com/gethopp/hopp
+        description: "Screen sharing for remote pair programming"
       - url: https://github.com/SunshineStream/Sunshine
       - url: https://github.com/apache/guacamole-server
         description: "Server side of the Guacamole remote desktop gateway"
