@@ -1230,19 +1230,26 @@ categories:
           - url: https://github.com/judge0/judge0
             description: "Sandboxed execution of submitted code"
           - url: https://github.com/bencherdev/bencher
+            description: "Catches performance regressions before they merge"
           - url: https://github.com/jesusnoseq/request-inbox
           - url: https://github.com/tarampampam/webhook-tester
+            description: "Records webhooks at a generated URL and sets the reply"
   - name: DNS
     repos:
       - url: https://github.com/0xERR0R/blocky
         description: "DNS proxy and ad blocker for the local network"
       - url: https://github.com/AdguardTeam/AdGuardHome
+        description: "DNS server that blocks ads and trackers network-wide"
       - url: https://github.com/pi-hole/pi-hole
+        description: "DNS sinkhole that blocks ads for the whole network"
       - url: https://github.com/razvandimescu/numa
         description: "DNS resolver with ad blocking and local names"
       - url: https://github.com/tanrax/maza-ad-blocking
+        description: "Blocks ads on this machine with a hosts list"
       - url: https://github.com/TechnitiumSoftware/DnsServer
+        description: "Authoritative and recursive DNS server"
       - url: https://github.com/coredns/coredns
+        description: "DNS server you extend by chaining plugins"
       - url: https://github.com/pymumu/smartdns
         description: "DNS server that picks the fastest result"
   - name: Documents
@@ -1252,38 +1259,47 @@ categories:
           - url: https://github.com/ckan/ckan
             description: "Catalog and portal for open data"
           - url: https://github.com/collectiveaccess/providence
+            description: "Catalogs museum and archive collections and their media"
           - url: https://github.com/omeka/omeka-s
-            description: "Publishes digital collections, with linked data"
+            description: "Publishes exhibits that share one pool of items"
           - url: https://github.com/omeka/Omeka
             description: "Publishes digital collections for museums and archives"
           - url: https://github.com/DSpace/DSpace
-            description: "(Official) The DSpace digital asset management system that powers"
+            description: "Turnkey repository for institutional digital works"
           - url: https://github.com/eprints/eprints3.4
+            description: "Open-access repository for research and teaching"
           - url: https://github.com/fcrepo/fcrepo
+            description: "Stores and serves digital content"
           - url: https://github.com/inveniosoftware/invenio-app-rdm
+            description: "Turn-key research data management platform"
           - url: https://github.com/Islandora/islandora
+            description: "Drupal modules for browsing and managing digital repositories"
           - url: https://github.com/samvera/hyrax
-            description: "Institutional repository for libraries"
+            description: "Foundation for digital repository applications"
       - name: E-books
         repos:
           - url: https://github.com/TheWicklowWolf/BookBounty
+            description: "Finds missing Readarr books on Library Genesis"
           - url: https://github.com/bayang/jelu
+            description: "Tracks books you have read and want to read"
           - url: https://github.com/booklore-app/booklore
-            description: "Multi-user library for ebooks"
+            description: "Reads, annotates, and shares an ebook library"
           - url: https://github.com/Atsumeru-xyz/Atsumeru
+            description: "Serves manga, comics, and light novels"
           - url: https://github.com/bndct-devops/tome
             description: "Ebook library server with built-in reader, KOReader sync, OPDS feed"
           - url: https://github.com/crocodilestick/Calibre-Web-Automated
-            description: "Calibre-Web with automated library tasks"
+            description: "Automates imports and conversion on Calibre-Web"
           - url: https://github.com/janeczku/calibre-web
             description: "Browser for ebooks in a Calibre library"
           - url: https://github.com/jarynclouatre/bindery
             description: "Converts ebooks and comics dropped into a folder"
           - url: https://github.com/kiwix/kiwix-tools
+            description: "Serves, searches, and manages ZIM files"
           - url: https://github.com/kovidgoyal/calibre
             description: "Manages, converts, and catalogs ebooks"
           - url: https://github.com/Mozzo1000/booklogr
-            description: "Service to keep track of your personal library"
+            description: "Tracks the books in a personal library"
           - url: https://github.com/dubyte/dir2opds
             description: "OPDS catalog from a folder of books"
           - url: https://github.com/Sudashiii/Sake
@@ -1293,6 +1309,7 @@ categories:
       - name: Comics
         repos:
           - url: https://github.com/MylarComics/mylar3
+            description: "Downloads comics you watch, from NZB and torrents"
           - url: https://github.com/Casvt/Kapowarr
             description: "Comic library in the style of the arr apps"
           - url: https://github.com/FabianRolfMatthiasNoll/MyMangaDB
@@ -1307,15 +1324,17 @@ categories:
             description: "Server for comics, manga, and books"
           - url: https://github.com/C9Glax/tranga
           - url: https://github.com/AngeloSha/uchiyomi
-            description: "Manga and webtoon library server"
+            description: "Serves manga and downloads new chapters"
           - url: https://github.com/metalogico/issued
             description: "Comic library that follows your folders"
       - name: Library Systems
         repos:
           - url: https://github.com/evergreen-library-system/Evergreen
+            description: "Integrated library system"
           - url: https://github.com/Koha-Community/Koha
-            description: "Free software integrated library system (ILS)"
+            description: "Integrated library system"
           - url: https://github.com/rero/rero-ils
+            description: "Library system for acquisition, circulation, and cataloguing"
       - name: Management
         repos:
           - url: https://github.com/paperless-ngx/paperless-ngx
@@ -1324,6 +1343,7 @@ categories:
           - url: https://github.com/24eme/signaturepdf
             description: "Free web software for signing PDF (alone or with others) and also"
           - url: https://github.com/alam00000/bentopdf
+            description: "Edits and merges PDFs in the browser, with no server"
           - url: https://github.com/documenso/documenso
           - url: https://github.com/docusealco/docuseal
             description: "Collects signatures on PDF documents"
@@ -1342,7 +1362,7 @@ categories:
           - url: https://github.com/snapotter-hq/SnapOtter
             description: "Tools for PDFs, images, video, and audio"
           - url: https://github.com/Stirling-Tools/Stirling-PDF
-            description: "PDF tools that run in the browser"
+            description: "Edits, signs, redacts, and converts PDFs"
           - url: https://github.com/jhpyle/docassemble
             description: "Guided interviews that produce documents"
           - url: https://github.com/sismics/docs
