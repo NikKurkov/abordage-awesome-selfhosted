@@ -2759,9 +2759,10 @@ categories:
           - url: https://github.com/HabitRPG/habitica
             description: "Habit tracker styled as a role-playing game"
           - url: https://github.com/operational-co/operational.co
-            description: "Operational - tool to track important events and receive"
+            description: "Tracks signups, webhooks, and cron jobs, then notifies you"
           - url: https://github.com/apankrat/nullboard
           - url: https://github.com/BaldissaraMatheus/Tasks.md
+            description: "Board of cards and lanes, stored as Markdown files"
           - url: https://github.com/chrisvel/tududi
             description: "Organizes tasks, notes, and projects"
           - url: https://github.com/donetick/donetick
@@ -2773,93 +2774,110 @@ categories:
           - url: https://github.com/jeffrpowell/listaway
             description: "Publishes lists of items for a person or a team"
           - url: https://github.com/Jinjinov/OpenHabitTracker
-            description: "Habit tracker with no account and no ads"
+            description: "Notes, tasks, and habits, with no account"
           - url: https://github.com/krelltunez/dayGLANCE
+            description: "Day planner with visual time blocks"
           - url: https://github.com/maxpozdeev/mytinytodo
+            description: "Small to-do list"
           - url: https://github.com/nymanjens/piga
+            description: "Edits lists of tasks, with tags and keyboard shortcuts"
           - url: https://github.com/super-productivity/super-productivity
             description: "To-do list, time tracker and daily planner"
           - url: https://github.com/TracksApp/tracks
+            description: "Task manager in the getting-things-done style"
           - url: https://github.com/Voldrix/Tellor
+            description: "Single-user kanban that imports Trello boards"
           - url: https://github.com/will-be-done/will-be-done
-            description: "Weekly task planner that works offline"
+            description: "Places tasks on a weekly timeline and works offline"
           - url: https://github.com/daya0576/beaverhabits
+            description: "Habit tracker without a goals feature"
           - url: https://github.com/headcounter/shabitica
+            description: "Habitica fork with no third-party services"
           - url: https://github.com/super-productivity/plainspace
-            description: "Shared tasks, notes, and polls"
+            description: "Shared tasks, notes, polls, and reminders"
       - name: Boards
         repos:
           - url: https://github.com/kanbn/kan
+            description: "Kanban boards with Trello import, labels, and comments"
           - url: https://github.com/kanboard/kanboard
           - url: https://github.com/mattermost-community/focalboard
             description: "Boards for tasks, in the style of Trello"
           - url: https://github.com/wekan/wekan
-            description: "FLOSS kanban, built with Meteor"
+            description: "Kanban board for a person or a team"
           - url: https://github.com/RARgames/4gaBoards
             description: "Kanban boards for tasks"
           - url: https://github.com/basecamp/fizzy
+            description: "Kanban board for issues and ideas"
   - name: Ticketing
     repos:
       - url: https://github.com/abhinavxd/libredesk
-        description: "Customer support desk in a single binary"
+        description: "Email, live chat, and WhatsApp desk in one binary"
       - url: https://github.com/bestpractical/rt
+        description: "Issue and ticket tracking for a support team"
       - url: https://github.com/chatwoot/chatwoot
         description: "Customer support inbox and live chat"
       - url: https://github.com/useopendesk/opendesk
         description: "Live chat and a shared inbox"
       - url: https://github.com/frappe/helpdesk
+        description: "Ticket desk with automation for customer questions"
       - url: https://github.com/freescout-help-desk/freescout
         description: "Shared inbox and help desk"
       - url: https://github.com/itflow-org/itflow
-        description: "Client, asset, and ticket tracker for an IT shop"
+        description: "Tickets, assets, contracts, and billing for an IT shop"
       - url: https://github.com/RotherOSS/otobo
-        description: "Ticket system for a support desk"
+        description: "Ticketing fork of OTRS, with a knowledge base"
       - url: https://github.com/zammad/zammad
+        description: "Helpdesk for email, chat, phone, and social media"
       - url: https://github.com/uvdesk/community-skeleton
         description: "Helpdesk for support tickets"
       - url: https://github.com/glpi-project/glpi
         description: "IT asset management and helpdesk"
       - url: https://github.com/osTicket/osTicket
-        description: "Support ticket system"
+        description: "Tickets from email, phone, and web forms"
   - name: Time Tracking
     repos:
       - url: https://github.com/titraio/titra
         description: "Time tracking for freelancers and small teams"
       - url: https://github.com/0pandadev/ziit
+        description: "Coding-time dashboard, an alternative to WakaTime"
       - url: https://github.com/ActivityWatch/activitywatch
-        description: "Best free and automated time tracker"
+        description: "Records what you do and keeps the time log"
       - url: https://github.com/almarklein/timetagger
+        description: "Time tracker that uses tags instead of projects"
       - url: https://github.com/drytrix/TimeTracker
-        description: "Time tracking and invoicing for freelancers"
+        description: "Time tracking and Peppol invoicing for freelancers and teams"
       - url: https://github.com/kimai/kimai
         description: "Time tracking for teams and freelancers"
       - url: https://github.com/muety/wakapi
-        description: "Backend for coding-time statistics"
+        description: "WakaTime-compatible backend for coding statistics"
       - url: https://github.com/solidtime-io/solidtime
+        description: "Time tracking by project for freelancers and agencies"
       - url: https://github.com/traggo/server
       - url: https://github.com/JerryZLiu/Dayflow
-        description: "Time tracking from screen activity"
+        description: "Turns Mac screen activity into a timeline of the day"
       - url: https://github.com/GothenburgBitFactory/timewarrior
         description: "Command-line time tracker"
       - url: https://github.com/Rtarun3606k/TakaTime
-        description: "Editor time tracking on your server"
+        description: "WakaTime alternative with a dashboard inside the editor"
   - name: URL Shorteners
     repos:
       - url: https://github.com/yourselfhosted/slash
         description: "Shortens and organizes links"
       - url: https://github.com/azlux/Simple-URL-Shortener
       - url: https://github.com/shlinkio/shlink
+        description: "Shortens URLs on a domain you choose"
       - url: https://github.com/SinTan1729/chhoto-url
-        description: "Shortens URLs on your own domain"
+        description: "Small URL shortener with no extra features"
       - url: https://github.com/sjdonado/bit
         description: "URL shortener with little tracking"
       - url: https://github.com/thedevs-network/kutt
+        description: "URL shortener with custom domains and statistics"
       - url: https://github.com/YOURLS/YOURLS
-        description: "URL shortener in PHP"
+        description: "URL shortener with stats, analytics, and plugins"
       - url: https://github.com/re-Director/re-director
         description: "Redirects domains and shortens URLs"
       - url: https://github.com/flyfish-dev/shortlink
-        description: "Short links and QR codes"
+        description: "Short links and QR codes whose target you can change"
   - name: Utilities
     repos:
       - url: https://github.com/emanuelef/daily-stars-explorer
@@ -2890,7 +2908,9 @@ categories:
       - url: https://github.com/asciinema/asciinema-server
         description: "Hosts and shares terminal recordings"
       - url: https://github.com/C4illin/ConvertX
+        description: "Converts files across more than a thousand formats"
       - url: https://github.com/CorentinTh/it-tools
+        description: "Tools for developers and IT work, in the browser"
       - url: https://github.com/flyimg/flyimg
         description: "Resizes and compresses images on request"
       - url: https://github.com/gchq/CyberChef
