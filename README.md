@@ -1300,37 +1300,37 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Runs longitudinal studies on participants' phones [KL-Psychological-Methodology/ESMira](https://github.com/KL-Psychological-Methodology/ESMira) ☆`31`
 ## Manufacturing
 
-- Klipper is a 3d-printer firmware [Klipper3d/klipper](https://github.com/Klipper3d/klipper) ☆`12,127`
-- OctoPrint is the snappy web interface for your 3D printer! [OctoPrint/OctoPrint](https://github.com/OctoPrint/OctoPrint) ☆`9,256`
+- 3D-printer firmware that plans motion on a host computer [Klipper3d/klipper](https://github.com/Klipper3d/klipper) ☆`12,127`
+- Web interface for controlling a consumer 3D printer [OctoPrint/OctoPrint](https://github.com/OctoPrint/OctoPrint) ☆`9,256`
 - Controls mills, lathes, and other machine tools [LinuxCNC/linuxcnc](https://github.com/LinuxCNC/linuxcnc) ☆`2,559`
 - Web-based interface for CNC milling controller running Grbl, Marlin [cncjs/cncjs](https://github.com/cncjs/cncjs) ☆`2,676`
-- Popular web interface for managing and controlling 3D [mainsail-crew/mainsail](https://github.com/mainsail-crew/mainsail) ☆`2,259`
-- A self-hosted digital asset manager for 3d print files. [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) ☆`2,279`
-- Fluidd, the klipper UI. [fluidd-core/fluidd](https://github.com/fluidd-core/fluidd) ☆`1,858`
+- Lightweight web interface for a Klipper printer [mainsail-crew/mainsail](https://github.com/mainsail-crew/mainsail) ☆`2,259`
+- Manages a collection of 3D models for printing [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) ☆`2,279`
+- Klipper web interface that can manage several printers [fluidd-core/fluidd](https://github.com/fluidd-core/fluidd) ☆`1,858`
 - Status board for Bambu 3D printers [t0nyz0/BambuBoard](https://github.com/t0nyz0/BambuBoard) ☆`104`
 ## Maps
 
-- Open Source Routing Machine - C++ backend [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) ☆`8,276`
+- Finds the fastest route on OpenStreetMap data [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) ☆`8,276`
 - Routing engine for distance and directions [graphhopper/graphhopper](https://github.com/graphhopper/graphhopper) ☆`6,844`
-- Open Source search based on OpenStreetMap data [osm-search/Nominatim](https://github.com/osm-search/Nominatim) ☆`4,590`
-- The Rails application that powers OpenStreetMap [openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website) ☆`2,918`
+- Searches OpenStreetMap by name and by address [osm-search/Nominatim](https://github.com/osm-search/Nominatim) ☆`4,590`
+- Website and API for editing OpenStreetMap [openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website) ☆`2,918`
 - Vector and raster maps with GL styles [maptiler/tileserver-gl](https://github.com/maptiler/tileserver-gl) ☆`2,931`
-- An open source multi-modal trip planner [opentripplanner/OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) ☆`2,794`
-- Route planner api with plenty of features [GIScience/openrouteservice](https://github.com/GIScience/openrouteservice) ☆`2,009`
+- Plans transit trips plus walking and cycling [opentripplanner/OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) ☆`2,794`
+- Routes, reachability areas, and travel-time matrices [GIScience/openrouteservice](https://github.com/GIScience/openrouteservice) ☆`2,009`
 - Web GIS for maps and geospatial data [nextgis/nextgisweb](https://github.com/nextgis/nextgisweb) ☆`294`
 - Geocoder you run yourself [open-geocode-rs/open-geocode](https://github.com/open-geocode-rs/open-geocode) ☆`114`
-- A self-hostable REST-like API to get the time zone from geo coordinates [noandrea/geo2tz](https://github.com/noandrea/geo2tz) ☆`99`
+- Returns the time zone for a latitude and longitude [noandrea/geo2tz](https://github.com/noandrea/geo2tz) ☆`99`
 ## Travel
 
 - Travel planner with shared bookings [liketrek/TREK](https://github.com/liketrek/TREK) ☆`16,207`
 - Location history in place of Google Timeline [Freika/dawarich](https://github.com/Freika/dawarich) ☆`11,094`
-- Trail catalogue that makes your GPS data searchable wanderer [open-wanderer/wanderer](https://github.com/open-wanderer/wanderer) ☆`4,107`
-- Self-hostable travel tracker and trip planner. [seanmorley15/AdventureLog](https://github.com/seanmorley15/AdventureLog) ☆`3,943`
-- Minimalist POI Map Tracker and Trip Planner. Self-hosted. [itskovacs/trip](https://github.com/itskovacs/trip) ☆`1,975`
-- A modern, open-source personal flight tracking system [johanohly/AirTrail](https://github.com/johanohly/AirTrail) ☆`1,757`
-- Store and access data published by OwnTracks apps [owntracks/recorder](https://github.com/owntracks/recorder) ☆`1,233`
+- Trail database for recorded tracks, search, and sharing [open-wanderer/wanderer](https://github.com/open-wanderer/wanderer) ☆`4,107`
+- Logs visits and plans trips on one map [seanmorley15/AdventureLog](https://github.com/seanmorley15/AdventureLog) ☆`3,943`
+- Maps points of interest and plans multi-day trips [itskovacs/trip](https://github.com/itskovacs/trip) ☆`1,975`
+- Tracks your flights and shows them on a map [johanohly/AirTrail](https://github.com/johanohly/AirTrail) ☆`1,757`
+- Stores location data published by the OwnTracks apps [owntracks/recorder](https://github.com/owntracks/recorder) ☆`1,233`
 - Personal flight tracker and viewer [pbogre/jetlog](https://github.com/pbogre/jetlog) ☆`354`
-- Surmai is a personal/family travel organizer [rohitkumbhar/surmai](https://github.com/rohitkumbhar/surmai) ☆`293`
+- Organizes a family trip and the files that go with it [rohitkumbhar/surmai](https://github.com/rohitkumbhar/surmai) ☆`293`
 - Tracks flight, hotel, and rental prices [affromero/flight-finder](https://github.com/affromero/flight-finder) ☆`196`
 ## Media
 
@@ -1338,27 +1338,27 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="media--music"></a>
 **Music**
 
-- Your Personal Streaming Service [navidrome/navidrome](https://github.com/navidrome/navidrome) ☆`25,238`
-- Music streaming solution that works. [koel/koel](https://github.com/koel/koel) ☆`17,365`
+- Streams a music collection to a browser or a phone [navidrome/navidrome](https://github.com/navidrome/navidrome) ☆`25,238`
+- Streams a music library, with playlists, radio, and podcasts [koel/koel](https://github.com/koel/koel) ☆`17,365`
 - Music library manager and MusicBrainz tagger [beetbox/beets](https://github.com/beetbox/beets) ☆`16,053`
 - Self-hosted audiobook and podcast server [advplyr/audiobookshelf](https://github.com/advplyr/audiobookshelf) ☆`15,246`
-- A modern self-hosted music player. [jeffvli/feishin](https://github.com/jeffvli/feishin) ☆`10,614`
+- Desktop and web player for Navidrome, Jellyfin, and Subsonic [jeffvli/feishin](https://github.com/jeffvli/feishin) ☆`10,614`
 - Extensible music server written in Python [mopidy/mopidy](https://github.com/mopidy/mopidy) ☆`8,619`
 - Synchronous multiroom audio player [snapcast/snapcast](https://github.com/snapcast/snapcast) ☆`8,137`
 - Terminal music player and streaming server [clangen/musikcube](https://github.com/clangen/musikcube) ☆`4,872`
-- Self hosted Spotify tracking dashboard [Yooooomi/your_spotify](https://github.com/Yooooomi/your_spotify) ☆`4,652`
-- A self hosted music streaming server [blackcandy-org/blackcandy](https://github.com/blackcandy-org/blackcandy) ☆`4,444`
+- Tracks what you play on Spotify and charts it [Yooooomi/your_spotify](https://github.com/Yooooomi/your_spotify) ☆`4,652`
+- Music streaming server for a personal collection [blackcandy-org/blackcandy](https://github.com/blackcandy-org/blackcandy) ☆`4,444`
 - Web radio station, with a web UI [AzuraCast/AzuraCast](https://github.com/AzuraCast/AzuraCast) ☆`4,138`
 - Web based audio/video streaming application and file manager [ampache/ampache](https://github.com/ampache/ampache) ☆`3,847`
 - Music library that plays to your speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,437`
-- Music Player Daemon [MusicPlayerDaemon/MPD](https://github.com/MusicPlayerDaemon/MPD) ☆`2,834`
-- Music streaming application, designed to let you enjoy your music [agersant/polaris](https://github.com/agersant/polaris) ☆`2,749`
-- Music streaming server / free-software subsonic server API [sentriz/gonic](https://github.com/sentriz/gonic) ☆`2,677`
-- The easiest music streaming server available [IrosTheBeggar/mStream](https://github.com/IrosTheBeggar/mStream) ☆`2,445`
+- Plays music on the server and accepts remote control [MusicPlayerDaemon/MPD](https://github.com/MusicPlayerDaemon/MPD) ☆`2,834`
+- Streams a large music collection to a browser or phone [agersant/polaris](https://github.com/agersant/polaris) ☆`2,749`
+- Subsonic music server with folder and tag browsing [sentriz/gonic](https://github.com/sentriz/gonic) ☆`2,677`
+- Streams a music library in the browser, with transcoding [IrosTheBeggar/mStream](https://github.com/IrosTheBeggar/mStream) ☆`2,445`
 - Music player for audio files on disk [swingmx/swingmusic](https://github.com/swingmx/swingmusic) ☆`2,108`
 - Server for Squeezebox and compatible players [LMS-Community/slimserver](https://github.com/LMS-Community/slimserver) ☆`1,840`
-- Music streaming software: access your music collection from anywhere [epoupon/lms](https://github.com/epoupon/lms) ☆`1,705`
-- MoOde sources and configs [moode-player/moode](https://github.com/moode-player/moode) ☆`1,470`
+- Streams a music collection, with Subsonic and MusicBrainz [epoupon/lms](https://github.com/epoupon/lms) ☆`1,705`
+- Raspberry Pi audio player with a web interface for MPD [moode-player/moode](https://github.com/moode-player/moode) ☆`1,470`
 - Scrobble plays from multiple sources to multiple clients [FoxxMD/multi-scrobbler](https://github.com/FoxxMD/multi-scrobbler) ☆`1,427`
 - LibreTime: Radio Broadcast & Automation Platform [libretime/libretime](https://github.com/libretime/libretime) ☆`945`
 - Serves audiobooks from folders on disk [izderadicka/audioserve](https://github.com/izderadicka/audioserve) ☆`867`
