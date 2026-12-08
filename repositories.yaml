@@ -1340,27 +1340,33 @@ categories:
           - url: https://github.com/paperless-ngx/paperless-ngx
             description: "Turns scans into a searchable document archive"
           - url: https://github.com/papra-hq/papra
+            description: "Archives documents with tags and full-text search"
           - url: https://github.com/24eme/signaturepdf
-            description: "Free web software for signing PDF (alone or with others) and also"
+            description: "Signs PDFs with other people, and merges or compresses them"
           - url: https://github.com/alam00000/bentopdf
             description: "Edits and merges PDFs in the browser, with no server"
           - url: https://github.com/documenso/documenso
+            description: "Signs PDF documents"
           - url: https://github.com/docusealco/docuseal
             description: "Collects signatures on PDF documents"
           - url: https://github.com/eikek/docspell
             description: "Organizes documents and extracts their text"
           - url: https://github.com/gman-au/bottle-rocket-server
-            description: "Turns Rocketbook scans into notes"
+            description: "Stores document scans from the mobile app"
           - url: https://github.com/gotenberg/gotenberg
-            description: "Developer-friendly API for converting many document formats"
+            description: "Converts web pages and office files to PDF, then merges and signs"
           - url: https://github.com/jonashellmann/everydocs-core
-            description: "Document Management System for private use with basic"
+            description: "Organizes private PDFs in folders, with full-text search"
           - url: https://github.com/mkucej/i-librarian-free
+            description: "Manages a PDF library, with OCR"
           - url: https://github.com/opensignlabs/opensign
+            description: "Signs PDFs, with templates and a completion certificate"
           - url: https://github.com/papermerge/papermerge-core
+            description: "Organizes scanned documents with OCR and full-text search"
           - url: https://github.com/simpledms/simpledms
+            description: "Sorts small-business documents with tags and workspaces"
           - url: https://github.com/snapotter-hq/SnapOtter
-            description: "Tools for PDFs, images, video, and audio"
+            description: "Compresses, converts, and transcribes PDFs and media files"
           - url: https://github.com/Stirling-Tools/Stirling-PDF
             description: "Edits, signs, redacts, and converts PDFs"
           - url: https://github.com/jhpyle/docassemble
@@ -1368,6 +1374,7 @@ categories:
           - url: https://github.com/sismics/docs
             description: "Document manager with full-text search"
           - url: https://github.com/hashicorp-forge/hermes
+            description: "Manages document drafts, approval, and publication"
   - name: Domains
     repos:
       - url: https://github.com/lissy93/domain-locker
@@ -1379,39 +1386,50 @@ categories:
   - name: Feed Readers
     repos:
       - url: https://github.com/wallabag/wallabag
-        description: "Application for saving web pages: Save and classify articles"
+        description: "Saves web pages for later and extracts the content"
       - url: https://github.com/redlib-org/redlib
       - url: https://github.com/0x2E/fusion
+        description: "RSS reader with search, a Fever API, and no AI"
       - url: https://github.com/Athou/commafeed
+        description: "Personal RSS reader in the style of Google Reader"
       - url: https://github.com/DIYgod/RSSHub
+        description: "Aggregates many sources and serves them as RSS"
       - url: https://github.com/fossar/selfoss
       - url: https://github.com/FreshRSS/FreshRSS
+        description: "RSS aggregator that scrapes sites with no feed"
       - url: https://github.com/georgemandis/bubo-rss
       - url: https://github.com/jaesivsm/JARR
       - url: https://github.com/johnwarne/upvote-rss
-        description: "Generate rich RSS feeds from Reddit, Hacker News, Lemmy, Mbin"
+        description: "Generates RSS of popular posts from Reddit, Lemmy, and Hacker News"
       - url: https://github.com/LeedRSS/Leed
         description: "Minimal RSS and Atom reader"
       - url: https://github.com/lemon24/reader
+        description: "Python library that retrieves, stores, and manages feeds"
       - url: https://github.com/miniflux/v2
       - url: https://github.com/ncarlier/readflow
         description: "Saves articles to read later, including offline"
       - url: https://github.com/nkanaev/yarr
+        description: "Web feed aggregator in one binary, with no dependencies"
       - url: https://github.com/pietheinstrengholt/rssmonster
-        description: "RSS reader with folders and search"
+        description: "Groups reports of one event and explains the ranking"
       - url: https://github.com/RSS-Bridge/rss-bridge
       - url: https://github.com/rss2email/rss2email
+        description: "Emails you each new story from your feeds"
       - url: https://github.com/samuelclay/NewsBlur
-        description: "Personal news reader that brings people together to talk about"
+        description: "News reader that learns what you like and shares stories"
       - url: https://github.com/slurdge/goeland
+        description: "Turns RSS and Atom feeds into an email digest"
       - url: https://github.com/stringer-rss/stringer
+        description: "RSS reader with no sharing and no recommendations"
       - url: https://github.com/TheBigRoomXXL/tinyfeed
         description: "Builds a static HTML page from RSS feeds"
       - url: https://github.com/Tiendil/feeds.fun
       - url: https://github.com/tontof/kriss_feed
+        description: "PHP feed reader in one file, with no database"
       - url: https://github.com/tt-rss/tt-rss
         description: "Web reader for RSS and Atom feeds"
       - url: https://github.com/shouya/rss-funnel
+        description: "Filters, merges, and rewrites feeds, or builds one from HTML"
       - url: https://github.com/kue02/Krss
         description: "RSS reader in one binary"
   - name: Files
@@ -1421,10 +1439,11 @@ categories:
           - url: https://github.com/9001/copyparty
             description: "File server with resumable uploads and WebDAV"
           - url: https://github.com/DirectoryLister/DirectoryLister
-            description: "Directory Lister is the way to expose the contents"
+            description: "Browses and shares the files in a web folder"
           - url: https://github.com/error311/FileRise
             description: "Web file manager with WebDAV and sharing"
           - url: https://github.com/filegator/filegator
+            description: "Web file manager for many users, with roles and home folders"
           - url: https://github.com/mickael-kerjean/filestash
             description: "Web file manager for many storage backends"
           - url: https://github.com/misterunknown/ifm
@@ -1439,6 +1458,7 @@ categories:
             description: "File manager that organizes by tags"
           - url: https://github.com/zer0tonin/Mikochi
           - url: https://github.com/gtsteffaniak/filebrowser
+            description: "Web file manager with multiple sources, sharing, and preview"
           - url: https://github.com/sixem/ivfi-php
             description: "File browser with image galleries"
       - name: Hosting
