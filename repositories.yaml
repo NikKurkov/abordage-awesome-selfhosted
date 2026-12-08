@@ -1122,15 +1122,17 @@ categories:
       - name: Feature Flags
         repos:
           - url: https://github.com/featbit/featbit
-            description: "Enterprise-grade feature flag platform that you can self-host"
+            description: "Rolls a feature out and rolls it back"
           - url: https://github.com/flagsmith/flagsmith
             description: "Feature flags and remote configuration"
           - url: https://github.com/flipt-io/flipt
+            description: "Feature flags stored in your Git repository"
           - url: https://github.com/Ryware/nona-config
             description: "Feature flags and remote configuration"
           - url: https://github.com/thomaspoignant/go-feature-flag
-            description: "Feature flags evaluated inside your application"
+            description: "Feature flags in your code, through a relay proxy"
           - url: https://github.com/Unleash/unleash
+            description: "Feature flags that control a rollout"
       - name: Localization
         repos:
           - url: https://github.com/ever-co/ever-traduora
@@ -1138,48 +1140,54 @@ categories:
           - url: https://github.com/Lessify/localess
             description: "Translation management tool and content management system"
           - url: https://github.com/mirego/accent
-            description: "First developer-oriented translation tool"
+            description: "Translation history and a UI for translators"
           - url: https://github.com/tolgee/tolgee-platform
             description: "Translation manager with in-context editing"
           - url: https://github.com/WeblateOrg/weblate
-            description: "Translation platform built around Git"
+            description: "Localization platform you host and control"
           - url: https://github.com/generaltranslation/inlang
           - url: https://github.com/mozilla/pontoon
+            description: "Translation manager that stores strings in version control"
       - name: Low Code
         repos:
           - url: https://github.com/lowdefy/lowdefy
-            description: "Builds internal apps from YAML"
+            description: "Builds apps from a YAML config file"
           - url: https://github.com/appsmithorg/appsmith
             description: "Builds admin panels and internal tools"
           - url: https://github.com/saltcorn/saltcorn
+            description: "No-code builder for database applications"
           - url: https://github.com/sqlpage/SQLPage
             description: "Web pages, forms, and charts written in SQL"
           - url: https://github.com/ToolJet/ToolJet
             description: "Builds internal tools and admin panels"
           - url: https://github.com/r3-team/r3
+            description: "Low-code applications you host yourself"
           - url: https://github.com/jeecgboot/JeecgBoot
             description: "Low-code platform for enterprise apps"
           - url: https://github.com/limbas/limbas
             description: "Low-code framework for database applications"
           - url: https://github.com/Budibase/budibase
-            description: "Low-code builder for internal tools"
+            description: "Builds apps, agents, and automations"
       - name: Git
         repos:
           - url: https://github.com/GerritCodeReview/gerrit
             description: "Code review for Git, with inline comments"
           - url: https://github.com/gitbucket/gitbucket
-            description: "Git platform powered by Scala with easy installation, high"
+            description: "Git platform on Scala, compatible with the GitHub API"
           - url: https://github.com/go-gitea/gitea
             description: "Git hosting on your own server"
           - url: https://github.com/gogs/gogs
+            description: "Git service you run from one binary"
           - url: https://github.com/mcarbonne/minimal-git-server
-            description: "Originally inspired by This tool lets you run a minimal"
+            description: "Minimal Git server run from one configuration file"
           - url: https://github.com/octobox/octobox
+            description: "Inbox for GitHub notifications, with an archived state"
           - url: https://github.com/reviewboard/reviewboard
             description: "Code and document review"
           - url: https://github.com/scm-manager/scm-manager
-            description: "Way to share and manage your Git, Mercurial and Subversion"
+            description: "Manages Git, Mercurial, and Subversion repositories"
           - url: https://github.com/theonedev/onedev
+            description: "Code review, CI, and an issue board"
           - url: https://github.com/gitlabhq/gitlabhq
             description: "Git hosting with issues and CI"
           - url: https://github.com/harness/harness
@@ -1187,18 +1195,19 @@ categories:
       - name: Trackers
         repos:
           - url: https://github.com/3xpyth0n/ideon
-            description: "Your project is scattered across too many tools"
+            description: "Shared canvas for notes, files, and tasks"
           - url: https://github.com/b310-digital/mindwendel
             description: "Team brainstorming board with anonymous voting"
           - url: https://github.com/easysoft/zentaopms
-            description: "Agile(scrum) project management system/tool, Free Upgrade"
+            description: "Project management from planning through quality"
           - url: https://github.com/hcengineering/platform
-            description: "Project management, docs, and chat in one workspace"
+            description: "Framework for chat, projects, CRM, and HR"
           - url: https://github.com/leantime/leantime
             description: "Goals focused project management system for non-project managers"
           - url: https://github.com/makeplane/plane
             description: "Issue tracker for a software team"
           - url: https://github.com/nirix/traq
+            description: "Tracks issues for projects, written in PHP"
           - url: https://github.com/opf/openproject
             description: "Project management for teams and organizations"
           - url: https://github.com/Paca-AI/paca
@@ -1206,16 +1215,18 @@ categories:
           - url: https://github.com/RARgames/4gaBoards
             description: "Kanban boards for tasks"
           - url: https://github.com/usekaneo/kaneo
-            description: "Project management that doesn't become the project"
+            description: "Project board with list, calendar, and Gantt views"
           - url: https://github.com/aranticlabs/bugpin
+            description: "Captures screenshots and annotated bug reports"
           - url: https://github.com/bugzilla/bugzilla
-            description: "Official repository for the Bugzilla bug tracking system"
+            description: "Web bug tracker used by many projects"
           - url: https://github.com/mantisbt/mantisbt
+            description: "Tracks software bugs and their details"
           - url: https://github.com/rustrak/rustrak
             description: "Error tracker that speaks the Sentry protocol"
           - url: https://github.com/git-bug/git-bug
           - url: https://github.com/redmine/redmine
-            description: "Issue tracker with projects and wikis"
+            description: "Web application for project management"
           - url: https://github.com/siteping/siteping
             description: "Visual feedback on a site for the team"
       - name: Testing
