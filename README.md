@@ -1487,16 +1487,16 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Indexes a saved YouTube collection for search [tubearchivist/tubearchivist](https://github.com/tubearchivist/tubearchivist) ☆`8,644`
 - Skips sponsors and ads on YouTube TV apps [dmunozv04/iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) ☆`7,407`
 - Video and media library for a website [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) ☆`5,206`
-- Restreamer is a complete streaming server solution [datarhei/restreamer](https://github.com/datarhei/restreamer) ☆`5,259`
+- Streams a camera or a live video out to other sites [datarhei/restreamer](https://github.com/datarhei/restreamer) ☆`5,259`
 - Live streaming server with low latency [OvenMediaLabs/OvenMediaEngine](https://github.com/OvenMediaLabs/OvenMediaEngine) ☆`3,315`
 - Video platform for a private library [biolend83/tubehaus](https://github.com/biolend83/tubehaus) ☆`2,876`
 - Archives Twitch streams, with chat [Zibbp/ganymede](https://github.com/Zibbp/ganymede) ☆`1,031`
 - Plays videos from torrents in the browser [hauxir/rapidbay](https://github.com/hauxir/rapidbay) ☆`913`
-- Platform to use HandBrake on your headless devices [TheNickOfTime/handbrake-web](https://github.com/TheNickOfTime/handbrake-web) ☆`810`
-- Watch a video together, with chat [RblSb/SyncTube](https://github.com/RblSb/SyncTube) ☆`401`
+- Coordinates HandBrake workers from a web page [TheNickOfTime/handbrake-web](https://github.com/TheNickOfTime/handbrake-web) ☆`810`
+- Plays a video for a group, with chat [RblSb/SyncTube](https://github.com/RblSb/SyncTube) ☆`401`
 - Video sharing site you run, in the style of YouTube [MacWarrior/clipbucket-v5](https://github.com/MacWarrior/clipbucket-v5) ☆`182`
 - Streams torrents into Plex and Jellyfin [MrRobotoGit/tiramisu](https://github.com/MrRobotoGit/tiramisu) ☆`167`
-- Prism is a self-hosted multistreaming solution. [MorrowShore/Prism](https://github.com/MorrowShore/Prism) ☆`125`
+- Sends one live stream out to several platforms [MorrowShore/Prism](https://github.com/MorrowShore/Prism) ☆`125`
 ## Metrics
 
 
@@ -1505,35 +1505,35 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Live metrics, logs, and traces from your machines [netdata/netdata](https://github.com/netdata/netdata) ☆`81,818`
 - Dashboards and alerts for metrics you already store [grafana/grafana](https://github.com/grafana/grafana) ☆`78,523`
-- The Prometheus monitoring system and time series database. [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,292`
+- Collects metrics on a schedule and alerts on rules [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,292`
 - Metrics, traces, and logs on OpenTelemetry [SigNoz/signoz](https://github.com/SigNoz/signoz) ☆`32,797`
-- Like Prometheus, but for logs. [grafana/loki](https://github.com/grafana/loki) ☆`29,401`
+- Aggregates logs and indexes labels for each stream [grafana/loki](https://github.com/grafana/loki) ☆`29,401`
 - Server monitoring with history and alerts [henrygd/beszel](https://github.com/henrygd/beszel) ☆`27,941`
-- APM, Application Performance Monitoring System [apache/skywalking](https://github.com/apache/skywalking) ☆`25,041`
-- CNCF Jaeger, a Distributed Tracing Platform [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) ☆`23,493`
+- Traces requests across services and shows the topology [apache/skywalking](https://github.com/apache/skywalking) ☆`25,041`
+- Records distributed traces across services [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) ☆`23,493`
 - Logs, metrics, and traces [openobserve/openobserve](https://github.com/openobserve/openobserve) ☆`23,331`
 - Collects resource usage of running containers [google/cadvisor](https://github.com/google/cadvisor) ☆`19,570`
 - Collects metrics and writes them to a database [influxdata/telegraf](https://github.com/influxdata/telegraf) ☆`17,942`
 - Time-series database and monitoring [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) ☆`18,376`
-- Realtime log viewer for containers. Supports Docker, Swarm and K8s. [amir20/dozzle](https://github.com/amir20/dozzle) ☆`15,098`
+- Shows live Docker logs without storing them [amir20/dozzle](https://github.com/amir20/dozzle) ☆`15,098`
 - Error tracker that speaks the Sentry protocol [rustrak/rustrak](https://github.com/rustrak/rustrak) ☆`2,125`
-- Open-source DORA metrics platform for engineering teams [middlewarehq/middleware](https://github.com/middlewarehq/middleware) ☆`1,633`
+- Measures the four DORA metrics for a software team [middlewarehq/middleware](https://github.com/middlewarehq/middleware) ☆`1,633`
 
 <a id="metrics--monitoring"></a>
 **Monitoring**
 
-- A fancy self-hosted monitoring tool [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) ☆`95,327`
+- Checks uptime of sites and services, with a status page [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) ☆`95,327`
 - Health checks with a status page [TwiN/gatus](https://github.com/TwiN/gatus) ☆`13,067`
 - Alerts when a cron job misses its ping [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks) ☆`10,591`
 - Status page and uptime monitoring [openstatusHQ/openstatus](https://github.com/openstatusHQ/openstatus) ☆`9,297`
 - Monitoring for hosts, services, and alerts [apache/hertzbeat](https://github.com/apache/hertzbeat) ☆`7,492`
 - Monitors servers, networks, and applications [zabbix/zabbix](https://github.com/zabbix/zabbix) ☆`6,659`
-- Community-based GPL-licensed network monitoring system [librenms/librenms](https://github.com/librenms/librenms) ☆`5,054`
+- Discovers network devices over SNMP and graphs them [librenms/librenms](https://github.com/librenms/librenms) ☆`5,054`
 - Dashboard for host and service metrics [tianshiyeben/wgcloud](https://github.com/tianshiyeben/wgcloud) ☆`5,206`
-- Checkmk - Best-in-class infrastructure & application monitoring [Checkmk/checkmk](https://github.com/Checkmk/checkmk) ☆`2,680`
+- Monitors servers, containers, and cloud apps [Checkmk/checkmk](https://github.com/Checkmk/checkmk) ☆`2,680`
 - Monitors hosts and services and alerts on outages [Icinga/icinga2](https://github.com/Icinga/icinga2) ☆`2,252`
-- Nagios Core [NagiosEnterprises/nagioscore](https://github.com/NagiosEnterprises/nagioscore) ☆`2,073`
-- Cacti [Cacti/cacti](https://github.com/Cacti/cacti) ☆`1,900`
+- Monitors hosts and network services [NagiosEnterprises/nagioscore](https://github.com/NagiosEnterprises/nagioscore) ☆`2,073`
+- Graphs network data stored in RRDtool [Cacti/cacti](https://github.com/Cacti/cacti) ☆`1,900`
 - Summarizes what changed on your server [Higangssh/homebutler](https://github.com/Higangssh/homebutler) ☆`418`
 - Host, container, and uptime monitoring [karlo-ks/Infradeck](https://github.com/karlo-ks/Infradeck) ☆`201`
 - One status page for many services [caglaryalcin/OmniSight](https://github.com/caglaryalcin/OmniSight) ☆`131`
@@ -1544,16 +1544,16 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="money--budget"></a>
 **Budget**
 
-- A local-first personal finance app [actualbudget/actual](https://github.com/actualbudget/actual) ☆`30,761`
-- Firefly III: a personal finances manager [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) ☆`25,428`
-- The personal finance app for everyone (by everyone) [we-promise/sure](https://github.com/we-promise/sure) ☆`19,321`
+- Tracks personal finances locally, and can sync devices [actualbudget/actual](https://github.com/actualbudget/actual) ☆`30,761`
+- Tracks income, spending, and budgets [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) ☆`25,428`
+- Tracks cash flow, net worth, and spending [we-promise/sure](https://github.com/we-promise/sure) ☆`19,321`
 - Tracks stocks, ETFs, and other holdings [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) ☆`9,844`
 - Portfolio tracker for investments [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) ☆`9,928`
 - Tracks the subscriptions you pay [ellite/Wallos](https://github.com/ellite/Wallos) ☆`8,963`
 - Personal finance log [mayswind/ezbookkeeping](https://github.com/mayswind/ezbookkeeping) ☆`6,235`
 - Personal finance tracker [securo-finance/securo](https://github.com/securo-finance/securo) ☆`4,791`
 - Personal finance tracker with reports [ananthakumaran/paisa](https://github.com/ananthakumaran/paisa) ☆`3,241`
-- Fava - web interface for Beancount [beancount/fava](https://github.com/beancount/fava) ☆`2,633`
+- Web interface for Beancount double-entry books [beancount/fava](https://github.com/beancount/fava) ☆`2,633`
 - A shared budget web application [spiral-project/ihatemoney](https://github.com/spiral-project/ihatemoney) ☆`1,400`
 - Budgeting by the bucket method [TheAxelander/OpenBudgeteer](https://github.com/TheAxelander/OpenBudgeteer) ☆`978`
 - A simple but powerful self-hosted finance tracker [eitchtee/WYGIWYH](https://github.com/eitchtee/WYGIWYH) ☆`914`
@@ -2003,7 +2003,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Exposes a local service through a relay [fatedier/frp](https://github.com/fatedier/frp) ☆`111,090`
 1. High-throughput and memory-efficient inference and serving engine [vllm-project/vllm](https://github.com/vllm-project/vllm) ☆`98,436`
 1. Edits, signs, redacts, and converts PDFs [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ☆`98,350`
-1. A fancy self-hosted monitoring tool [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) ☆`95,327`
+1. Checks uptime of sites and services, with a status page [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) ☆`95,327`
 1. Retrieval-augmented generation over your documents [infiniflow/ragflow](https://github.com/infiniflow/ragflow) ☆`95,286`
 1. Home automation that runs in your house [home-assistant/core](https://github.com/home-assistant/core) ☆`92,781`
 1. Syncs files continuously between two or more computers [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,466`
@@ -2018,7 +2018,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. The HTML Presentation Framework [hakimel/reveal.js](https://github.com/hakimel/reveal.js) ☆`72,722`
 1. Unofficial Bitwarden compatible server written in Rust [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) ☆`72,263`
 1. Chat with your documents, for several users [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) ☆`68,991`
-1. The Prometheus monitoring system and time series database. [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,292`
+1. Collects metrics on a schedule and alerts on rules [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,292`
 1. Platform for deploying apps on your own servers [coollabsio/coolify](https://github.com/coollabsio/coolify) ☆`68,028`
 1. The Cloud Native Application Proxy [traefik/traefik](https://github.com/traefik/traefik) ☆`66,042`
 1. Notes, captured quickly and kept on your server [usememos/memos](https://github.com/usememos/memos) ☆`64,939`
