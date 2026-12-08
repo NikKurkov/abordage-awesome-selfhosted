@@ -1087,6 +1087,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Client-server application for the Soulseek file sharing network [slskd/slskd](https://github.com/slskd/slskd) ☆`4,406`
 - BitTorrent tracker, both client and server [webtorrent/bittorrent-tracker](https://github.com/webtorrent/bittorrent-tracker) ☆`1,940`
 - Streams a torrent in the browser [webtor-io/self-hosted](https://github.com/webtor-io/self-hosted) ☆`745`
+- Browser-to-browser file transfer over WebRTC [hariharjeevan/cheezypizza](https://github.com/hariharjeevan/cheezypizza) ☆`198`
 - Peer-to-peer file drop over WebRTC [BioHazard786/warpdrop](https://github.com/BioHazard786/warpdrop) ☆`155`
 - Sends files and text between browsers, with no relay [david-bai00/PrivyDrop](https://github.com/david-bai00/PrivyDrop) ☆`149`
 
@@ -1114,17 +1115,16 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Uploads files for ShareX and shares them by a short link [sergix44/xbackbone](https://github.com/sergix44/xbackbone) ☆`1,173`
 - Shares files by link, and the upload skips the server [safebucket/safebucket](https://github.com/safebucket/safebucket) ☆`1,023`
 - Image host with resizing [HaschekSolutions/pictshare](https://github.com/HaschekSolutions/pictshare) ☆`953`
-- Quick and file sharing between different devices, built with Go [ihexxa/quickshare](https://github.com/ihexxa/quickshare) ☆`643`
+- Shares files between different devices [ihexxa/quickshare](https://github.com/ihexxa/quickshare) ☆`643`
 - File sharing with expiring links [smp46/pingvin-share-x](https://github.com/smp46/pingvin-share-x) ☆`615`
 - Shares files on the local network [Tanq16/local-content-share](https://github.com/Tanq16/local-content-share) ☆`499`
-- Temporary file sharing platform [keven1024/015](https://github.com/keven1024/015) ☆`435`
-- Easy file sharing with server-side encryption, curl/httpie/wget [depado/goploader](https://github.com/depado/goploader) ☆`304`
-- Self-hosted files sharing application, easy to setup, easy to use [axeloz/filesharing](https://github.com/axeloz/filesharing) ☆`295`
-- Browser-to-browser file transfer over WebRTC [hariharjeevan/cheezypizza](https://github.com/hariharjeevan/cheezypizza) ☆`198`
-- File sharing with expiry [FlintSH/Flare](https://github.com/FlintSH/Flare) ☆`139`
-- Secure file and link sharing platform built with Next.js, Prisma [TuroYT/snowshare](https://github.com/TuroYT/snowshare) ☆`113`
+- Accepts a one-time upload of a file or a text [keven1024/015](https://github.com/keven1024/015) ☆`435`
+- Shares files from a terminal client or the browser [depado/goploader](https://github.com/depado/goploader) ☆`304`
+- Sends a file bundle with a preview link and a download link [axeloz/filesharing](https://github.com/axeloz/filesharing) ☆`295`
+- Hosts screenshots, pastes, and short links [FlintSH/Flare](https://github.com/FlintSH/Flare) ☆`139`
+- Shares files, links, and pastes, and the link can expire [TuroYT/snowshare](https://github.com/TuroYT/snowshare) ☆`113`
 - File sharing on disk or S3 [damian-krychowski/plikshare](https://github.com/damian-krychowski/plikshare) ☆`106`
-- A simple, self-hosted file-sharing web app [TobySuch/Shifter](https://github.com/TobySuch/Shifter) ☆`42`
+- Uploads files and returns a link that expires [TobySuch/Shifter](https://github.com/TobySuch/Shifter) ☆`42`
 ## Games
 
 
@@ -1134,51 +1134,51 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Panel for running game servers [pterodactyl/panel](https://github.com/pterodactyl/panel) ☆`9,578`
 - Panel for Minecraft and other game servers [MCSManager/MCSManager](https://github.com/MCSManager/MCSManager) ☆`5,027`
 - Installs and runs game servers from the shell [GameServerManagers/LinuxGSM](https://github.com/GameServerManagers/LinuxGSM) ☆`4,937`
-- Panel for running game servers [pelican/panel](https://github.com/pelican/panel) ☆`2,469`
-- Game server management panel, designed for both small [pufferpanel/pufferpanel](https://github.com/pufferpanel/pufferpanel) ☆`1,774`
+- Game server panel in the Pterodactyl ecosystem, on Docker [pelican/panel](https://github.com/pelican/panel) ☆`2,469`
+- Manages many game servers and hands each user their own [pufferpanel/pufferpanel](https://github.com/pufferpanel/pufferpanel) ☆`1,774`
 - Game server management panel built in Rust [calagopus/panel](https://github.com/calagopus/panel) ☆`957`
-- Panel for game servers [pyrohost/pyrodactyl](https://github.com/pyrohost/pyrodactyl) ☆`879`
+- Pterodactyl panel rebuilt for a smaller, faster interface [pyrohost/pyrodactyl](https://github.com/pyrohost/pyrodactyl) ☆`879`
 - Cross-platform Minecraft server manager [macarooni-man/auto-mcs](https://github.com/macarooni-man/auto-mcs) ☆`511`
 - Admin, ban, and comms management system for the Source engine [sbpp/sourcebans-pp](https://github.com/sbpp/sourcebans-pp) ☆`379`
 - Control panel for Minecraft servers [anefzaoui/minecraft-server-manager](https://github.com/anefzaoui/minecraft-server-manager) ☆`155`
 - Control panel for a Zomboid server [fpsacha/zomboid-control-panel](https://github.com/fpsacha/zomboid-control-panel) ☆`150`
-- Free and game server management panel [gameap/gameap](https://github.com/gameap/gameap) ☆`141`
+- Deploys and manages game servers from one binary [gameap/gameap](https://github.com/gameap/gameap) ☆`141`
 
 <a id="games--libraries"></a>
 **Libraries**
 
-- A beautiful, powerful, self-hosted ROM manager and player. [rommapp/romm](https://github.com/rommapp/romm) ☆`14,615`
+- Scans a ROM library and plays it in the browser [rommapp/romm](https://github.com/rommapp/romm) ☆`14,615`
 - Game library for emulation, played from one server [JMBeresford/retrom](https://github.com/JMBeresford/retrom) ☆`2,110`
-- Manage your video games. [gameyfin/gameyfin](https://github.com/gameyfin/gameyfin) ☆`1,173`
+- Scans game folders and serves the library in the browser [gameyfin/gameyfin](https://github.com/gameyfin/gameyfin) ☆`1,173`
 - Nintendo Switch library manager and shop [a1ex4/ownfoil](https://github.com/a1ex4/ownfoil) ☆`980`
 - ROM library with a browser emulator [gaseous-project/gaseous-server](https://github.com/gaseous-project/gaseous-server) ☆`963`
-- Drop is an open-source game distribution platform. [Drop-OSS/drop](https://github.com/Drop-OSS/drop) ☆`784`
-- Centralized Pokemon storage management & Pokedex app [Chnapy/PKVault](https://github.com/Chnapy/PKVault) ☆`380`
+- Distributes games without DRM from your server [Drop-OSS/drop](https://github.com/Drop-OSS/drop) ☆`784`
+- Stores Pokemon, edits saves, and keeps a Pokedex [Chnapy/PKVault](https://github.com/Chnapy/PKVault) ☆`380`
 - Catalog of your game library [sam1am/backlogia](https://github.com/sam1am/backlogia) ☆`195`
 - Game collection manager [Maikboarder/Playerr](https://github.com/Maikboarder/Playerr) ☆`184`
-- Game distributer for downloading, running and syncing your games [Accessory/minus_games](https://github.com/Accessory/minus_games) ☆`47`
+- Sends games from a home server and runs them on a client [Accessory/minus_games](https://github.com/Accessory/minus_games) ☆`47`
 - Game library for PC and older consoles [RiDDiX/RetroArr](https://github.com/RiDDiX/RetroArr) ☆`27`
 
 <a id="games--titles"></a>
 **Titles**
 
-- The automation tower defense RTS [Anuken/Mindustry](https://github.com/Anuken/Mindustry) ☆`30,073`
-- Luanti (formerly Minetest) is an voxel game-creation platform [luanti-org/luanti](https://github.com/luanti-org/luanti) ☆`13,942`
+- Automation tower defense RTS [Anuken/Mindustry](https://github.com/Anuken/Mindustry) ☆`30,073`
+- Voxel game engine for mods and new games, formerly Minetest [luanti-org/luanti](https://github.com/luanti-org/luanti) ☆`13,942`
 - Simulation game based upon Transport Tycoon Deluxe [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) ☆`8,572`
-- An open source, turn-based strategy game with a high fantasy theme. [wesnoth/wesnoth](https://github.com/wesnoth/wesnoth) ☆`7,022`
-- Multiplayer top-down shooter made from scratch in C++ [TeamHypersomnia/Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia) ☆`1,741`
-- A self-hosted, open-source quiz platform for smaller events. [Ralex91/Razzia](https://github.com/Ralex91/Razzia) ☆`1,154`
-- DDraceNetwork, a free cooperative platformer game [ddnet/ddnet](https://github.com/ddnet/ddnet) ☆`870`
-- Open source RTS game running on the Spring/Recoil engine [ZeroK-RTS/Zero-K](https://github.com/ZeroK-RTS/Zero-K) ☆`891`
-- Free and privacy respecting pictionary game - Play [scribble-rs/scribble.rs](https://github.com/scribble-rs/scribble.rs) ☆`674`
+- Turn-based high-fantasy strategy, solo or multiplayer [wesnoth/wesnoth](https://github.com/wesnoth/wesnoth) ☆`7,022`
+- Multiplayer shooter for duels and clan matches [TeamHypersomnia/Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia) ☆`1,741`
+- Multiplayer quiz you host yourself for a small event [Ralex91/Razzia](https://github.com/Ralex91/Razzia) ☆`1,154`
+- Teeworlds mod based on DDRace [ddnet/ddnet](https://github.com/ddnet/ddnet) ☆`870`
+- RTS with physical projectiles, on the Spring engine [ZeroK-RTS/Zero-K](https://github.com/ZeroK-RTS/Zero-K) ☆`891`
+- Pictionary in the browser, with no account [scribble-rs/scribble.rs](https://github.com/scribble-rs/scribble.rs) ☆`674`
 - 2D battle royale game inspired by surviv.io [HasangerGames/suroi](https://github.com/HasangerGames/suroi) ☆`522`
-- An Ace of Spades 0.75 server based on PySnip. [piqueserver/piqueserver](https://github.com/piqueserver/piqueserver) ☆`238`
+- Ace of Spades 0.75 server, based on PySnip [piqueserver/piqueserver](https://github.com/piqueserver/piqueserver) ☆`238`
 ## Genealogy
 
-- Source code for Gramps Genealogical program [gramps-project/gramps](https://github.com/gramps-project/gramps) ☆`3,226`
-- Online genealogy [fisharebest/webtrees](https://github.com/fisharebest/webtrees) ☆`845`
-- A minimalist open-source family tree website project. [qiaoshouqing/familytree](https://github.com/qiaoshouqing/familytree) ☆`565`
-- Free (as in free speech) genealogy software with a web interface [geneweb/geneweb](https://github.com/geneweb/geneweb) ☆`411`
+- Genealogy program for hobby and professional use [gramps-project/gramps](https://github.com/gramps-project/gramps) ☆`3,226`
+- Records a family tree in the browser, and imports GEDCOM [fisharebest/webtrees](https://github.com/fisharebest/webtrees) ☆`845`
+- Draws a family tree and stores a record for each person [qiaoshouqing/familytree](https://github.com/qiaoshouqing/familytree) ☆`565`
+- Genealogy you run locally or on the web, with GEDCOM [geneweb/geneweb](https://github.com/geneweb/geneweb) ☆`411`
 - Free and family tree PHP application to record family members [MGeurts/genealogy](https://github.com/MGeurts/genealogy) ☆`377`
 - Visually build and edit family trees online [genea-app/genea-app](https://github.com/genea-app/genea-app) ☆`288`
 - A RESTful web API for Gramps - backend of Gramps Web [gramps-project/gramps-web-api](https://github.com/gramps-project/gramps-web-api) ☆`236`
