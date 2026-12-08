@@ -2439,30 +2439,38 @@ categories:
   - name: Notes
     repos:
       - url: https://github.com/albertasaftei/plumio
-        description: "Markdown notes taking app with live preview, document encryption"
+        description: "Markdown notes with live preview and document encryption"
       - url: https://github.com/alextselegidis/plainpad
+        description: "Takes notes and keeps them on your server"
       - url: https://github.com/blinkospace/blinko
         description: "Card notes with an AI assistant"
       - url: https://github.com/brufdev/many-notes
+        description: "Markdown notes in vaults, also saved as files"
       - url: https://github.com/dullage/flatnotes
-        description: "Database-less note taking web app that utilises a flat folder"
+        description: "Markdown notes stored as files, with search and tags"
       - url: https://github.com/enchant97/note-mark
+        description: "Markdown notes in folders, with sharing"
       - url: https://github.com/hedgedoc/hedgedoc
+        description: "Collaborative markdown notes in real time"
       - url: https://github.com/josephernest/writing
       - url: https://github.com/laurent22/joplin
         description: "Notes app that syncs across your devices"
       - url: https://github.com/PhiTux/DailyTxT
+        description: "Encrypted diary for daily entries"
       - url: https://github.com/standardnotes/app
         description: "Notes client with end-to-end encryption"
       - url: https://github.com/standardnotes/server
+        description: "Server for the Standard Notes clients"
       - url: https://github.com/Tenebrie/neverkin
+        description: "Collaborative writing for a fictional world"
       - url: https://github.com/TriliumNext/Trilium
+        description: "Hierarchical notes for a large personal knowledge base"
       - url: https://github.com/usememos/memos
         description: "Notes, captured quickly and kept on your server"
       - url: https://github.com/ericerkz/kept
         description: "Notes in the style of Google Keep"
       - url: https://github.com/fccview/jotty
-        description: "But alternative for managing your personal, file based, notes"
+        description: "Checklists and notes, with optional encryption"
       - url: https://github.com/streetwriters/notesnook
         description: "Notes encrypted on the client"
       - url: https://github.com/lyfie-org/papyra
@@ -2473,14 +2481,19 @@ categories:
     repos:
       - url: https://github.com/overleaf/overleaf
       - url: https://github.com/cryptpad/cryptpad
+        description: "Collaborative office suite, encrypted end to end"
       - url: https://github.com/ether/etherpad
+        description: "Collaborative document editor in real time"
       - url: https://github.com/gristlabs/grist-core
+        description: "Spreadsheet backed by a relational database"
       - url: https://github.com/ONLYOFFICE/DocumentServer
         description: "Editors for documents, spreadsheets, and slides"
       - url: https://github.com/hakimel/reveal.js
+        description: "HTML slides you write and present in the browser"
       - url: https://github.com/reactive-resume/reactive-resume
-        description: "One-of-a-kind resume builder that keeps"
+        description: "Resumes, cover letters, and job applications"
       - url: https://github.com/nyblnet/bento
+        description: "Slide deck that is a single HTML file"
   - name: Credentials
     subcategories:
       - name: Password Managers
@@ -2488,19 +2501,21 @@ categories:
           - url: https://github.com/aliasvault/aliasvault
             description: "Password manager with email aliases"
           - url: https://github.com/bitwarden/server
+            description: "API and database for Bitwarden clients"
           - url: https://github.com/Bubka/2FAuth
             description: "Stores TOTP accounts and shows their codes"
           - url: https://github.com/dani-garcia/vaultwarden
-            description: "Unofficial Bitwarden compatible server written in Rust"
+            description: "Server compatible with Bitwarden clients"
           - url: https://github.com/joho1968/POMjs
           - url: https://github.com/nilsteampassnet/TeamPass
-            description: "Password manager for a team"
+            description: "Team password manager with folder access control"
           - url: https://github.com/passbolt/passbolt_api
             description: "Password manager for a team"
           - url: https://github.com/SeaweedbrainCY/zero-totp
             description: "Two-factor codes with zero-knowledge storage"
           - url: https://github.com/keeweb/keeweb
           - url: https://github.com/lesspass/lesspass
+            description: "Derives passwords from a master password and stores none"
           - url: https://github.com/passwordcockpit/passwordcockpit
             description: "Team password manager"
           - url: https://github.com/Liso-Vault/liso
@@ -2510,12 +2525,13 @@ categories:
       - name: Secrets
         repos:
           - url: https://github.com/Luzifer/ots
-            description: "One-Time-Secret sharing platform with a symmetric 256bit AES encryption"
+            description: "Encrypts a secret in the browser and deletes it after one read"
           - url: https://github.com/onetimesecret/onetimesecret
             description: "Link that shows a secret once, then deletes it"
           - url: https://github.com/smallwat3r/shhh
-            description: "Share sensitive info without leaving a trace in your chat logs"
+            description: "Shares a secret without leaving it in the chat log"
           - url: https://github.com/jhaals/yopass
+            description: "Shares a secret by link, once or until expiry"
           - url: https://github.com/shingrus/1time.io
             description: "One-time links for secrets and files"
           - url: https://github.com/algolia/sup3rS3cretMes5age
@@ -2527,7 +2543,9 @@ categories:
           - url: https://github.com/openbao/openbao
             description: "Stores and distributes secrets"
           - url: https://github.com/jdx/fnox
+            description: "Loads secrets from files or secret stores into the environment"
           - url: https://github.com/AndrewPaglusch/FlashPaper
+            description: "Shares an encrypted secret once"
   - name: Pastebins
     repos:
       - url: https://github.com/DarrenOfficial/dpaste
