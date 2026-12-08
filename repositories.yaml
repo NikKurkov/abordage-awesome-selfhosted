@@ -409,6 +409,10 @@ categories:
         description: "Start page that renders bookmarks from a text file"
       - url: https://github.com/omnivore-app/omnivore
         description: "Read-later app for articles"
+      - url: https://github.com/wallabag/wallabag
+        description: "Saves web pages for later and extracts the content"
+      - url: https://github.com/ncarlier/readflow
+        description: "Saves articles to read later, including offline"
       - url: https://github.com/goniszewski/grimoire
         description: "Saves links locally and searches them later"
       - url: https://github.com/bouncepaw/betula
@@ -1365,8 +1369,6 @@ categories:
             description: "Organizes scanned documents with OCR and full-text search"
           - url: https://github.com/simpledms/simpledms
             description: "Sorts small-business documents with tags and workspaces"
-          - url: https://github.com/snapotter-hq/SnapOtter
-            description: "Compresses, converts, and transcribes PDFs and media files"
           - url: https://github.com/Stirling-Tools/Stirling-PDF
             description: "Edits, signs, redacts, and converts PDFs"
           - url: https://github.com/jhpyle/docassemble
@@ -1385,8 +1387,6 @@ categories:
         description: "Watches WHOIS records for your domains"
   - name: Feed Readers
     repos:
-      - url: https://github.com/wallabag/wallabag
-        description: "Saves web pages for later and extracts the content"
       - url: https://github.com/redlib-org/redlib
       - url: https://github.com/0x2E/fusion
         description: "RSS reader with search, a Fever API, and no AI"
@@ -1406,8 +1406,6 @@ categories:
       - url: https://github.com/lemon24/reader
         description: "Python library that retrieves, stores, and manages feeds"
       - url: https://github.com/miniflux/v2
-      - url: https://github.com/ncarlier/readflow
-        description: "Saves articles to read later, including offline"
       - url: https://github.com/nkanaev/yarr
         description: "Web feed aggregator in one binary, with no dependencies"
       - url: https://github.com/pietheinstrengholt/rssmonster
@@ -2670,6 +2668,8 @@ categories:
         description: "Collection of small tools in the browser"
       - url: https://github.com/transmute-app/transmute
         description: "Converts and compresses images, video, and audio"
+      - url: https://github.com/snapotter-hq/SnapOtter
+        description: "Compresses, converts, and transcribes PDFs and media files"
       - url: https://github.com/OpenPrinting/cups
       - url: https://github.com/cshum/imagor
       - url: https://github.com/imgproxy/imgproxy
