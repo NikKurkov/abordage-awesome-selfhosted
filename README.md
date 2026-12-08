@@ -732,6 +732,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Business platform for ERP, CRM, and HR [ever-co/gauzy](https://github.com/ever-co/gauzy) ☆`8,933`
 - ERP and CRM for invoices, orders, and stock [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) ☆`7,941`
 - ERP in Java for orders, products, and accounting [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) ☆`1,177`
+- Double-entry accounting and ERP for a small business [ledgersmb/LedgerSMB](https://github.com/ledgersmb/LedgerSMB) ☆`583`
 
 <a id="business--crm"></a>
 **CRM**
@@ -1554,38 +1555,36 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Personal finance tracker [securo-finance/securo](https://github.com/securo-finance/securo) ☆`4,791`
 - Personal finance tracker with reports [ananthakumaran/paisa](https://github.com/ananthakumaran/paisa) ☆`3,241`
 - Web interface for Beancount double-entry books [beancount/fava](https://github.com/beancount/fava) ☆`2,633`
-- A shared budget web application [spiral-project/ihatemoney](https://github.com/spiral-project/ihatemoney) ☆`1,400`
+- Tracks shared spending and who owes whom [spiral-project/ihatemoney](https://github.com/spiral-project/ihatemoney) ☆`1,400`
 - Budgeting by the bucket method [TheAxelander/OpenBudgeteer](https://github.com/TheAxelander/OpenBudgeteer) ☆`978`
-- A simple but powerful self-hosted finance tracker [eitchtee/WYGIWYH](https://github.com/eitchtee/WYGIWYH) ☆`914`
-- App for tracking monthly spending and working towards financial [teelur/budget-board](https://github.com/teelur/budget-board) ☆`909`
+- Tracks spending for the current month and sets savings aside [eitchtee/WYGIWYH](https://github.com/eitchtee/WYGIWYH) ☆`914`
+- Tracks monthly spending, accounts, and savings goals [teelur/budget-board](https://github.com/teelur/budget-board) ☆`909`
 - Price tracker for shops, with alerts [Cybrarist/Discount-Bandit](https://github.com/Cybrarist/Discount-Bandit) ☆`770`
 - Budget tracker [simonwep/ocular](https://github.com/simonwep/ocular) ☆`586`
-- Family Accounting Tool [nymanjens/facto](https://github.com/nymanjens/facto) ☆`382`
-- Get rich, or die codin' [kresusapp/kresus](https://github.com/kresusapp/kresus) ☆`345`
+- Tracks family transactions and internal debts [nymanjens/facto](https://github.com/nymanjens/facto) ☆`382`
+- Tracks bank history, balances, and spending tags [kresusapp/kresus](https://github.com/kresusapp/kresus) ☆`345`
 - Budget and a forecast of income and spending [afaneca/myfin](https://github.com/afaneca/myfin) ☆`320`
-- Receipt Wrangler application [Receipt-Wrangler/receipt-wrangler](https://github.com/Receipt-Wrangler/receipt-wrangler) ☆`304`
+- Scans receipts and splits them in a group [Receipt-Wrangler/receipt-wrangler](https://github.com/Receipt-Wrangler/receipt-wrangler) ☆`304`
 - Subscription tracker with reminders [Smile-QWQ/SubTracker](https://github.com/Smile-QWQ/SubTracker) ☆`140`
-- Econumo - A personal and family budgeting app with multi-currency [econumo/econumo](https://github.com/econumo/econumo) ☆`131`
+- Budgets for a person or a family, in several currencies [econumo/econumo](https://github.com/econumo/econumo) ☆`131`
 - Personal finance, aimed at long-term planning [kantorge/yaffa](https://github.com/kantorge/yaffa) ☆`115`
-- Simple Webapp to manage and administrate budgets in a household [k3nd0x/piglet](https://github.com/k3nd0x/piglet) ☆`110`
-- Personal and family expense tracking and budgeting application [algirdasc/expensave](https://github.com/algirdasc/expensave) ☆`59`
-- Digital Cash Envelope for the Internet [mybucks-online/app](https://github.com/mybucks-online/app) ☆`21`
+- Manages the budget of a household [k3nd0x/piglet](https://github.com/k3nd0x/piglet) ☆`110`
+- Tracks expenses and budgets for a person or a family [algirdasc/expensave](https://github.com/algirdasc/expensave) ☆`59`
 
 <a id="money--billing"></a>
 **Billing**
 
-- Composable payments platform PCI compliant SaaS and Self-host [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ☆`45,979`
+- Routes each payment to one of many processors [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ☆`45,979`
 - Invoices, time tracking, and files [midday-ai/midday](https://github.com/midday-ai/midday) ☆`15,155`
 - Usage-based billing and metering [getlago/lago](https://github.com/getlago/lago) ☆`10,975`
 - Tracks invoices and taxes [vas3k/TaxHacker](https://github.com/vas3k/TaxHacker) ☆`6,943`
-- Open-Source Subscription Billing & Payments Platform [killbill/killbill](https://github.com/killbill/killbill) ☆`5,888`
+- Bills subscriptions and collects the payments [killbill/killbill](https://github.com/killbill/killbill) ☆`5,888`
 - Accounting and inventory for a small business [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital) ☆`4,301`
-- Application for managing your invoices, clients [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) ☆`3,297`
+- Invoices, quotes, clients, and payments [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) ☆`3,297`
 - Invoices and expenses for a small business [InvoiceShelf/InvoiceShelf](https://github.com/InvoiceShelf/InvoiceShelf) ☆`2,109`
 - Billing for a hosting business [FOSSBilling/FOSSBilling](https://github.com/FOSSBilling/FOSSBilling) ☆`1,768`
-- Simple and elegant invoicing solution. [SolidInvoice/SolidInvoice](https://github.com/SolidInvoice/SolidInvoice) ☆`1,001`
-- Double-entry accounting & ERP for the web [ledgersmb/LedgerSMB](https://github.com/ledgersmb/LedgerSMB) ☆`583`
-- Django web application to store and manage vouchers, coupons [l4rm4nd/VoucherVault](https://github.com/l4rm4nd/VoucherVault) ☆`518`
+- Quotes, invoices, and recurring billing [SolidInvoice/SolidInvoice](https://github.com/SolidInvoice/SolidInvoice) ☆`1,001`
+- Stores vouchers and coupons [l4rm4nd/VoucherVault](https://github.com/l4rm4nd/VoucherVault) ☆`518`
 - Hosting billing and a client portal [Panelica/pnlcs](https://github.com/Panelica/pnlcs) ☆`155`
 - Invoices and expenses for freelancers [pigontech/inkvoice](https://github.com/pigontech/inkvoice) ☆`148`
 
@@ -1593,27 +1592,27 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Crypto**
 
 - Accepts Bitcoin payments [btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) ☆`7,952`
-- Free crypto trading bot to automate AI, Grid, DCA [Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) ☆`7,033`
+- Trades crypto on grid, DCA, and other strategies [Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) ☆`7,033`
 - Bitcoin payment processor for merchants [bitcart/bitcart](https://github.com/bitcart/bitcart) ☆`1,016`
 - Cryptocurrency payment processor [vsys-host/shkeeper.io](https://github.com/vsys-host/shkeeper.io) ☆`658`
 - Bitcoin payment processor [SatSale/SatSale](https://github.com/SatSale/SatSale) ☆`258`
 - Crypto payment widgets for a website [DePayFi/widgets](https://github.com/DePayFi/widgets) ☆`137`
+- Browser crypto wallet from a passphrase and PIN [mybucks-online/app](https://github.com/mybucks-online/app) ☆`21`
 ## Network
 
-- Speed Test for HTML5 and more [librespeed/speedtest](https://github.com/librespeed/speedtest) ☆`15,350`
+- Measures download, upload, ping, and jitter in the browser [librespeed/speedtest](https://github.com/librespeed/speedtest) ☆`15,350`
 - Shows your IP address and network details [jason5ng32/MyIP](https://github.com/jason5ng32/MyIP) ☆`12,503`
 - Scans the LAN and lists devices [aceberg/WatchYourLAN](https://github.com/aceberg/WatchYourLAN) ☆`7,678`
-- Centralized network visibility and continuous asset discovery [netalertx/NetAlertX](https://github.com/netalertx/NetAlertX) ☆`7,499`
-- Wake on lan web app written with SvelteKit, Go and PocketBase [seriousm4x/UpSnap](https://github.com/seriousm4x/UpSnap) ☆`6,488`
-- Speedtest Tracker is a application that monitors [alexjustesen/speedtest-tracker](https://github.com/alexjustesen/speedtest-tracker) ☆`6,126`
+- Discovers network devices and alerts on changes [netalertx/NetAlertX](https://github.com/netalertx/NetAlertX) ☆`7,499`
+- Wakes and shuts down LAN machines from a web page [seriousm4x/UpSnap](https://github.com/seriousm4x/UpSnap) ☆`6,488`
+- Schedules speed tests and alerts when the line slows [alexjustesen/speedtest-tracker](https://github.com/alexjustesen/speedtest-tracker) ☆`6,126`
 - HTML5 speed test you host yourself [openspeedtest/Speed-Test](https://github.com/openspeedtest/Speed-Test) ☆`3,890`
-- Speed test analysis software that shows your internet speed for up [gnmyt/MySpeed](https://github.com/gnmyt/MySpeed) ☆`3,069`
-- Monolithic lancache service capable of caching all CDNs [lancachenet/monolithic](https://github.com/lancachenet/monolithic) ☆`917`
+- Records speed tests on a schedule and charts them [gnmyt/MySpeed](https://github.com/gnmyt/MySpeed) ☆`3,069`
+- Caches game downloads on the LAN [lancachenet/monolithic](https://github.com/lancachenet/monolithic) ☆`917`
 - Automatically starts machines based on incoming traffic [Gibus21250/Wakupator](https://github.com/Gibus21250/Wakupator) ☆`185`
 - Shows which servers your LAN talks to [291-Group/LAN-Sheriff](https://github.com/291-Group/LAN-Sheriff) ☆`173`
 - Map of devices on your network [xoriin/NetMap](https://github.com/xoriin/NetMap) ☆`159`
 - Adds Docker containers to Pi-hole and a reverse proxy [DeepSpace2/PlugNPiN](https://github.com/DeepSpace2/PlugNPiN) ☆`70`
-- A powerful, yet simple to use, self-hosted redirect service [re-Director/re-director](https://github.com/re-Director/re-director) ☆`50`
 ## Notes
 
 - Notes, captured quickly and kept on your server [usememos/memos](https://github.com/usememos/memos) ☆`64,939`
@@ -1864,6 +1863,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Shortens URLs on your own domain [SinTan1729/chhoto-url](https://github.com/SinTan1729/chhoto-url) ☆`1,039`
 - Short links and QR codes [flyfish-dev/shortlink](https://github.com/flyfish-dev/shortlink) ☆`170`
 - URL shortener with little tracking [sjdonado/bit](https://github.com/sjdonado/bit) ☆`116`
+- Redirects domains and shortens URLs [re-Director/re-director](https://github.com/re-Director/re-director) ☆`50`
 ## Utilities
 
 - Collection of handy online tools for developers, with great UX. [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ☆`41,456`
@@ -2056,7 +2056,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Implementation of the Tailscale control server [juanfont/headscale](https://github.com/juanfont/headscale) ☆`46,610`
 1. One-of-a-kind resume builder that keeps [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ☆`46,451`
 1. Next.js CMS that installs inside your app [payloadcms/payload](https://github.com/payloadcms/payload) ☆`46,171`
-1. Composable payments platform PCI compliant SaaS and Self-host [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ☆`45,979`
+1. Routes each payment to one of many processors [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ☆`45,979`
 1. Self-hosted game stream host for Moonlight. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,525`
 1. API gateway for HTTP, LLM, and MCP traffic [Kong/kong](https://github.com/Kong/kong) ☆`44,462`
 1. Keeps files, apps, and games in the browser [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,330`
