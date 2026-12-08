@@ -2116,6 +2116,7 @@ categories:
           - url: https://github.com/emlopezr/trackwatch
             description: "Alerts when artists you follow release music"
           - url: https://github.com/golmenero/ratelog
+            description: "Rates movies and shows, and ranks your top lists"
           - url: https://github.com/sbondCo/Watcharr
             description: "Watched list for all your content (movies, tv series, anime, games)"
           - url: https://github.com/leepeuker/movary
@@ -2127,27 +2128,34 @@ categories:
       - name: Multimedia
         repos:
           - url: https://github.com/Arthi-chaud/Meelo
+            description: "Music server built for collectors"
           - url: https://github.com/bhj/KaraokeEternal
+            description: "Hosts a karaoke party and queues songs from phones"
           - url: https://github.com/bluenviron/mediamtx
             description: "Live media server for RTSP, RTMP, and WebRTC"
           - url: https://github.com/DDVTECH/mistserver
             description: "Streaming media server for live and on-demand video"
           - url: https://github.com/farfalleflickan/cmyflix
+            description: "Lightweight media server for your own video files"
           - url: https://github.com/gerbera/gerbera
             description: "UPnP media server for a home network"
           - url: https://github.com/jellyfin/jellyfin
+            description: "Streams your media library to players and apps"
           - url: https://github.com/MacWarrior/clipbucket-v5
+            description: "Video sharing site you run, in the style of YouTube"
           - url: https://github.com/MayaPosch/NymphCast
             description: "Streams audio and video across rooms"
           - url: https://github.com/mcgeezy/relaytv
             description: "Media hub for a TV attached to a Linux box"
           - url: https://github.com/MediaBrowser/Emby
           - url: https://github.com/pikvm/ustreamer
+            description: "Streams MJPEG from a V4L2 capture device"
           - url: https://github.com/stashapp/stash
             description: "Organizer for your porn, written in Go"
           - url: https://github.com/xbmc/xbmc
             description: "Media player and library for local files"
           - url: https://github.com/zoriya/kyoo
+            description: "Media server for movies, series, and anime"
           - url: https://github.com/streamaserver/streama
             description: "Media server for your own videos"
           - url: https://github.com/robinp7720/Oblecto
@@ -2161,16 +2169,20 @@ categories:
           - url: https://github.com/damongolding/immich-kiosk
             description: "Slideshow of photos from an Immich library"
           - url: https://github.com/ente/ente
+            description: "Encrypted store for photos, documents, and two-factor codes"
           - url: https://github.com/gbbirkisson/spis
           - url: https://github.com/HoshinoSuzumi/chronoframe
-            description: "Personal gallery application with online photo management"
+            description: "Photo gallery with a map, albums, and EXIF"
           - url: https://github.com/immich-app/immich
             description: "Photo and video library"
           - url: https://github.com/LibrePhotos/librephotos
+            description: "Photo library with faces, a map, and search"
           - url: https://github.com/LycheeOrg/Lychee
             description: "Photo gallery you manage in the browser"
           - url: https://github.com/Memtly/Memtly.Community
+            description: "Guests share photos and videos of an event"
           - url: https://github.com/photoprism/photoprism
+            description: "Organizes photos and videos, and tags them for search"
           - url: https://github.com/photoview/photoview
           - url: https://github.com/Piwigo/Piwigo
             description: "Photo gallery for a large collection"
@@ -2181,30 +2193,34 @@ categories:
           - url: https://github.com/SmilyOrg/photofield
             description: "Non-invasive single-binary photo gallery with a focus on speed"
           - url: https://github.com/webreaper/damselfly
-            description: "Server-based Photograph Management app"
+            description: "Manages a large photo folder, with search and face tags"
           - url: https://github.com/xemle/home-gallery
             description: "Web gallery to view your photos and videos"
           - url: https://github.com/zenphoto/zenphoto
+            description: "Gallery and site for photos, video, and audio"
           - url: https://github.com/meme-search/meme-search
             description: "Searchable index of a meme image collection"
           - url: https://github.com/dougdonohoe/ddphotos
             description: "Static photo galleries"
           - url: https://github.com/monbooru/monbooru
+            description: "Tag-based gallery for your images, video, and manga"
       - name: Video
         repos:
           - url: https://github.com/Zibbp/ganymede
             description: "Archives Twitch streams, with chat"
           - url: https://github.com/dmunozv04/iSponsorBlockTV
+            description: "Skips sponsors and ads on YouTube TV apps"
           - url: https://github.com/TheNickOfTime/handbrake-web
             description: "Platform to use HandBrake on your headless devices"
           - url: https://github.com/calzoneman/sync
           - url: https://github.com/Chocobozzz/PeerTube
-            description: "ActivityPub-federated video streaming platform using P2P"
+            description: "Federated video hosting, streamed peer to peer"
           - url: https://github.com/datarhei/restreamer
             description: "Restreamer is a complete streaming server solution"
           - url: https://github.com/hauxir/rapidbay
             description: "Plays videos from torrents in the browser"
           - url: https://github.com/iv-org/invidious
+            description: "YouTube front end with its own subscriptions"
           - url: https://github.com/mediacms-io/mediacms
             description: "Video and media library for a website"
           - url: https://github.com/MrRobotoGit/tiramisu
@@ -2218,6 +2234,7 @@ categories:
           - url: https://github.com/RblSb/SyncTube
             description: "Watch a video together, with chat"
           - url: https://github.com/tubearchivist/tubearchivist
+            description: "Indexes a saved YouTube collection for search"
           - url: https://github.com/gwuhaolin/livego
           - url: https://github.com/biolend83/tubehaus
             description: "Video platform for a private library"
