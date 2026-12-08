@@ -1359,6 +1359,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Server for Squeezebox and compatible players [LMS-Community/slimserver](https://github.com/LMS-Community/slimserver) ☆`1,840`
 - Streams a music collection, with Subsonic and MusicBrainz [epoupon/lms](https://github.com/epoupon/lms) ☆`1,705`
 - Raspberry Pi audio player with a web interface for MPD [moode-player/moode](https://github.com/moode-player/moode) ☆`1,470`
+- Music server built for collectors [Arthi-chaud/Meelo](https://github.com/Arthi-chaud/Meelo) ☆`1,453`
 - Sends what you play from many sources to many services [FoxxMD/multi-scrobbler](https://github.com/FoxxMD/multi-scrobbler) ☆`1,427`
 - Runs an online or over-the-air radio station [libretime/libretime](https://github.com/libretime/libretime) ☆`945`
 - Serves audiobooks from folders on disk [izderadicka/audioserve](https://github.com/izderadicka/audioserve) ☆`867`
@@ -1429,64 +1430,62 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Log of movies you watched, with ratings [leepeuker/movary](https://github.com/leepeuker/movary) ☆`795`
 - Tracks movies and series you watch [ellite/scrob](https://github.com/ellite/scrob) ☆`637`
 - Alerts when artists you follow release music [emlopezr/trackwatch](https://github.com/emlopezr/trackwatch) ☆`27`
-- App for user rating of media [golmenero/ratelog](https://github.com/golmenero/ratelog) ☆`21`
+- Rates movies and shows, and ranks your top lists [golmenero/ratelog](https://github.com/golmenero/ratelog) ☆`21`
 
 <a id="media--multimedia"></a>
 **Multimedia**
 
-- The Free Software Media System - Server Backend & API [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) ☆`60,258`
+- Streams your media library to players and apps [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) ☆`60,258`
 - Media player and library for local files [xbmc/xbmc](https://github.com/xbmc/xbmc) ☆`21,600`
 - Live media server for RTSP, RTMP, and WebRTC [bluenviron/mediamtx](https://github.com/bluenviron/mediamtx) ☆`20,859`
 - Organizer for your porn, written in Go [stashapp/stash](https://github.com/stashapp/stash) ☆`13,537`
 - Media server for your own videos [streamaserver/streama](https://github.com/streamaserver/streama) ☆`9,827`
-- A portable and vast media library solution. [zoriya/Kyoo](https://github.com/zoriya/Kyoo) ☆`2,569`
+- Media server for movies, series, and anime [zoriya/Kyoo](https://github.com/zoriya/Kyoo) ☆`2,569`
 - Streams audio and video across rooms [MayaPosch/NymphCast](https://github.com/MayaPosch/NymphCast) ☆`2,573`
-- ΜStreamer - Lightweight and fast MJPEG-HTTP streamer [pikvm/ustreamer](https://github.com/pikvm/ustreamer) ☆`2,048`
-- Self-hosted Music Server. Focused on metadata integration & UI [Arthi-chaud/Meelo](https://github.com/Arthi-chaud/Meelo) ☆`1,453`
+- Streams MJPEG from a V4L2 capture device [pikvm/ustreamer](https://github.com/pikvm/ustreamer) ☆`2,048`
 - UPnP media server for a home network [gerbera/gerbera](https://github.com/gerbera/gerbera) ☆`1,411`
-- Open karaoke party system [bhj/KaraokeEternal](https://github.com/bhj/KaraokeEternal) ☆`940`
+- Hosts a karaoke party and queues songs from phones [bhj/KaraokeEternal](https://github.com/bhj/KaraokeEternal) ☆`940`
 - Streaming media server for live and on-demand video [DDVTECH/mistserver](https://github.com/DDVTECH/mistserver) ☆`521`
-- Open source video hosting with PHP [MacWarrior/clipbucket-v5](https://github.com/MacWarrior/clipbucket-v5) ☆`182`
 - Media server for your own library [robinp7720/Oblecto](https://github.com/robinp7720/Oblecto) ☆`184`
-- Cmyflix, a Netflix clone! [farfalleflickan/cmyflix](https://github.com/farfalleflickan/cmyflix) ☆`195`
+- Lightweight media server for your own video files [farfalleflickan/cmyflix](https://github.com/farfalleflickan/cmyflix) ☆`195`
 - Media hub for a TV attached to a Linux box [mcgeezy/relaytv](https://github.com/mcgeezy/relaytv) ☆`102`
 
 <a id="media--photos"></a>
 **Photos**
 
 - Photo and video library [immich-app/immich](https://github.com/immich-app/immich) ☆`121,070`
-- AI-Powered Photos App [photoprism/photoprism](https://github.com/photoprism/photoprism) ☆`40,519`
-- End-to-end encrypted cloud for everything. [ente/ente](https://github.com/ente/ente) ☆`30,923`
-- A self-hosted open source photo management service. [LibrePhotos/librephotos](https://github.com/LibrePhotos/librephotos) ☆`8,196`
+- Organizes photos and videos, and tags them for search [photoprism/photoprism](https://github.com/photoprism/photoprism) ☆`40,519`
+- Encrypted store for photos, documents, and two-factor codes [ente/ente](https://github.com/ente/ente) ☆`30,923`
+- Photo library with faces, a map, and search [LibrePhotos/librephotos](https://github.com/LibrePhotos/librephotos) ☆`8,196`
 - Photo gallery for self-hosted personal servers [photoview/photoview](https://github.com/photoview/photoview) ☆`6,572`
 - Photo gallery you manage in the browser [LycheeOrg/Lychee](https://github.com/LycheeOrg/Lychee) ☆`4,347`
 - Photo gallery for a large collection [Piwigo/Piwigo](https://github.com/Piwigo/Piwigo) ☆`3,892`
 - Photo timeline for a Nextcloud library [pulsejet/memories](https://github.com/pulsejet/memories) ☆`3,894`
 - Fast directory-first photo gallery website, with rich UI [bpatrik/pigallery2](https://github.com/bpatrik/pigallery2) ☆`2,361`
-- Personal gallery application with online photo management [HoshinoSuzumi/chronoframe](https://github.com/HoshinoSuzumi/chronoframe) ☆`1,997`
-- Server-based Photograph Management app [Webreaper/Damselfly](https://github.com/Webreaper/Damselfly) ☆`1,802`
+- Photo gallery with a map, albums, and EXIF [HoshinoSuzumi/chronoframe](https://github.com/HoshinoSuzumi/chronoframe) ☆`1,997`
+- Manages a large photo folder, with search and face tags [Webreaper/Damselfly](https://github.com/Webreaper/Damselfly) ☆`1,802`
 - Slideshow of photos from an Immich library [damongolding/immich-kiosk](https://github.com/damongolding/immich-kiosk) ☆`1,781`
 - Web gallery to view your photos and videos [xemle/home-gallery](https://github.com/xemle/home-gallery) ☆`1,214`
 - Image and video sharing site [chevereto/chevereto](https://github.com/chevereto/chevereto) ☆`1,022`
 - Searchable index of a meme image collection [meme-search/meme-search](https://github.com/meme-search/meme-search) ☆`779`
 - Non-invasive single-binary photo gallery with a focus on speed [SmilyOrg/photofield](https://github.com/SmilyOrg/photofield) ☆`624`
-- The Zenphoto open-source gallery and CMS project [zenphoto/zenphoto](https://github.com/zenphoto/zenphoto) ☆`319`
-- Front end code available for community use [Memtly/Memtly.Community](https://github.com/Memtly/Memtly.Community) ☆`309`
+- Gallery and site for photos, video, and audio [zenphoto/zenphoto](https://github.com/zenphoto/zenphoto) ☆`319`
+- Guests share photos and videos of an event [Memtly/Memtly.Community](https://github.com/Memtly/Memtly.Community) ☆`309`
 - Simple private image server [gbbirkisson/spis](https://github.com/gbbirkisson/spis) ☆`216`
 - Static photo galleries [dougdonohoe/ddphotos](https://github.com/dougdonohoe/ddphotos) ☆`186`
-- Self-hosted, booru-style gallery for a personal image collection. [monbooru/monbooru](https://github.com/monbooru/monbooru) ☆`175`
+- Tag-based gallery for your images, video, and manga [monbooru/monbooru](https://github.com/monbooru/monbooru) ☆`175`
 - Slideshow of photos from this week in past years [RouHim/this-week-in-past](https://github.com/RouHim/this-week-in-past) ☆`104`
 
 <a id="media--video"></a>
 **Video**
 
 - Live media server for RTMP, WebRTC, and HLS [ossrs/srs](https://github.com/ossrs/srs) ☆`29,490`
-- Invidious is an alternative front-end to YouTube [iv-org/invidious](https://github.com/iv-org/invidious) ☆`26,346`
-- ActivityPub-federated video streaming platform using P2P [Chocobozzz/PeerTube](https://github.com/Chocobozzz/PeerTube) ☆`15,470`
+- YouTube front end with its own subscriptions [iv-org/invidious](https://github.com/iv-org/invidious) ☆`26,346`
+- Federated video hosting, streamed peer to peer [Chocobozzz/PeerTube](https://github.com/Chocobozzz/PeerTube) ☆`15,470`
 - Live video stream and chat for one broadcaster [owncast/owncast](https://github.com/owncast/owncast) ☆`11,738`
 - Live video streaming server in golang [gwuhaolin/livego](https://github.com/gwuhaolin/livego) ☆`10,177`
-- Your self hosted YouTube media server [tubearchivist/tubearchivist](https://github.com/tubearchivist/tubearchivist) ☆`8,644`
-- SponsorBlock client for all YouTube for TV clients. [dmunozv04/iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) ☆`7,407`
+- Indexes a saved YouTube collection for search [tubearchivist/tubearchivist](https://github.com/tubearchivist/tubearchivist) ☆`8,644`
+- Skips sponsors and ads on YouTube TV apps [dmunozv04/iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) ☆`7,407`
 - Video and media library for a website [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) ☆`5,206`
 - Restreamer is a complete streaming server solution [datarhei/restreamer](https://github.com/datarhei/restreamer) ☆`5,259`
 - Live streaming server with low latency [OvenMediaLabs/OvenMediaEngine](https://github.com/OvenMediaLabs/OvenMediaEngine) ☆`3,315`
@@ -1495,6 +1494,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Plays videos from torrents in the browser [hauxir/rapidbay](https://github.com/hauxir/rapidbay) ☆`913`
 - Platform to use HandBrake on your headless devices [TheNickOfTime/handbrake-web](https://github.com/TheNickOfTime/handbrake-web) ☆`810`
 - Watch a video together, with chat [RblSb/SyncTube](https://github.com/RblSb/SyncTube) ☆`401`
+- Video sharing site you run, in the style of YouTube [MacWarrior/clipbucket-v5](https://github.com/MacWarrior/clipbucket-v5) ☆`182`
 - Streams torrents into Plex and Jellyfin [MrRobotoGit/tiramisu](https://github.com/MrRobotoGit/tiramisu) ☆`167`
 - Prism is a self-hosted multistreaming solution. [MorrowShore/Prism](https://github.com/MorrowShore/Prism) ☆`125`
 ## Metrics
@@ -2026,7 +2026,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Design and prototype tool for product teams [penpot/penpot](https://github.com/penpot/penpot) ☆`63,273`
 1. DNS sinkhole that blocks ads for the whole network [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ☆`62,602`
 1. CRM you build and version with your stack [twentyhq/twenty](https://github.com/twentyhq/twenty) ☆`61,998`
-1. The Free Software Media System - Server Backend & API [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) ☆`60,258`
+1. Streams your media library to players and apps [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) ☆`60,258`
 1. Lightning-fast search engine API bringing AI-powered hybrid [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) ☆`60,159`
 1. Git hosting on your own server [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,533`
 1. Backend for auth, databases, and storage [appwrite/appwrite](https://github.com/appwrite/appwrite) ☆`58,937`
@@ -2070,7 +2070,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Customer support inbox and live chat [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) ☆`41,154`
 1. Web analytics without cookies [umami-software/umami](https://github.com/umami-software/umami) ☆`40,662`
 1. Site builder for blogs, docs, and shops [halo-dev/halo](https://github.com/halo-dev/halo) ☆`40,544`
-1. AI-Powered Photos App [photoprism/photoprism](https://github.com/photoprism/photoprism) ☆`40,519`
+1. Organizes photos and videos, and tags them for search [photoprism/photoprism](https://github.com/photoprism/photoprism) ☆`40,519`
 1. Database diagram editor and SQL generator [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) ☆`40,494`
 1. Sends product and agent messages to many channels [novuhq/novu](https://github.com/novuhq/novu) ☆`40,474`
 1. Metasearch that aggregates other search engines [searxng/searxng](https://github.com/searxng/searxng) ☆`40,296`
