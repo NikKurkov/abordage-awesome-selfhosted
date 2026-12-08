@@ -1179,23 +1179,23 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Records a family tree in the browser, and imports GEDCOM [fisharebest/webtrees](https://github.com/fisharebest/webtrees) ☆`845`
 - Draws a family tree and stores a record for each person [qiaoshouqing/familytree](https://github.com/qiaoshouqing/familytree) ☆`565`
 - Genealogy you run locally or on the web, with GEDCOM [geneweb/geneweb](https://github.com/geneweb/geneweb) ☆`411`
-- Free and family tree PHP application to record family members [MGeurts/genealogy](https://github.com/MGeurts/genealogy) ☆`377`
-- Visually build and edit family trees online [genea-app/genea-app](https://github.com/genea-app/genea-app) ☆`288`
-- A RESTful web API for Gramps - backend of Gramps Web [gramps-project/gramps-web-api](https://github.com/gramps-project/gramps-web-api) ☆`236`
+- Records family members and their relationships [MGeurts/genealogy](https://github.com/MGeurts/genealogy) ☆`377`
+- Edits a GEDCOM family tree in the browser, with no server [genea-app/genea-app](https://github.com/genea-app/genea-app) ☆`288`
+- REST API that reads and edits a Gramps family tree [gramps-project/gramps-web-api](https://github.com/gramps-project/gramps-web-api) ☆`236`
 ## Groupware
 
 - Local-first workspace for team collaboration [colanode/colanode](https://github.com/colanode/colanode) ☆`5,247`
-- Very fast and scalable collaboration suite (groupware) [Alinto/sogo](https://github.com/Alinto/sogo) ☆`2,194`
+- Mail, calendar, and contacts, over IMAP, CalDAV, and CardDAV [Alinto/sogo](https://github.com/Alinto/sogo) ☆`2,194`
 - Groupware for citizens to organize on the Web [agorakit/agorakit](https://github.com/agorakit/agorakit) ☆`457`
 - Groupware for calendars, mail, and files [EGroupware/egroupware](https://github.com/EGroupware/egroupware) ☆`303`
 - Files, pages, and threads for a team [tracim/tracim](https://github.com/tracim/tracim) ☆`274`
 - Team suite for mail, docs, chat, and files [smgdkngt/dobase](https://github.com/smgdkngt/dobase) ☆`181`
 - Mail, files, docs, and calendar you host [eigen-is/eigen](https://github.com/eigen-is/eigen) ☆`104`
-- Tine groupware main repository [tine-groupware/tine](https://github.com/tine-groupware/tine) ☆`23`
+- Groupware for a company, plus add-ons for the team [tine-groupware/tine](https://github.com/tine-groupware/tine) ☆`23`
 ## Health
 
-- Self hosted FLOSS fitness/workout, nutrition and weight tracker [wger-project/wger](https://github.com/wger-project/wger) ☆`7,373`
-- Most popular electronic health records and medical practice [openemr/openemr](https://github.com/openemr/openemr) ☆`5,675`
+- Tracks workouts, diet, and body weight [wger-project/wger](https://github.com/wger-project/wger) ☆`7,373`
+- Electronic health records, scheduling, and billing [openemr/openemr](https://github.com/openemr/openemr) ☆`5,675`
 - Buddy to help caregivers track sleep, feedings, diaper changes [babybuddy/babybuddy](https://github.com/babybuddy/babybuddy) ☆`2,961`
 - Dashboard for sports and fitness files [dreeveapp/dreeve](https://github.com/dreeveapp/dreeve) ☆`2,238`
 - Workout log with maps and statistics [jovandeginste/workout-tracker](https://github.com/jovandeginste/workout-tracker) ☆`1,256`
@@ -1210,29 +1210,29 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Home automation that runs in your house [home-assistant/core](https://github.com/home-assistant/core) ☆`92,781`
 - Local firmware for ESP8266 and ESP32 devices [arendst/Tasmota](https://github.com/arendst/Tasmota) ☆`25,066`
-- HomeKit support for the impatient. [homebridge/homebridge](https://github.com/homebridge/homebridge) ☆`25,579`
+- Bridges devices into HomeKit and Matter, with plugins [homebridge/homebridge](https://github.com/homebridge/homebridge) ☆`25,579`
 - Low-code programming for event-driven applications [node-red/node-red](https://github.com/node-red/node-red) ☆`23,959`
 - Device management and data collection for IoT [thingsboard/thingsboard](https://github.com/thingsboard/thingsboard) ☆`22,759`
 - MQTT broker for IoT devices [emqx/emqx](https://github.com/emqx/emqx) ☆`16,987`
-- Zigbee to MQTT bridge, get rid of your proprietary Zigbee [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,901`
+- Uses Zigbee devices without the vendor bridge, over MQTT [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,901`
 - Firmware builder for ESP devices [esphome/esphome](https://github.com/esphome/esphome) ☆`12,251`
 - Home automation for sensors and switches [domoticz/domoticz](https://github.com/domoticz/domoticz) ☆`3,857`
-- A privacy-first, open-source home assistant [GladysAssistant/Gladys](https://github.com/GladysAssistant/Gladys) ☆`3,293`
+- Smart home assistant that runs on your own machine [GladysAssistant/Gladys](https://github.com/GladysAssistant/Gladys) ☆`3,293`
 - Gateway for home devices and rules [WebThingsIO/gateway](https://github.com/WebThingsIO/gateway) ☆`2,643`
 - IoT platform for devices and rules [openremote/core](https://github.com/openremote/core) ☆`2,225`
-- Automate your life! [ioBroker/ioBroker](https://github.com/ioBroker/ioBroker) ☆`1,393`
+- Connects building devices through adapters and logs data [ioBroker/ioBroker](https://github.com/ioBroker/ioBroker) ☆`1,393`
 - Z-Wave control panel and MQTT gateway [zwave-js/zwave-js-ui](https://github.com/zwave-js/zwave-js-ui) ☆`1,267`
-- Core framework of openHAB [openhab/openhab-core](https://github.com/openhab/openhab-core) ☆`1,170`
-- Connect, Collect, Build, and Scale with FlowFuse [FlowFuse/flowfuse](https://github.com/FlowFuse/flowfuse) ☆`402`
+- Framework of bundles that the openHAB distribution runs [openhab/openhab-core](https://github.com/openhab/openhab-core) ☆`1,170`
+- Hosts Node-RED for a team, with remote deployment [FlowFuse/flowfuse](https://github.com/FlowFuse/flowfuse) ☆`402`
 - NUT server for a UPS on ESP32 [maverick1982/esp32-nut](https://github.com/maverick1982/esp32-nut) ☆`193`
 - Photovoltaic dashboard for monitoring solar production [solectrus/solectrus](https://github.com/solectrus/solectrus) ☆`165`
 ## Human Resources
 
-- Open Source HR and Payroll Software [frappe/hrms](https://github.com/frappe/hrms) ☆`9,217`
-- Free and employee onboarding platform [chiefonboarding/ChiefOnboarding](https://github.com/chiefonboarding/ChiefOnboarding) ☆`945`
-- Free user management system for websites of organizations and groups [Admidio/admidio](https://github.com/Admidio/admidio) ☆`492`
+- Manages employees, leave, onboarding, and payroll [frappe/hrms](https://github.com/frappe/hrms) ☆`9,217`
+- Onboards a new hire in Slack or in the dashboard [chiefonboarding/ChiefOnboarding](https://github.com/chiefonboarding/ChiefOnboarding) ☆`945`
+- Manages club members, groups, roles, and events [Admidio/admidio](https://github.com/Admidio/admidio) ☆`492`
 - Membership management for clubs and associations [hitobito/hitobito](https://github.com/hitobito/hitobito) ☆`485`
-- Human resources platform [minthcm/minthcm](https://github.com/minthcm/minthcm) ☆`440`
+- HR system you host and connect to your own agents [minthcm/minthcm](https://github.com/minthcm/minthcm) ☆`440`
 - Employee onboarding and policy checks [lantingzhang1119/cohort-harbor](https://github.com/lantingzhang1119/cohort-harbor) ☆`196`
 - Membership management for an association [galette/galette](https://github.com/galette/galette) ☆`94`
 ## Identity
