@@ -1445,6 +1445,7 @@ categories:
           - url: https://github.com/mickael-kerjean/filestash
             description: "Web file manager for many storage backends"
           - url: https://github.com/misterunknown/ifm
+            description: "Web file manager in a single file"
           - url: https://github.com/oupala/apaxy
           - url: https://github.com/prasathmani/tinyfilemanager
             description: "Single-file PHP file manager"
@@ -1455,6 +1456,7 @@ categories:
           - url: https://github.com/tagspaces/tagspaces
             description: "File manager that organizes by tags"
           - url: https://github.com/zer0tonin/Mikochi
+            description: "Browses remote files and streams them to a player"
           - url: https://github.com/gtsteffaniak/filebrowser
             description: "Web file manager with multiple sources, sharing, and preview"
           - url: https://github.com/sixem/ivfi-php
@@ -1462,17 +1464,21 @@ categories:
       - name: Hosting
         repos:
           - url: https://github.com/bewcloud/bewcloud
-            description: "Simpler alternative to Nextcloud and ownCloud"
+            description: "Stores files and contacts, and runs a calendar"
           - url: https://github.com/cloudreve/cloudreve
-            description: "File management and sharing system, supports multiple storage"
+            description: "Manages and shares files on local disks and clouds"
           - url: https://github.com/haiwen/seafile
             description: "File sync and sharing, with custom file properties"
           - url: https://github.com/heyputer/puter
+            description: "Keeps files, apps, and games in the browser"
           - url: https://github.com/nextcloud/server
+            description: "Stores and syncs files, contacts, and calendars"
           - url: https://github.com/opencloud-eu/opencloud
             description: "Platform for file management, sharing and collaboration"
           - url: https://github.com/owncloud/core
+            description: "File storage and sync, with WebDAV, CalDAV, and CardDAV"
           - url: https://github.com/pydio/cells
+            description: "Shares files for an organization"
           - url: https://github.com/drakkan/sftpgo
             description: "SFTP, FTP, and WebDAV server"
       - name: Object Storage
@@ -1480,7 +1486,9 @@ categories:
           - url: https://github.com/afreidah/s3-orchestrator
             description: "Storage orchestration layer presenting many S3/blob providers"
           - url: https://github.com/ceph/ceph
+            description: "Distributed storage for objects, blocks, and files"
           - url: https://github.com/gluster/glusterfs
+            description: "Distributed storage with object, block, and file access"
           - url: https://github.com/goharbor/harbor
             description: "Container registry with scanning and access control"
           - url: https://github.com/project-zot/zot
@@ -1498,14 +1506,17 @@ categories:
       - name: Peer-to-Peer
         repos:
           - url: https://github.com/david-bai00/PrivyDrop
+            description: "Sends files and text between browsers, with no relay"
           - url: https://github.com/qbittorrent/qBittorrent
+            description: "BitTorrent client in Qt"
           - url: https://github.com/slskd/slskd
             description: "Client-server application for the Soulseek file sharing network"
           - url: https://github.com/transmission/transmission
+            description: "BitTorrent client with a web UI and a daemon"
           - url: https://github.com/webtor-io/self-hosted
             description: "Streams a torrent in the browser"
           - url: https://github.com/webtorrent/bittorrent-tracker
-            description: "BitTorrent tracker (client & server) implementation"
+            description: "BitTorrent tracker, both client and server"
           - url: https://github.com/autobrr/qui
             description: "Web UI for qBittorrent"
           - url: https://github.com/BioHazard786/warpdrop
@@ -1513,20 +1524,26 @@ categories:
       - name: Sync
         repos:
           - url: https://github.com/bcpierce00/unison
+            description: "Syncs two copies of a folder after each one changes"
           - url: https://github.com/Peergos/Peergos
+            description: "Encrypted peer-to-peer filesystem with a private social network"
           - url: https://github.com/syncthing/syncthing
+            description: "Syncs files continuously between two or more computers"
       - name: Upload
         repos:
           - url: https://github.com/andrii-kryvoviaz/slink
             description: "Image hosting and sharing platform with private links"
           - url: https://github.com/axeloz/filesharing
           - url: https://github.com/chibisafe/chibisafe
+            description: "Uploads files and shares them by link, with folders and tags"
           - url: https://github.com/Depado/goploader
             description: "Easy file sharing with server-side encryption, curl/httpie/wget"
           - url: https://github.com/diced/zipline
-            description: "File upload server, compatible with ShareX"
+            description: "Uploads images and files, and shortens URLs"
           - url: https://github.com/dutchcoders/transfer.sh
+            description: "Shares files from the command line"
           - url: https://github.com/eikek/sharry
+            description: "Shares a file by link, or lets others upload to you"
           - url: https://github.com/FlintSH/Flare
             description: "File sharing with expiry"
           - url: https://github.com/Forceu/gokapi
@@ -1542,23 +1559,29 @@ categories:
           - url: https://github.com/nokonoko/uguu
             description: "Temporary file host, with no account required"
           - url: https://github.com/onionshare/onionshare
-            description: "Shares files over Tor"
+            description: "Shares files, hosts a website, and chats over Tor"
           - url: https://github.com/projectsend/projectsend
-            description: "Share files with your clients, from your own server"
+            description: "Gives each client a private page of files you uploaded"
           - url: https://github.com/psi-4ward/psitransfer
+            description: "Shares files with no account, and the link can expire"
           - url: https://github.com/root-gg/plik
+            description: "Accepts a temporary upload and returns a link"
           - url: https://github.com/safebucket/safebucket
+            description: "Shares files by link, and the upload skips the server"
           - url: https://github.com/sE2EEnd/sE2EEnd
           - url: https://github.com/SergiX44/XBackBone
+            description: "Uploads files for ShareX and shares them by a short link"
           - url: https://github.com/smp46/pingvin-share-x
             description: "File sharing with expiring links"
           - url: https://github.com/Tanq16/local-content-share
             description: "Shares files on the local network"
           - url: https://github.com/TobySuch/Shifter
           - url: https://github.com/tonyantony300/dashbeam
+            description: "Sends files directly between devices, with no cloud copy"
           - url: https://github.com/TuroYT/snowshare
             description: "Secure file and link sharing platform built with Next.js, Prisma"
           - url: https://github.com/SnapDrop/snapdrop
+            description: "Shares files with nearby devices in the browser"
           - url: https://github.com/damian-krychowski/plikshare
             description: "File sharing on disk or S3"
   - name: Games
