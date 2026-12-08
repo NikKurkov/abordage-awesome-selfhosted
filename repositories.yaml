@@ -903,12 +903,13 @@ categories:
           - url: https://github.com/esl/MongooseIM
             description: "XMPP server for instant messaging"
           - url: https://github.com/igniterealtime/Openfire
-            description: "XMPP server licensed under the Apache License"
+            description: "Real-time collaboration server over XMPP"
           - url: https://github.com/processone/ejabberd
             description: "XMPP server for instant messaging"
           - url: https://github.com/snikket-im/snikket-server
+            description: "Docker images for the Snikket messaging service"
           - url: https://github.com/tigase/tigase-server
-            description: "Highly optimized, extremely modular and very flexible XMPP/Jabber"
+            description: "Modular XMPP server written in Java"
   - name: Conferences
     repos:
       - url: https://github.com/CatoTH/antragsgruen
@@ -924,64 +925,81 @@ categories:
       - name: ERP
         repos:
           - url: https://github.com/Dolibarr/dolibarr
-            description: "Dolibarr ERP CRM is a software package to manage your company"
+            description: "ERP and CRM for invoices, orders, and stock"
           - url: https://github.com/apache/ofbiz-framework
-            description: "ERP for orders, inventory, and accounting"
+            description: "ERP in Java for orders, products, and accounting"
           - url: https://github.com/frappe/erpnext
+            description: "Invoices, stock, and people in one system"
           - url: https://github.com/odoo/odoo
+            description: "Suite of business apps for CRM, warehouse, and HR"
           - url: https://github.com/ever-co/ever-gauzy
             description: "Business platform for ERP, CRM, and HR"
           - url: https://github.com/aureuserp/aureuserp
+            description: "ERP on Laravel for accounting, stock, and HR"
       - name: CRM
         repos:
           - url: https://github.com/cortezaproject/corteza
+            description: "Low-code platform for CRM and workflows"
           - url: https://github.com/DjangoCRM/django-crm
             description: "CRM with tasks, email, and analytics"
           - url: https://github.com/espocrm/espocrm
+            description: "CRM for leads, contacts, and sales"
           - url: https://github.com/Intermesh/groupoffice
+            description: "Groupware and CRM for an organization"
           - url: https://github.com/krayin/laravel-crm
-            description: "Krayin CRM is Free & CRM Built with Laravel for Customer, Lead"
+            description: "CRM on Laravel for a full customer lifecycle"
           - url: https://github.com/monicahq/monica
-            description: "Personal CRM for relationships and notes"
+            description: "Personal CRM for people and the things you own"
           - url: https://github.com/relaticle/relaticle
-            description: "CRM your AI agents can read and update: companies, people"
+            description: "CRM that AI agents can read and update"
           - url: https://github.com/SuiteCRM/SuiteCRM
+            description: "Enterprise CRM that you host yourself"
           - url: https://github.com/twentyhq/twenty
+            description: "CRM you build and version with your stack"
           - url: https://github.com/idurar/idurar-erp-crm
-            description: "ERP and CRM for invoices and leads"
+            description: "ERP and CRM for invoices, quotes, and accounting"
           - url: https://github.com/oroinc/crm-application
-            description: "CRM for sales and customer accounts"
+            description: "OroCRM edition without the shop modules"
           - url: https://github.com/iceburgcrm/iceburgcrm
             description: "CRM with custom modules and fields"
   - name: Dashboards
     repos:
       - url: https://github.com/adinhodovic/compass
-        description: "Landing page for services and dashboards"
+        description: "Landing page that discovers services on its own"
       - url: https://github.com/gethomepage/homepage
         description: "Dashboard of apps, configured in YAML"
       - url: https://github.com/glanceapp/glance
+        description: "Dashboard that gathers your feeds in one place"
       - url: https://github.com/homarr-labs/homarr
         description: "Dashboard of your apps, arranged by drag and drop"
       - url: https://github.com/homer-dashboard/homer
+        description: "Static homepage for your server"
       - url: https://github.com/hywax/mafl
+        description: "Homepage you arrange for your services"
       - url: https://github.com/knrdl/hubleys-dashboard
+        description: "Dashboard of links, one page per user"
       - url: https://github.com/kodehat/portkey
         description: "Start page that lists links and small custom pages"
       - url: https://github.com/LinkStackOrg/LinkStack
         description: "Page of links, like a self-run Linktree"
       - url: https://github.com/linuxserver/Heimdall
+        description: "Dashboard and launcher for your web apps"
       - url: https://github.com/lissy93/dashy
-        description: "Personal dashboard built for you"
+        description: "Homepage dashboard for a homelab"
       - url: https://github.com/notclickable-jordan/starbase-80
+        description: "Homepage for services, not tied to Docker"
       - url: https://github.com/sethcottle/littlelink
+        description: "Link page with ready-made branded buttons"
       - url: https://github.com/tomershvueli/homepage
       - url: https://github.com/Turbootzz/Nimbus
+        description: "Homelab dashboard with live health checks"
       - url: https://github.com/garlic-signage/garlic-hub
-        description: "Digital Signage Software - Device and Content Management"
+        description: "Manages signage screens, content, and playlists"
       - url: https://github.com/pawelmalak/flame
         description: "Start page for your services"
       - url: https://github.com/causefx/Organizr
       - url: https://github.com/Coyenn/iso
+        description: "Dashboard for your services, from one config file"
       - url: https://github.com/soulteary/flare
         description: "Start page and bookmark dashboard"
   - name: Databases
@@ -991,7 +1009,7 @@ categories:
       - url: https://github.com/bytebase/bytebase
         description: "Reviews and controls changes to your databases"
       - url: https://github.com/chartdb/chartdb
-        description: "Database diagram editor in the browser"
+        description: "Visualizes a database schema from one query"
       - url: https://github.com/cin12211/orca-q
       - url: https://github.com/datannur/datannur
       - url: https://github.com/dbeaver/cloudbeaver
@@ -1004,11 +1022,13 @@ categories:
         description: "Spreadsheet-like interface that lets users of all"
       - url: https://github.com/securitybunker/databunker
       - url: https://github.com/simonw/datasette
+        description: "Publishes a dataset as a site and an API"
       - url: https://github.com/stackrender/stackrender
         description: "Draws a database schema and generates SQL"
       - url: https://github.com/teableio/teable
+        description: "Team database of tables, views, and an API"
       - url: https://github.com/tigerbeetle/tigerbeetle
-        description: "Financial transactions database designed for mission"
+        description: "Database for financial transactions"
       - url: https://github.com/vrana/adminer
       - url: https://github.com/azimuttapp/azimutt
       - url: https://github.com/Kinto/kinto
