@@ -1045,22 +1045,22 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Browses and shares the files in a web folder [DirectoryLister/DirectoryLister](https://github.com/DirectoryLister/DirectoryLister) ☆`2,547`
 - File storage, sync, and sharing [Sync-in/server](https://github.com/Sync-in/server) ☆`1,999`
 - Web file manager with WebDAV and sharing [error311/FileRise](https://github.com/error311/FileRise) ☆`1,030`
-- A minimalist file manager with streaming capabilities [zer0tonin/Mikochi](https://github.com/zer0tonin/Mikochi) ☆`385`
-- Improved File Manager [misterunknown/ifm](https://github.com/misterunknown/ifm) ☆`372`
+- Browses remote files and streams them to a player [zer0tonin/Mikochi](https://github.com/zer0tonin/Mikochi) ☆`385`
+- Web file manager in a single file [misterunknown/ifm](https://github.com/misterunknown/ifm) ☆`372`
 - File browser with image galleries [sixem/ivfi-php](https://github.com/sixem/ivfi-php) ☆`138`
 
 <a id="files--hosting"></a>
 **Hosting**
 
-- The Internet Computer! Free, Open-Source, and Self-Hostable. [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,330`
-- Nextcloud server, a safe home for all your data [nextcloud/server](https://github.com/nextcloud/server) ☆`37,757`
-- File management and sharing system, supports multiple storage [cloudreve/cloudreve](https://github.com/cloudreve/cloudreve) ☆`29,047`
+- Keeps files, apps, and games in the browser [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,330`
+- Stores and syncs files, contacts, and calendars [nextcloud/server](https://github.com/nextcloud/server) ☆`37,757`
+- Manages and shares files on local disks and clouds [cloudreve/cloudreve](https://github.com/cloudreve/cloudreve) ☆`29,047`
 - File sync and sharing, with custom file properties [haiwen/seafile](https://github.com/haiwen/seafile) ☆`15,519`
 - SFTP, FTP, and WebDAV server [drakkan/sftpgo](https://github.com/drakkan/sftpgo) ☆`12,910`
-- OwnCloud web server core (Files, DAV, etc.) [owncloud/core](https://github.com/owncloud/core) ☆`8,856`
+- File storage and sync, with WebDAV, CalDAV, and CardDAV [owncloud/core](https://github.com/owncloud/core) ☆`8,856`
 - Platform for file management, sharing and collaboration [opencloud-eu/opencloud](https://github.com/opencloud-eu/opencloud) ☆`6,484`
-- Future-proof content collaboration platform [pydio/cells](https://github.com/pydio/cells) ☆`2,259`
-- Simpler alternative to Nextcloud and ownCloud [bewcloud/bewcloud](https://github.com/bewcloud/bewcloud) ☆`1,262`
+- Shares files for an organization [pydio/cells](https://github.com/pydio/cells) ☆`2,259`
+- Stores files and contacts, and runs a calendar [bewcloud/bewcloud](https://github.com/bewcloud/bewcloud) ☆`1,262`
 
 <a id="files--object-storage"></a>
 **Object Storage**
@@ -1068,9 +1068,9 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Distributed object storage with an S3 API [rustfs/rustfs](https://github.com/rustfs/rustfs) ☆`37,015`
 - Distributed storage with an S3 API and a file system [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) ☆`36,459`
 - Container registry with scanning and access control [goharbor/harbor](https://github.com/goharbor/harbor) ☆`29,872`
-- Ceph is a distributed object, block, and file storage platform [ceph/ceph](https://github.com/ceph/ceph) ☆`17,303`
+- Distributed storage for objects, blocks, and files [ceph/ceph](https://github.com/ceph/ceph) ☆`17,303`
 - Distributed storage for many small files [happyfish100/fastdfs](https://github.com/happyfish100/fastdfs) ☆`9,261`
-- Gluster Filesystem : Build your distributed storage in minutes [gluster/glusterfs](https://github.com/gluster/glusterfs) ☆`5,276`
+- Distributed storage with object, block, and file access [gluster/glusterfs](https://github.com/gluster/glusterfs) ☆`5,276`
 - S3-compatible object storage [deuxfleurs-org/garage](https://github.com/deuxfleurs-org/garage) ☆`4,989`
 - OCI container registry [project-zot/zot](https://github.com/project-zot/zot) ☆`3,159`
 - Object storage with an S3 API [scality/cloudserver](https://github.com/scality/cloudserver) ☆`1,957`
@@ -1079,40 +1079,40 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="files--peer-to-peer"></a>
 **Peer-to-Peer**
 
-- QBittorrent BitTorrent client [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,300`
-- Official Transmission BitTorrent client repository [transmission/transmission](https://github.com/transmission/transmission) ☆`15,529`
+- BitTorrent client in Qt [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,300`
+- Shares files with nearby devices in the browser [SnapDrop/snapdrop](https://github.com/SnapDrop/snapdrop) ☆`19,707`
+- BitTorrent client with a web UI and a daemon [transmission/transmission](https://github.com/transmission/transmission) ☆`15,529`
+- Sends files directly between devices, with no cloud copy [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) ☆`10,463`
 - Web UI for qBittorrent [autobrr/qui](https://github.com/autobrr/qui) ☆`4,902`
 - Client-server application for the Soulseek file sharing network [slskd/slskd](https://github.com/slskd/slskd) ☆`4,406`
-- BitTorrent tracker (client & server) implementation [webtorrent/bittorrent-tracker](https://github.com/webtorrent/bittorrent-tracker) ☆`1,940`
+- BitTorrent tracker, both client and server [webtorrent/bittorrent-tracker](https://github.com/webtorrent/bittorrent-tracker) ☆`1,940`
 - Streams a torrent in the browser [webtor-io/self-hosted](https://github.com/webtor-io/self-hosted) ☆`745`
 - Peer-to-peer file drop over WebRTC [BioHazard786/warpdrop](https://github.com/BioHazard786/warpdrop) ☆`155`
-- An open-source web-app alternative to AirDrop [david-bai00/PrivyDrop](https://github.com/david-bai00/PrivyDrop) ☆`149`
+- Sends files and text between browsers, with no relay [david-bai00/PrivyDrop](https://github.com/david-bai00/PrivyDrop) ☆`149`
 
 <a id="files--sync"></a>
 **Sync**
 
-- Open Source Continuous File Synchronization [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,466`
-- Unison file synchronizer [bcpierce00/unison](https://github.com/bcpierce00/unison) ☆`5,620`
-- A p2p, secure file storage, social network and application protocol [Peergos/Peergos](https://github.com/Peergos/Peergos) ☆`2,564`
+- Syncs files continuously between two or more computers [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,466`
+- Syncs two copies of a folder after each one changes [bcpierce00/unison](https://github.com/bcpierce00/unison) ☆`5,620`
+- Encrypted peer-to-peer filesystem with a private social network [Peergos/Peergos](https://github.com/Peergos/Peergos) ☆`2,564`
 
 <a id="files--upload"></a>
 **Upload**
 
-- A Progressive Web App for local file sharing [SnapDrop/snapdrop](https://github.com/SnapDrop/snapdrop) ☆`19,707`
-- Easy and fast file sharing from the command-line. [dutchcoders/transfer.sh](https://github.com/dutchcoders/transfer.sh) ☆`15,913`
-- Share files nearby and beyond. [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) ☆`10,463`
-- Shares files over Tor [onionshare/onionshare](https://github.com/onionshare/onionshare) ☆`7,256`
-- File upload server, compatible with ShareX [diced/zipline](https://github.com/diced/zipline) ☆`3,541`
+- Shares files from the command line [dutchcoders/transfer.sh](https://github.com/dutchcoders/transfer.sh) ☆`15,913`
+- Shares files, hosts a website, and chats over Tor [onionshare/onionshare](https://github.com/onionshare/onionshare) ☆`7,256`
+- Uploads images and files, and shortens URLs [diced/zipline](https://github.com/diced/zipline) ☆`3,541`
 - File sharing with expiry and encryption [Forceu/Gokapi](https://github.com/Forceu/Gokapi) ☆`3,050`
-- Blazing fast file vault written in TypeScript! [chibisafe/chibisafe](https://github.com/chibisafe/chibisafe) ☆`2,822`
-- Share files with your clients, from your own server [projectsend/projectsend](https://github.com/projectsend/projectsend) ☆`2,077`
-- Simple open source self-hosted file sharing solution. [psi-4ward/psitransfer](https://github.com/psi-4ward/psitransfer) ☆`1,989`
-- Plik is a temporary file upload system (Wetransfer like) in Go. [root-gg/plik](https://github.com/root-gg/plik) ☆`1,859`
+- Uploads files and shares them by link, with folders and tags [chibisafe/chibisafe](https://github.com/chibisafe/chibisafe) ☆`2,822`
+- Gives each client a private page of files you uploaded [projectsend/projectsend](https://github.com/projectsend/projectsend) ☆`2,077`
+- Shares files with no account, and the link can expire [psi-4ward/psitransfer](https://github.com/psi-4ward/psitransfer) ☆`1,989`
+- Accepts a temporary upload and returns a link [root-gg/plik](https://github.com/root-gg/plik) ☆`1,859`
 - Image hosting and sharing platform with private links [andrii-kryvoviaz/slink](https://github.com/andrii-kryvoviaz/slink) ☆`1,636`
-- Sharry is a self-hosted file sharing web application. [eikek/sharry](https://github.com/eikek/sharry) ☆`1,359`
+- Shares a file by link, or lets others upload to you [eikek/sharry](https://github.com/eikek/sharry) ☆`1,359`
 - Temporary file host, with no account required [nokonoko/Uguu](https://github.com/nokonoko/Uguu) ☆`1,267`
-- A lightweight file manager with full ShareX support and more [sergix44/xbackbone](https://github.com/sergix44/xbackbone) ☆`1,173`
-- On-prem file sharing made simple, fast and safe. [safebucket/safebucket](https://github.com/safebucket/safebucket) ☆`1,023`
+- Uploads files for ShareX and shares them by a short link [sergix44/xbackbone](https://github.com/sergix44/xbackbone) ☆`1,173`
+- Shares files by link, and the upload skips the server [safebucket/safebucket](https://github.com/safebucket/safebucket) ☆`1,023`
 - Image host with resizing [HaschekSolutions/pictshare](https://github.com/HaschekSolutions/pictshare) ☆`953`
 - Quick and file sharing between different devices, built with Go [ihexxa/quickshare](https://github.com/ihexxa/quickshare) ☆`643`
 - File sharing with expiring links [smp46/pingvin-share-x](https://github.com/smp46/pingvin-share-x) ☆`615`
@@ -2006,7 +2006,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. A fancy self-hosted monitoring tool [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) ☆`95,327`
 1. Retrieval-augmented generation over your documents [infiniflow/ragflow](https://github.com/infiniflow/ragflow) ☆`95,286`
 1. Home automation that runs in your house [home-assistant/core](https://github.com/home-assistant/core) ☆`92,781`
-1. Open Source Continuous File Synchronization [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,466`
+1. Syncs files continuously between two or more computers [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,466`
 1. Live metrics, logs, and traces from your machines [netdata/netdata](https://github.com/netdata/netdata) ☆`81,818`
 1. API client that runs in the browser [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) ☆`81,062`
 1. Workspace for notes, wikis, and projects [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ☆`80,115`
@@ -2059,9 +2059,9 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Composable payments platform PCI compliant SaaS and Self-host [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ☆`45,979`
 1. Self-hosted game stream host for Moonlight. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,525`
 1. API gateway for HTTP, LLM, and MCP traffic [Kong/kong](https://github.com/Kong/kong) ☆`44,462`
-1. The Internet Computer! Free, Open-Source, and Self-Hostable. [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,330`
+1. Keeps files, apps, and games in the browser [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,330`
 1. Schedules social posts and shows analytics [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,284`
-1. QBittorrent BitTorrent client [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,300`
+1. BitTorrent client in Qt [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,300`
 1. Invoices, stock, and people in one system [frappe/erpnext](https://github.com/frappe/erpnext) ☆`41,968`
 1. Collection of handy online tools for developers, with great UX. [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ☆`41,456`
 1. Collects analytics, errors, and session replays [PostHog/posthog](https://github.com/PostHog/posthog) ☆`41,428`
@@ -2089,7 +2089,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Identity and access management for applications [keycloak/keycloak](https://github.com/keycloak/keycloak) ☆`38,280`
 1. Dashboard for apps on a home server [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS) ☆`37,822`
 1. Fast, secure, efficient backup program [restic/restic](https://github.com/restic/restic) ☆`37,789`
-1. Nextcloud server, a safe home for all your data [nextcloud/server](https://github.com/nextcloud/server) ☆`37,757`
+1. Stores and syncs files, contacts, and calendars [nextcloud/server](https://github.com/nextcloud/server) ☆`37,757`
 1. Commerce platform you can extend [medusajs/medusa](https://github.com/medusajs/medusa) ☆`37,694`
 
 
