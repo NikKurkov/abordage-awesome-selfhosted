@@ -1869,49 +1869,49 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Tools for developers and IT work, in the browser [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ☆`41,456`
 - Encodes, decodes, and analyzes data in the browser [gchq/CyberChef](https://github.com/gchq/CyberChef) ☆`36,693`
 - Converts files across more than a thousand formats [C4illin/ConvertX](https://github.com/C4illin/ConvertX) ☆`19,838`
-- Hassle-Free Way to Self-Host Google Fonts [majodev/google-webfonts-helper](https://github.com/majodev/google-webfonts-helper) ☆`13,092`
+- Packs a Google font and its CSS for your server [majodev/google-webfonts-helper](https://github.com/majodev/google-webfonts-helper) ☆`13,092`
 - Resizes and converts images on request [imgproxy/imgproxy](https://github.com/imgproxy/imgproxy) ☆`11,238`
-- Collection of small tools in the browser [iib0011/omni-tools](https://github.com/iib0011/omni-tools) ☆`10,863`
-- Thumbor is an open-source photo thumbnail service by globo.com [thumbor/thumbor](https://github.com/thumbor/thumbor) ☆`10,534`
-- Fast, secure image processing server and Go library, using libvips [cshum/imagor](https://github.com/cshum/imagor) ☆`4,073`
+- Everyday tools that process files in the browser [iib0011/omni-tools](https://github.com/iib0011/omni-tools) ☆`10,863`
+- Crops and resizes photos on request [thumbor/thumbor](https://github.com/thumbor/thumbor) ☆`10,534`
+- Image processing server that speaks the Thumbor URL [cshum/imagor](https://github.com/cshum/imagor) ☆`4,073`
 - Compresses, converts, and transcribes PDFs and media files [snapotter-hq/SnapOtter](https://github.com/snapotter-hq/SnapOtter) ☆`3,074`
-- Hosts and shares terminal recordings [asciinema/asciinema-server](https://github.com/asciinema/asciinema-server) ☆`2,510`
-- Tours and checklists inside a web app [usertour/usertour](https://github.com/usertour/usertour) ☆`2,342`
+- Hosts terminal recordings and live streams [asciinema/asciinema-server](https://github.com/asciinema/asciinema-server) ☆`2,510`
+- In-app tours, checklists, and surveys [usertour/usertour](https://github.com/usertour/usertour) ☆`2,342`
 - Syncs the clipboard across your devices [Sathvik-Rao/ClipCascade](https://github.com/Sathvik-Rao/ClipCascade) ☆`2,005`
-- OpenPrinting CUPS Sources [OpenPrinting/cups](https://github.com/OpenPrinting/cups) ☆`1,809`
-- Converts and compresses images, video, and audio [transmute-app/transmute](https://github.com/transmute-app/transmute) ☆`1,498`
-- Resizes and compresses images on request [flyimg/flyimg](https://github.com/flyimg/flyimg) ☆`1,232`
+- Printing system for Linux and other Unix-like systems [OpenPrinting/cups](https://github.com/OpenPrinting/cups) ☆`1,809`
+- Converts and compresses images, video, audio, and documents [transmute-app/transmute](https://github.com/transmute-app/transmute) ☆`1,498`
+- Resizes, crops, and compresses images on request [flyimg/flyimg](https://github.com/flyimg/flyimg) ☆`1,232`
 - Reads documents aloud, with highlighting [richardr1126/openreader](https://github.com/richardr1126/openreader) ☆`613`
-- Charts how a repository's stars grow [emanuelef/daily-stars-explorer](https://github.com/emanuelef/daily-stars-explorer) ☆`414`
-- Short tools for small jobs on the web [muety/anchr](https://github.com/muety/anchr) ☆`407`
-- Compresses images and removes backgrounds [karimz1/imgcompress](https://github.com/karimz1/imgcompress) ☆`389`
-- Small text tools for developers, in the browser [recurser/string-is](https://github.com/recurser/string-is) ☆`308`
+- Charts stars, commits, and issues for a repository [emanuelef/daily-stars-explorer](https://github.com/emanuelef/daily-stars-explorer) ☆`414`
+- Bookmarks, short links, and image uploads [muety/anchr](https://github.com/muety/anchr) ☆`407`
+- Compresses images, converts formats, and removes backgrounds [karimz1/imgcompress](https://github.com/karimz1/imgcompress) ☆`389`
+- Converts text between formats in the browser [recurser/string-is](https://github.com/recurser/string-is) ☆`308`
 - Renders a web page to a PNG over HTTP [jasonraimondi/url-to-png](https://github.com/jasonraimondi/url-to-png) ☆`259`
-- Local HTTPS and a private root CA [luizbizzio/local-https](https://github.com/luizbizzio/local-https) ☆`188`
+- Issues and renews local HTTPS certificates [luizbizzio/local-https](https://github.com/luizbizzio/local-https) ☆`188`
 - Sets default audio and subtitle tracks in MKV files [kennethsible/mkvpriority](https://github.com/kennethsible/mkvpriority) ☆`76`
 ## Vehicles
 
 - Data logger for a Tesla [teslamate-org/teslamate](https://github.com/teslamate-org/teslamate) ☆`9,370`
-- Smart charging [evcc-io/evcc](https://github.com/evcc-io/evcc) ☆`7,704`
+- EV charge controller and home energy manager [evcc-io/evcc](https://github.com/evcc-io/evcc) ☆`7,704`
 - Vehicle maintenance and fuel log [hargata/lubelog](https://github.com/hargata/lubelog) ☆`3,002`
 ## Video Surveillance
 
 - NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,312`
 - Camera streaming server for many protocols [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`14,845`
-- Video platform for GB28181 cameras [648540858/wvp-GB28181-pro](https://github.com/648540858/wvp-GB28181-pro) ☆`7,468`
+- Video platform for GB28181 and JT/T 808 cameras [648540858/wvp-GB28181-pro](https://github.com/648540858/wvp-GB28181-pro) ☆`7,468`
 - Video surveillance for cameras [ZoneMinder/zoneminder](https://github.com/ZoneMinder/zoneminder) ☆`6,005`
-- A web frontend for the motion daemon. [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) ☆`4,740`
-- NVR with detection on your cameras [roflcoopter/viseron](https://github.com/roflcoopter/viseron) ☆`3,748`
-- Cameras with detection and search [SharpAI/DeepCamera](https://github.com/SharpAI/DeepCamera) ☆`3,160`
-- Camera recorder with detection [roryclear/clearcam](https://github.com/roryclear/clearcam) ☆`2,972`
-- Privacy-preserving Raspberry Pi home security camera that uses advanced [secluso/core](https://github.com/secluso/core) ☆`1,701`
-- Smart IP camera stream finder [eduard256/Strix](https://github.com/eduard256/Strix) ☆`956`
-- Bluecherry surveillance system (server application) [bluecherrydvr/bluecherry-apps](https://github.com/bluecherrydvr/bluecherry-apps) ☆`276`
+- Web interface for the motion surveillance daemon [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) ☆`4,740`
+- Local NVR with object detection and face recognition [roflcoopter/viseron](https://github.com/roflcoopter/viseron) ☆`3,748`
+- Local camera analysis: detection, faces, and re-identification [SharpAI/DeepCamera](https://github.com/SharpAI/DeepCamera) ☆`3,160`
+- Detection, tracking, and search for a security camera [roryclear/clearcam](https://github.com/roryclear/clearcam) ☆`2,972`
+- Private Raspberry Pi camera with encrypted remote access [secluso/core](https://github.com/secluso/core) ☆`1,701`
+- Finds camera streams and writes a Frigate config [eduard256/Strix](https://github.com/eduard256/Strix) ☆`956`
+- Server for the Bluecherry surveillance system [bluecherrydvr/bluecherry-apps](https://github.com/bluecherrydvr/bluecherry-apps) ☆`276`
 - Sky camera recorder and search [Deibler/openskycam](https://github.com/Deibler/openskycam) ☆`103`
 ## Weather
 
-- Free Weather Forecast API for non-commercial use [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) ☆`6,780`
-- WeeWX code repository [weewx/weewx](https://github.com/weewx/weewx) ☆`1,216`
+- Weather API from national models, for non-commercial use [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) ☆`6,780`
+- Collects weather-station data and builds reports [weewx/weewx](https://github.com/weewx/weewx) ☆`1,216`
 ## Web Servers
 
 
@@ -1919,23 +1919,23 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Servers**
 
 - Web server that turns on TLS by default [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,087`
-- The official NGINX Open Source repository. [nginx/nginx](https://github.com/nginx/nginx) ☆`34,434`
-- Nginx fork with extra modules [alibaba/tengine](https://github.com/alibaba/tengine) ☆`13,449`
-- The modern PHP app server [php/frankenphp](https://github.com/php/frankenphp) ☆`11,580`
+- Web server, load balancer, reverse proxy, and cache [nginx/nginx](https://github.com/nginx/nginx) ☆`34,434`
+- Nginx-compatible web server and reverse proxy [alibaba/tengine](https://github.com/alibaba/tengine) ☆`13,449`
+- PHP application server built on Caddy [php/frankenphp](https://github.com/php/frankenphp) ☆`11,580`
 - Web server with Lua, Markdown, and HTTP/2 [xyproto/algernon](https://github.com/xyproto/algernon) ☆`3,030`
 - Web server for static files [static-web-server/static-web-server](https://github.com/static-web-server/static-web-server) ☆`2,435`
-- A fast, modern web server built for production debugging. [ferronweb/ferron](https://github.com/ferronweb/ferron) ☆`2,253`
+- Web server with request traces and automatic TLS [ferronweb/ferron](https://github.com/ferronweb/ferron) ☆`2,253`
 
 <a id="web-servers--reverse-proxies"></a>
 **Reverse Proxies**
 
-- The Cloud Native Application Proxy [traefik/traefik](https://github.com/traefik/traefik) ☆`66,042`
+- HTTP reverse proxy and load balancer that configures itself [traefik/traefik](https://github.com/traefik/traefik) ☆`66,042`
 - Web UI for Nginx proxy hosts and certificates [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) ☆`34,978`
-- Automated Nginx Reverse Proxy for Docker [nginx-proxy/nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) ☆`19,954`
+- Nginx reverse proxy that follows Docker containers [nginx-proxy/nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) ☆`19,954`
 - Reverse proxy and forwarding tool [tobychui/zoraxy](https://github.com/tobychui/zoraxy) ☆`5,606`
-- Pomerium is an identity and context-aware access proxy. [pomerium/pomerium](https://github.com/pomerium/pomerium) ☆`5,134`
-- Reverse proxy and container orchestrator for self-hosters [yusing/godoxy](https://github.com/yusing/godoxy) ☆`4,202`
-- Nginx reverse proxy with automatic certificates [linuxserver/docker-swag](https://github.com/linuxserver/docker-swag) ☆`3,770`
+- Identity-aware reverse proxy without a VPN client [pomerium/pomerium](https://github.com/pomerium/pomerium) ☆`5,134`
+- Reverse proxy that discovers containers and wakes them [yusing/godoxy](https://github.com/yusing/godoxy) ☆`4,202`
+- Nginx reverse proxy with certificates, PHP, and fail2ban [linuxserver/docker-swag](https://github.com/linuxserver/docker-swag) ☆`3,770`
 - Reverse proxy that wakes a host [darksworm/doormouse](https://github.com/darksworm/doormouse) ☆`162`
 - Reverse proxy with Telegram and SSH login [Jipok/Jauth](https://github.com/Jipok/Jauth) ☆`187`
 - DNS and proxy routes from Docker labels [mostafa-wahied/autoxpose](https://github.com/mostafa-wahied/autoxpose) ☆`157`
@@ -2020,7 +2020,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Chat with your documents, for several users [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) ☆`68,991`
 1. Collects metrics on a schedule and alerts on rules [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,292`
 1. Platform for deploying apps on your own servers [coollabsio/coolify](https://github.com/coollabsio/coolify) ☆`68,028`
-1. The Cloud Native Application Proxy [traefik/traefik](https://github.com/traefik/traefik) ☆`66,042`
+1. HTTP reverse proxy and load balancer that configures itself [traefik/traefik](https://github.com/traefik/traefik) ☆`66,042`
 1. Notes, captured quickly and kept on your server [usememos/memos](https://github.com/usememos/memos) ☆`64,939`
 1. Issue tracker for a software team [makeplane/plane](https://github.com/makeplane/plane) ☆`63,884`
 1. Design and prototype tool for product teams [penpot/penpot](https://github.com/penpot/penpot) ☆`63,273`
