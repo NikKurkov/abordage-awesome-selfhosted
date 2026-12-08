@@ -760,8 +760,6 @@ categories:
             description: "Live chat server with a web client"
           - url: https://github.com/knadh/niltalk
             description: "Private chat rooms that expire"
-          - url: https://github.com/useopendesk/opendesk
-            description: "Live chat and a shared inbox"
       - name: SIP
         repos:
           - url: https://github.com/asterisk/asterisk
@@ -2484,6 +2482,8 @@ categories:
       - url: https://github.com/bestpractical/rt
       - url: https://github.com/chatwoot/chatwoot
         description: "Customer support inbox and live chat"
+      - url: https://github.com/useopendesk/opendesk
+        description: "Live chat and a shared inbox"
       - url: https://github.com/frappe/helpdesk
       - url: https://github.com/freescout-help-desk/freescout
         description: "Shared inbox and help desk"
