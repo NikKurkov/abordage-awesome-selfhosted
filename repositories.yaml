@@ -1027,6 +1027,7 @@ categories:
       - url: https://github.com/cin12211/orca-q
         description: "Database editor for SQL engines and Redis"
       - url: https://github.com/datannur/datannur
+        description: "Data catalog that runs from static files"
       - url: https://github.com/dbeaver/cloudbeaver
         description: "Web interface for managing SQL databases"
       - url: https://github.com/drawdb-io/drawdb
@@ -1242,6 +1243,7 @@ categories:
           - url: https://github.com/bencherdev/bencher
             description: "Catches performance regressions before they merge"
           - url: https://github.com/jesusnoseq/request-inbox
+            description: "Collects HTTP requests so you can inspect them"
           - url: https://github.com/tarampampam/webhook-tester
             description: "Records webhooks at a generated URL and sets the reply"
   - name: DNS
@@ -1580,6 +1582,7 @@ categories:
           - url: https://github.com/safebucket/safebucket
             description: "Shares files by link, and the upload skips the server"
           - url: https://github.com/sE2EEnd/sE2EEnd
+            description: "Shares files the server cannot read"
           - url: https://github.com/SergiX44/XBackBone
             description: "Uploads files for ShareX and shares them by a short link"
           - url: https://github.com/smp46/pingvin-share-x
@@ -1765,7 +1768,7 @@ categories:
       - url: https://github.com/WebThingsIO/gateway
         description: "Gateway for home devices and rules"
       - url: https://github.com/WeSpeakEnglish/polluSensWeb
-        description: "Reads UART, I2C, and 1-Wire sensors in the browser"
+        description: "Reads air sensors over a serial port in the browser"
       - url: https://github.com/zwave-js/zwave-js-ui
         description: "Z-Wave control panel and MQTT gateway"
       - url: https://github.com/esphome/esphome
@@ -1816,6 +1819,7 @@ categories:
       - url: https://github.com/benjaminjonard/koillection
         description: "Catalog for collections of any kind"
       - url: https://github.com/CellarBoss/cellarboss
+        description: "Tracks wines, bottles, and where they are stored"
       - url: https://github.com/Donkie/Spoolman
         description: "Tracks 3D-printer filament spools and how much is left"
       - url: https://github.com/Epic-Breakfast-Productions/OpenQuarterMaster
@@ -1897,6 +1901,7 @@ categories:
       - url: https://github.com/inducer/relate
         description: "Courseware that grades code, with a calendar and grade book"
       - url: https://github.com/inertlabs/platform
+        description: "API and workers for the Helium student planner"
       - url: https://github.com/INGInious/INGInious
         description: "Grades student code in Docker, for Moodle or edX too"
       - url: https://github.com/instructure/canvas-lms
@@ -1959,6 +1964,7 @@ categories:
       - url: https://github.com/johanohly/AirTrail
         description: "Tracks your flights and shows them on a map"
       - url: https://github.com/onloc-app/onloc-api
+        description: "Stores and returns the locations of your devices"
       - url: https://github.com/open-wanderer/wanderer
         description: "Trail database for recorded tracks, search, and sharing"
       - url: https://github.com/owntracks/recorder
@@ -2693,6 +2699,7 @@ categories:
       - name: Engines
         repos:
           - url: https://github.com/amgix/amgix-server
+            description: "Ingests data and serves hybrid search over one API"
           - url: https://github.com/apache/solr
             description: "Full-text, vector, and geospatial search on Lucene"
           - url: https://github.com/asciimoo/nogon
@@ -3010,24 +3017,28 @@ categories:
       - name: Forward Proxies
         repos:
           - url: https://github.com/FlareSolverr/FlareSolverr
+            description: "Proxy that solves Cloudflare and DDoS-GUARD checks"
           - url: https://github.com/antoniomika/sish
+            description: "SSH tunnels for HTTP, WebSocket, and TCP"
           - url: https://github.com/bytedance/g3
-            description: "Proxy and load balancer, now in maintenance"
+            description: "Generic proxy, now in maintenance"
           - url: https://github.com/finos/git-proxy
+            description: "Applies rules to Git pushes over HTTP and SSH"
           - url: https://github.com/nskondratev/socks5-proxy-server
           - url: https://github.com/OutlineFoundation/outline-server
-            description: "Outline Server, developed by Jigsaw"
+            description: "Shadowsocks proxy with an API for access keys"
           - url: https://github.com/tinyproxy/tinyproxy
-            description: "Tinyproxy - a light-weight HTTP/HTTPS proxy daemon for POSIX"
+            description: "Small HTTP and HTTPS proxy"
           - url: https://github.com/mitmproxy/mitmproxy
-            description: "Interactive HTTP and HTTPS proxy"
+            description: "Interactive proxy that intercepts HTTP and WebSockets"
           - url: https://github.com/ginuerzh/gost
+            description: "Security tunnel for HTTP and SOCKS, now in maintenance"
           - url: https://github.com/snail007/goproxy
-            description: "Forward proxy for HTTP, HTTPS, and SOCKS"
+            description: "HTTP, HTTPS, and SOCKS proxy, forward or reverse"
           - url: https://github.com/MHSanaei/3x-ui
             description: "Panel for Xray proxy inbounds"
           - url: https://github.com/halitsever/girici-web-proxy
-            description: "Web proxy through your own server"
+            description: "Web proxy, a Node.js alternative to php-proxy"
   - name: Wikis
     repos:
       - url: https://github.com/django-wiki/django-wiki
@@ -3037,36 +3048,47 @@ categories:
       - url: https://github.com/documize/community
         description: "Knowledge base for internal and customer docs"
       - url: https://github.com/dokuwiki/dokuwiki
+        description: "Wiki engine"
       - url: https://github.com/jgm/gitit
+        description: "Wiki that stores pages in Git, Darcs, or Mercurial"
       - url: https://github.com/leomoon-studios/wiki-go
         description: "Flat-file wiki in a single Go binary"
       - url: https://github.com/melmothx/amusewiki
+        description: "Publishes sites from Amuse markup stored in Git"
       - url: https://github.com/perber/leafwiki
-        description: "Flat-file wiki"
+        description: "Wiki in one Go binary, with Markdown on disk"
       - url: https://github.com/redimp/otterwiki
+        description: "Wiki in Markdown, with history kept in Git"
       - url: https://github.com/Requarks/wiki
+        description: "Wiki for a small project or many editors"
       - url: https://github.com/ryanlelek/Raneto
+        description: "Markdown knowledge base stored as files"
       - url: https://github.com/TiddlyWiki/TiddlyWiki5
         description: "Wiki that runs as a single HTML file"
       - url: https://github.com/vincent-peugnet/wcms
+        description: "Mix of a wiki, notes, and a small website"
       - url: https://github.com/WackoWiki/wackowiki
+        description: "Light multilingual wiki with page rights"
       - url: https://github.com/xwiki/xwiki-platform
+        description: "Wiki platform you build applications on"
       - url: https://github.com/Zavy86/WikiDocs
+        description: "Markdown wiki with no database"
       - url: https://github.com/zim-desktop-wiki/zim-desktop-wiki
+        description: "Desktop wiki stored as plain text files"
       - url: https://github.com/wikimedia/mediawiki
         description: "Wiki engine for collaborative sites"
       - url: https://github.com/phachon/mm-wiki
         description: "Team wiki with users and pages"
       - url: https://github.com/zcag/tela
-        description: "Team wiki in Markdown"
+        description: "Team wiki in Markdown that agents can read and write"
   - name: Wishlists
     repos:
       - url: https://github.com/aunefyren/poenskelisten
         description: "Shared wishlists that hide claimed gifts"
       - url: https://github.com/cmintey/wishlist
-        description: "Wishlists you share with friends and family"
+        description: "Shared wishlists where friends claim a gift"
       - url: https://github.com/markbeep/AudioBookRequest
         description: "Requests audiobooks for a media server"
       - url: https://github.com/wishthis/wishthis
-        description: "Shared wishlists that hide claimed gifts"
+        description: "Creates and shares wishlists for any occasion"
       - url: https://github.com/Wingysam/Christmas-Community
