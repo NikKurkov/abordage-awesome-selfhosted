@@ -2881,13 +2881,13 @@ categories:
   - name: Utilities
     repos:
       - url: https://github.com/emanuelef/daily-stars-explorer
-        description: "Charts how a repository's stars grow"
+        description: "Charts stars, commits, and issues for a repository"
       - url: https://github.com/usertour/usertour
-        description: "Tours and checklists inside a web app"
+        description: "In-app tours, checklists, and surveys"
       - url: https://github.com/karimz1/imgcompress
-        description: "Compresses images and removes backgrounds"
+        description: "Compresses images, converts formats, and removes backgrounds"
       - url: https://github.com/majodev/google-webfonts-helper
-        description: "Hassle-Free Way to Self-Host Google Fonts"
+        description: "Packs a Google font and its CSS for your server"
       - url: https://github.com/Sathvik-Rao/ClipCascade
         description: "Syncs the clipboard across your devices"
       - url: https://github.com/richardr1126/openreader
@@ -2895,37 +2895,41 @@ categories:
       - url: https://github.com/kennethsible/mkvpriority
         description: "Sets default audio and subtitle tracks in MKV files"
       - url: https://github.com/thumbor/thumbor
+        description: "Crops and resizes photos on request"
       - url: https://github.com/iib0011/omni-tools
-        description: "Collection of small tools in the browser"
+        description: "Everyday tools that process files in the browser"
       - url: https://github.com/transmute-app/transmute
-        description: "Converts and compresses images, video, and audio"
+        description: "Converts and compresses images, video, audio, and documents"
       - url: https://github.com/snapotter-hq/SnapOtter
         description: "Compresses, converts, and transcribes PDFs and media files"
       - url: https://github.com/OpenPrinting/cups
+        description: "Printing system for Linux and other Unix-like systems"
       - url: https://github.com/cshum/imagor
+        description: "Image processing server that speaks the Thumbor URL"
       - url: https://github.com/imgproxy/imgproxy
         description: "Resizes and converts images on request"
       - url: https://github.com/asciinema/asciinema-server
-        description: "Hosts and shares terminal recordings"
+        description: "Hosts terminal recordings and live streams"
       - url: https://github.com/C4illin/ConvertX
         description: "Converts files across more than a thousand formats"
       - url: https://github.com/CorentinTh/it-tools
         description: "Tools for developers and IT work, in the browser"
       - url: https://github.com/flyimg/flyimg
-        description: "Resizes and compresses images on request"
+        description: "Resizes, crops, and compresses images on request"
       - url: https://github.com/gchq/CyberChef
         description: "Encodes, decodes, and analyzes data in the browser"
       - url: https://github.com/jasonraimondi/url-to-png
         description: "Renders a web page to a PNG over HTTP"
       - url: https://github.com/muety/anchr
-        description: "Short tools for small jobs on the web"
+        description: "Bookmarks, short links, and image uploads"
       - url: https://github.com/recurser/string-is
-        description: "Small text tools for developers, in the browser"
+        description: "Converts text between formats in the browser"
       - url: https://github.com/luizbizzio/local-https
-        description: "Local HTTPS and a private root CA"
+        description: "Issues and renews local HTTPS certificates"
   - name: Vehicles
     repos:
       - url: https://github.com/evcc-io/evcc
+        description: "EV charge controller and home energy manager"
       - url: https://github.com/hargata/lubelog
         description: "Vehicle maintenance and fuel log"
       - url: https://github.com/teslamate-org/teslamate
@@ -2936,27 +2940,31 @@ categories:
         description: "Camera streaming server for many protocols"
       - url: https://github.com/blakeblackshear/frigate
       - url: https://github.com/bluecherrydvr/bluecherry-apps
+        description: "Server for the Bluecherry surveillance system"
       - url: https://github.com/eduard256/Strix
-        description: "Smart IP camera stream finder"
+        description: "Finds camera streams and writes a Frigate config"
       - url: https://github.com/motioneye-project/motioneye
+        description: "Web interface for the motion surveillance daemon"
       - url: https://github.com/roflcoopter/viseron
-        description: "NVR with detection on your cameras"
+        description: "Local NVR with object detection and face recognition"
       - url: https://github.com/secluso/core
-        description: "Privacy-preserving Raspberry Pi home security camera that uses advanced"
+        description: "Private Raspberry Pi camera with encrypted remote access"
       - url: https://github.com/ZoneMinder/ZoneMinder
         description: "Video surveillance for cameras"
       - url: https://github.com/648540858/wvp-GB28181-pro
-        description: "Video platform for GB28181 cameras"
+        description: "Video platform for GB28181 and JT/T 808 cameras"
       - url: https://github.com/SharpAI/DeepCamera
-        description: "Cameras with detection and search"
+        description: "Local camera analysis: detection, faces, and re-identification"
       - url: https://github.com/roryclear/clearcam
-        description: "Camera recorder with detection"
+        description: "Detection, tracking, and search for a security camera"
       - url: https://github.com/Deibler/openskycam
         description: "Sky camera recorder and search"
   - name: Weather
     repos:
       - url: https://github.com/open-meteo/open-meteo
+        description: "Weather API from national models, for non-commercial use"
       - url: https://github.com/weewx/weewx
+        description: "Collects weather-station data and builds reports"
   - name: Web Servers
     subcategories:
       - name: Servers
@@ -2964,27 +2972,33 @@ categories:
           - url: https://github.com/caddyserver/caddy
             description: "Web server that turns on TLS by default"
           - url: https://github.com/ferronweb/ferron
+            description: "Web server with request traces and automatic TLS"
           - url: https://github.com/nginx/nginx
+            description: "Web server, load balancer, reverse proxy, and cache"
           - url: https://github.com/static-web-server/static-web-server
             description: "Web server for static files"
           - url: https://github.com/xyproto/algernon
             description: "Web server with Lua, Markdown, and HTTP/2"
           - url: https://github.com/alibaba/tengine
-            description: "Nginx fork with extra modules"
+            description: "Nginx-compatible web server and reverse proxy"
           - url: https://github.com/php/frankenphp
+            description: "PHP application server built on Caddy"
       - name: Reverse Proxies
         repos:
           - url: https://github.com/linuxserver/docker-swag
-            description: "Nginx reverse proxy with automatic certificates"
+            description: "Nginx reverse proxy with certificates, PHP, and fail2ban"
           - url: https://github.com/NginxProxyManager/nginx-proxy-manager
             description: "Web UI for Nginx proxy hosts and certificates"
           - url: https://github.com/pomerium/pomerium
+            description: "Identity-aware reverse proxy without a VPN client"
           - url: https://github.com/tobychui/zoraxy
             description: "Reverse proxy and forwarding tool"
           - url: https://github.com/traefik/traefik
+            description: "HTTP reverse proxy and load balancer that configures itself"
           - url: https://github.com/yusing/godoxy
-            description: "Reverse proxy and container orchestrator for self-hosters"
+            description: "Reverse proxy that discovers containers and wakes them"
           - url: https://github.com/nginx-proxy/nginx-proxy
+            description: "Nginx reverse proxy that follows Docker containers"
           - url: https://github.com/rathole-org/rathole
             description: "Reverse proxy tunnel for NAT traversal"
           - url: https://github.com/Jipok/Jauth
