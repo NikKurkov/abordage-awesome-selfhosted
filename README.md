@@ -910,18 +910,18 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Testing**
 
 - Sandboxed execution of submitted code [judge0/judge0](https://github.com/judge0/judge0) ☆`4,529`
-- Bencher - Continuous Benchmarking [bencherdev/bencher](https://github.com/bencherdev/bencher) ☆`940`
-- Powerful tool for testing WebHooks and more [tarampampam/webhook-tester](https://github.com/tarampampam/webhook-tester) ☆`559`
+- Catches performance regressions before they merge [bencherdev/bencher](https://github.com/bencherdev/bencher) ☆`940`
+- Records webhooks at a generated URL and sets the reply [tarampampam/webhook-tester](https://github.com/tarampampam/webhook-tester) ☆`559`
 ## DNS
 
-- A black hole for Internet advertisements [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ☆`62,602`
-- Network-wide ads & trackers blocking DNS server [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ☆`39,135`
-- CoreDNS is a DNS server that chains plugins [coredns/coredns](https://github.com/coredns/coredns) ☆`14,492`
+- DNS sinkhole that blocks ads for the whole network [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ☆`62,602`
+- DNS server that blocks ads and trackers network-wide [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ☆`39,135`
+- DNS server you extend by chaining plugins [coredns/coredns](https://github.com/coredns/coredns) ☆`14,492`
 - DNS server that picks the fastest result [pymumu/smartdns](https://github.com/pymumu/smartdns) ☆`11,503`
-- Technitium DNS Server [TechnitiumSoftware/DnsServer](https://github.com/TechnitiumSoftware/DnsServer) ☆`10,550`
+- Authoritative and recursive DNS server [TechnitiumSoftware/DnsServer](https://github.com/TechnitiumSoftware/DnsServer) ☆`10,550`
 - DNS proxy and ad blocker for the local network [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ☆`7,299`
 - DNS resolver with ad blocking and local names [razvandimescu/numa](https://github.com/razvandimescu/numa) ☆`2,007`
-- Simple, native and efficient local ad blocker. Only Bash. [tanrax/maza-ad-blocking](https://github.com/tanrax/maza-ad-blocking) ☆`1,873`
+- Blocks ads on this machine with a hosts list [tanrax/maza-ad-blocking](https://github.com/tanrax/maza-ad-blocking) ☆`1,873`
 ## Documents
 
 
@@ -929,28 +929,27 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Digital Libraries**
 
 - Catalog and portal for open data [ckan/ckan](https://github.com/ckan/ckan) ☆`5,172`
-- (Official) The DSpace digital asset management system that powers [DSpace/DSpace](https://github.com/DSpace/DSpace) ☆`1,120`
+- Turnkey repository for institutional digital works [DSpace/DSpace](https://github.com/DSpace/DSpace) ☆`1,120`
 - Publishes digital collections for museums and archives [omeka/Omeka](https://github.com/omeka/Omeka) ☆`564`
-- Publishes digital collections, with linked data [omeka/omeka-s](https://github.com/omeka/omeka-s) ☆`538`
-- Cataloguing and data/media management application [collectiveaccess/providence](https://github.com/collectiveaccess/providence) ☆`391`
-- Fedora Repository [fcrepo/fcrepo](https://github.com/fcrepo/fcrepo) ☆`255`
-- Turn-key research data management platform. [inveniosoftware/invenio-app-rdm](https://github.com/inveniosoftware/invenio-app-rdm) ☆`195`
-- Institutional repository for libraries [samvera/hyrax](https://github.com/samvera/hyrax) ☆`201`
-- Drupal modules for browsing and managing digital repositories. [Islandora/islandora](https://github.com/Islandora/islandora) ☆`159`
-- EPrints 3.4 core and releases [eprints/eprints3.4](https://github.com/eprints/eprints3.4) ☆`48`
+- Publishes exhibits that share one pool of items [omeka/omeka-s](https://github.com/omeka/omeka-s) ☆`538`
+- Catalogs museum and archive collections and their media [collectiveaccess/providence](https://github.com/collectiveaccess/providence) ☆`391`
+- Stores and serves digital content [fcrepo/fcrepo](https://github.com/fcrepo/fcrepo) ☆`255`
+- Turn-key research data management platform [inveniosoftware/invenio-app-rdm](https://github.com/inveniosoftware/invenio-app-rdm) ☆`195`
+- Foundation for digital repository applications [samvera/hyrax](https://github.com/samvera/hyrax) ☆`201`
+- Drupal modules for browsing and managing digital repositories [Islandora/islandora](https://github.com/Islandora/islandora) ☆`159`
+- Open-access repository for research and teaching [eprints/eprints3.4](https://github.com/eprints/eprints3.4) ☆`48`
 
 <a id="documents--e-books"></a>
 **E-books**
 
 - Manages, converts, and catalogs ebooks [kovidgoyal/calibre](https://github.com/kovidgoyal/calibre) ☆`26,645`
 - Browser for ebooks in a Calibre library [janeczku/calibre-web](https://github.com/janeczku/calibre-web) ☆`18,664`
-- Calibre-Web with automated library tasks [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) ☆`6,730`
-- Multi-user library for ebooks [booklore-app/booklore](https://github.com/booklore-app/booklore) ☆`1,402`
-- Command line Kiwix tools: kiwix-serve, kiwix-manage, ... [kiwix/kiwix-tools](https://github.com/kiwix/kiwix-tools) ☆`1,023`
-- Self hosted read and to-read list book tracker [bayang/jelu](https://github.com/bayang/jelu) ☆`759`
-- Service to keep track of your personal library [Mozzo1000/booklogr](https://github.com/Mozzo1000/booklogr) ☆`642`
-- Retrieve missing Readarr books from Library Genesis. [TheWicklowWolf/BookBounty](https://github.com/TheWicklowWolf/BookBounty) ☆`297`
-- Free self-hosted mangas/comics/light novels media server [Atsumeru-xyz/Atsumeru](https://github.com/Atsumeru-xyz/Atsumeru) ☆`199`
+- Automates imports and conversion on Calibre-Web [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) ☆`6,730`
+- Reads, annotates, and shares an ebook library [booklore-app/booklore](https://github.com/booklore-app/booklore) ☆`1,402`
+- Serves, searches, and manages ZIM files [kiwix/kiwix-tools](https://github.com/kiwix/kiwix-tools) ☆`1,023`
+- Tracks books you have read and want to read [bayang/jelu](https://github.com/bayang/jelu) ☆`759`
+- Tracks the books in a personal library [Mozzo1000/booklogr](https://github.com/Mozzo1000/booklogr) ☆`642`
+- Finds missing Readarr books on Library Genesis [TheWicklowWolf/BookBounty](https://github.com/TheWicklowWolf/BookBounty) ☆`297`
 - Ebook library server with built-in reader, KOReader sync, OPDS feed [bndct-devops/tome](https://github.com/bndct-devops/tome) ☆`139`
 - OPDS catalog from a folder of books [dubyte/dir2opds](https://github.com/dubyte/dir2opds) ☆`134`
 - Ebook library with KOReader sync [Sudashiii/Sake](https://github.com/Sudashiii/Sake) ☆`115`
@@ -965,25 +964,26 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Library for ebooks, comics, and audiobooks [grimmory-tools/grimmory](https://github.com/grimmory-tools/grimmory) ☆`4,850`
 - Server for comics, manga, and books [stumpapp/stump](https://github.com/stumpapp/stump) ☆`2,821`
 - Comic library in the style of the arr apps [Casvt/Kapowarr](https://github.com/Casvt/Kapowarr) ☆`1,129`
-- Manga and webtoon library server [AngeloSha/uchiyomi](https://github.com/AngeloSha/uchiyomi) ☆`132`
-- The automated Comic Book downloader (cbr/cbz). [MylarComics/mylar3](https://github.com/MylarComics/mylar3) ☆`135`
+- Serves manga, comics, and light novels [Atsumeru-xyz/Atsumeru](https://github.com/Atsumeru-xyz/Atsumeru) ☆`199`
+- Serves manga and downloads new chapters [AngeloSha/uchiyomi](https://github.com/AngeloSha/uchiyomi) ☆`132`
+- Downloads comics you watch, from NZB and torrents [MylarComics/mylar3](https://github.com/MylarComics/mylar3) ☆`135`
 - Comic library that follows your folders [metalogico/issued](https://github.com/metalogico/issued) ☆`106`
 - Manga collection manager with automatic metadata [FabianRolfMatthiasNoll/MyMangaDB](https://github.com/FabianRolfMatthiasNoll/MyMangaDB) ☆`31`
 
 <a id="documents--library-systems"></a>
 **Library Systems**
 
-- Free software integrated library system (ILS) [Koha-Community/Koha](https://github.com/Koha-Community/Koha) ☆`601`
-- Evergreen ILS [evergreen-library-system/Evergreen](https://github.com/evergreen-library-system/Evergreen) ☆`157`
-- Integrated Library System flavour of Invenio by RERO+. [rero/rero-ils](https://github.com/rero/rero-ils) ☆`85`
+- Integrated library system [Koha-Community/Koha](https://github.com/Koha-Community/Koha) ☆`601`
+- Integrated library system [evergreen-library-system/Evergreen](https://github.com/evergreen-library-system/Evergreen) ☆`157`
+- Library system for acquisition, circulation, and cataloguing [rero/rero-ils](https://github.com/rero/rero-ils) ☆`85`
 
 <a id="documents--management"></a>
 **Management**
 
-- PDF tools that run in the browser [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ☆`98,350`
+- Edits, signs, redacts, and converts PDFs [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ☆`98,350`
 - Turns scans into a searchable document archive [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) ☆`49,055`
 - Collects signatures on PDF documents [docusealco/docuseal](https://github.com/docusealco/docuseal) ☆`19,284`
-- The Privacy First PDF Toolkit [alam00000/bentopdf](https://github.com/alam00000/bentopdf) ☆`16,637`
+- Edits and merges PDFs in the browser, with no server [alam00000/bentopdf](https://github.com/alam00000/bentopdf) ☆`16,637`
 - The Open Source DocuSign Alternative. [documenso/documenso](https://github.com/documenso/documenso) ☆`16,029`
 - Developer-friendly API for converting many document formats [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) ☆`13,744`
 - The free & Open Source DocuSign alternative [OpenSignLabs/OpenSign](https://github.com/OpenSignLabs/OpenSign) ☆`7,397`
@@ -2002,7 +2002,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Postgres database with auth, storage, and APIs [supabase/supabase](https://github.com/supabase/supabase) ☆`115,981`
 1. Exposes a local service through a relay [fatedier/frp](https://github.com/fatedier/frp) ☆`111,090`
 1. High-throughput and memory-efficient inference and serving engine [vllm-project/vllm](https://github.com/vllm-project/vllm) ☆`98,436`
-1. PDF tools that run in the browser [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ☆`98,350`
+1. Edits, signs, redacts, and converts PDFs [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ☆`98,350`
 1. A fancy self-hosted monitoring tool [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) ☆`95,327`
 1. Retrieval-augmented generation over your documents [infiniflow/ragflow](https://github.com/infiniflow/ragflow) ☆`95,286`
 1. Home automation that runs in your house [home-assistant/core](https://github.com/home-assistant/core) ☆`92,781`
@@ -2024,7 +2024,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Notes, captured quickly and kept on your server [usememos/memos](https://github.com/usememos/memos) ☆`64,939`
 1. Issue tracker for a software team [makeplane/plane](https://github.com/makeplane/plane) ☆`63,884`
 1. Design and prototype tool for product teams [penpot/penpot](https://github.com/penpot/penpot) ☆`63,273`
-1. A black hole for Internet advertisements [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ☆`62,602`
+1. DNS sinkhole that blocks ads for the whole network [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ☆`62,602`
 1. CRM you build and version with your stack [twentyhq/twenty](https://github.com/twentyhq/twenty) ☆`61,998`
 1. The Free Software Media System - Server Backend & API [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) ☆`60,258`
 1. Lightning-fast search engine API bringing AI-powered hybrid [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) ☆`60,159`
@@ -2076,7 +2076,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Metasearch that aggregates other search engines [searxng/searxng](https://github.com/searxng/searxng) ☆`40,296`
 1. Team chat for an organization [mattermost/mattermost](https://github.com/mattermost/mattermost) ☆`39,826`
 1. Build your personal knowledge base with Trilium Notes [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) ☆`39,361`
-1. Network-wide ads & trackers blocking DNS server [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ☆`39,135`
+1. DNS server that blocks ads and trackers network-wide [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ☆`39,135`
 1. Git hosting, CI, and development environments [harness/harness](https://github.com/harness/harness) ☆`39,049`
 1. Container UI for Docker, Swarm, Podman, and Kubernetes [portainer/portainer](https://github.com/portainer/portainer) ☆`38,977`
 1. Deploys applications, databases, and servers [Dokploy/dokploy](https://github.com/Dokploy/dokploy) ☆`38,948`
