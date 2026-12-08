@@ -2209,14 +2209,14 @@ categories:
           - url: https://github.com/dmunozv04/iSponsorBlockTV
             description: "Skips sponsors and ads on YouTube TV apps"
           - url: https://github.com/TheNickOfTime/handbrake-web
-            description: "Platform to use HandBrake on your headless devices"
+            description: "Coordinates HandBrake workers from a web page"
           - url: https://github.com/calzoneman/sync
           - url: https://github.com/Chocobozzz/PeerTube
             description: "Federated video hosting, streamed peer to peer"
           - url: https://github.com/MacWarrior/clipbucket-v5
             description: "Video sharing site you run, in the style of YouTube"
           - url: https://github.com/datarhei/restreamer
-            description: "Restreamer is a complete streaming server solution"
+            description: "Streams a camera or a live video out to other sites"
           - url: https://github.com/hauxir/rapidbay
             description: "Plays videos from torrents in the browser"
           - url: https://github.com/iv-org/invidious
@@ -2232,29 +2232,34 @@ categories:
           - url: https://github.com/owncast/owncast
             description: "Live video stream and chat for one broadcaster"
           - url: https://github.com/RblSb/SyncTube
-            description: "Watch a video together, with chat"
+            description: "Plays a video for a group, with chat"
           - url: https://github.com/tubearchivist/tubearchivist
             description: "Indexes a saved YouTube collection for search"
           - url: https://github.com/gwuhaolin/livego
           - url: https://github.com/biolend83/tubehaus
             description: "Video platform for a private library"
           - url: https://github.com/MorrowShore/Prism
+            description: "Sends one live stream out to several platforms"
   - name: Metrics
     subcategories:
       - name: Telemetry
         repos:
           - url: https://github.com/middlewarehq/middleware
+            description: "Measures the four DORA metrics for a software team"
           - url: https://github.com/amir20/dozzle
+            description: "Shows live Docker logs without storing them"
           - url: https://github.com/google/cadvisor
             description: "Collects resource usage of running containers"
           - url: https://github.com/grafana/grafana
             description: "Dashboards and alerts for metrics you already store"
           - url: https://github.com/grafana/loki
+            description: "Aggregates logs and indexes labels for each stream"
           - url: https://github.com/henrygd/beszel
             description: "Server monitoring with history and alerts"
           - url: https://github.com/influxdata/telegraf
             description: "Collects metrics and writes them to a database"
           - url: https://github.com/jaegertracing/jaeger
+            description: "Records distributed traces across services"
           - url: https://github.com/rustrak/rustrak
             description: "Error tracker that speaks the Sentry protocol"
           - url: https://github.com/netdata/netdata
@@ -2262,11 +2267,13 @@ categories:
           - url: https://github.com/openobserve/openobserve
             description: "Logs, metrics, and traces"
           - url: https://github.com/prometheus/prometheus
+            description: "Collects metrics on a schedule and alerts on rules"
           - url: https://github.com/SigNoz/signoz
             description: "Metrics, traces, and logs on OpenTelemetry"
           - url: https://github.com/VictoriaMetrics/VictoriaMetrics
             description: "Time-series database and monitoring"
           - url: https://github.com/apache/skywalking
+            description: "Traces requests across services and shows the topology"
       - name: Monitoring
         repos:
           - url: https://github.com/Higangssh/homebutler
@@ -2274,14 +2281,19 @@ categories:
           - url: https://github.com/healthchecks/healthchecks
             description: "Alerts when a cron job misses its ping"
           - url: https://github.com/Cacti/cacti
+            description: "Graphs network data stored in RRDtool"
           - url: https://github.com/Checkmk/checkmk
+            description: "Monitors servers, containers, and cloud apps"
           - url: https://github.com/Icinga/icinga2
             description: "Monitors hosts and services and alerts on outages"
           - url: https://github.com/librenms/librenms
+            description: "Discovers network devices over SNMP and graphs them"
           - url: https://github.com/NagiosEnterprises/nagioscore
+            description: "Monitors hosts and network services"
           - url: https://github.com/zabbix/zabbix
             description: "Monitors servers, networks, and applications"
           - url: https://github.com/louislam/uptime-kuma
+            description: "Checks uptime of sites and services, with a status page"
           - url: https://github.com/TwiN/gatus
             description: "Health checks with a status page"
           - url: https://github.com/openstatusHQ/openstatus
@@ -2303,17 +2315,20 @@ categories:
           - url: https://github.com/Cybrarist/Discount-Bandit
             description: "Price tracker for shops, with alerts"
           - url: https://github.com/actualbudget/actual
+            description: "Tracks personal finances locally, and can sync devices"
           - url: https://github.com/afaneca/myfin
             description: "Budget and a forecast of income and spending"
           - url: https://github.com/algirdasc/expensave
             description: "Personal and family expense tracking and budgeting application"
           - url: https://github.com/beancount/fava
+            description: "Web interface for Beancount double-entry books"
           - url: https://github.com/econumo/econumo
             description: "Econumo - A personal and family budgeting app with multi-currency"
           - url: https://github.com/eitchtee/WYGIWYH
           - url: https://github.com/ellite/wallos
             description: "Tracks the subscriptions you pay"
           - url: https://github.com/firefly-iii/firefly-iii
+            description: "Tracks income, spending, and budgets"
           - url: https://github.com/ghostfolio/ghostfolio
             description: "Tracks stocks, ETFs, and other holdings"
           - url: https://github.com/kantorge/yaffa
@@ -2332,6 +2347,7 @@ categories:
           - url: https://github.com/TheAxelander/OpenBudgeteer
             description: "Budgeting by the bucket method"
           - url: https://github.com/we-promise/sure
+            description: "Tracks cash flow, net worth, and spending"
           - url: https://github.com/wealthfolio/wealthfolio
             description: "Portfolio tracker for investments"
           - url: https://github.com/securo-finance/securo
