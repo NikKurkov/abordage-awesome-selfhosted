@@ -374,13 +374,15 @@ categories:
       - url: https://github.com/aaronpk/Meetable
         description: "Lists upcoming events and offers an iCal feed"
       - url: https://github.com/lowercasename/gathio
+        description: "Federated event pages with Fediverse RSVPs"
       - url: https://github.com/polaroi8d/cactoide
-        description: "Event page with RSVPs"
+        description: "Federated RSVP pages with no account and an iCal feed"
       - url: https://github.com/letsrevel/revel-backend
         description: "Event tickets and memberships for venues"
       - url: https://github.com/eventschedule/eventschedule
-        description: "Publishes events and sells tickets"
+        description: "Publishes a calendar, takes RSVPs, and sells tickets"
       - url: https://github.com/evroon/bracket
+        description: "Single elimination, round-robin, and Swiss tournaments"
   - name: Bookmarks
     repos:
       - url: https://github.com/AlexSciFier/neonlink
@@ -2549,17 +2551,27 @@ categories:
   - name: Pastebins
     repos:
       - url: https://github.com/DarrenOfficial/dpaste
+        description: "Pastebin that rejects snippets with blocked links"
       - url: https://github.com/interaapps/pastefy
+        description: "Pastebin with accounts, folders, and file previews"
       - url: https://github.com/jordan-dalby/ByteStash
+        description: "Stores code snippets and filters by language or text"
       - url: https://github.com/lukewhrit/spacebin
+        description: "Pastebin with browser-encrypted pastes and collections"
       - url: https://github.com/matze/wastebin
+        description: "Pastebin with highlighting and password-encrypted pastes"
       - url: https://github.com/MohamedElashri/snipo
+        description: "Single-user snippet manager with a master password"
       - url: https://github.com/not-three/main
+        description: "Encrypts pastes and files in the browser"
       - url: https://github.com/orhun/rustypaste
+        description: "File upload and pastebin with expiry and short URLs"
       - url: https://github.com/PrivateBin/PrivateBin
         description: "Pastebin where the server cannot read the text"
       - url: https://github.com/querwurzel/BinPastes
+        description: "Pastebin with search, expiry, and client-side encryption"
       - url: https://github.com/rhee876527/chiyogami
+        description: "Pastebin with accounts, expiry, and client-side encryption"
       - url: https://github.com/thomiceli/opengist
         description: "Pastebin powered by Git, alternative to Github Gist"
       - url: https://github.com/WardPearce/paaster
@@ -2567,48 +2579,59 @@ categories:
       - url: https://github.com/szabodanika/microbin
         description: "Pastebin and file drop"
       - url: https://github.com/Zhoros/SuperBin
-        description: "Pastebin with file sharing"
+        description: "Pastebin, file sharing, and a URL shortener"
   - name: Polls
     subcategories:
       - name: Surveys
         repos:
           - url: https://github.com/clearflask/clearflask
+            description: "Collects product feedback from users"
           - url: https://github.com/formbricks/formbricks
+            description: "Runs in-app, website, link, and email surveys"
           - url: https://github.com/fsinfuhh/Bitpoll
+            description: "Polls on dates, times, and general questions"
           - url: https://github.com/getfider/fider
+            description: "Collects feature requests and suggestions"
           - url: https://github.com/heyform/heyform
+            description: "Builds conversational forms, surveys, quizzes, and polls"
           - url: https://github.com/LimeSurvey/LimeSurvey
-            description: "LimeSurvey - A, survey platform"
+            description: "Surveys with skip logic, templates, and many languages"
           - url: https://github.com/OpnForm/OpnForm
+            description: "Form builder with logic, analytics, and embeds"
           - url: https://github.com/didi/xiaoju-survey
-            description: "Survey builder for forms"
+            description: "Questionnaires, exams, polls, and quizzes with analysis"
           - url: https://github.com/ClaperCo/Claper
+            description: "Polls, quizzes, Q&A, and captions on a slide deck"
   - name: Radio
     repos:
       - url: https://github.com/wavelog/wavelog
-        description: "Logbook for amateur radio contacts"
+        description: "Cloudlog fork that logs amateur radio contacts"
       - url: https://github.com/magicbug/cloudlog
-        description: "Web-based amateur radio logging application built with PHP and MySQL"
+        description: "Logs amateur radio contacts from a browser"
   - name: Recipes
     repos:
       - url: https://github.com/julianpoy/recipesage
         description: "Shared recipes, meal plans, and shopping lists"
       - url: https://github.com/alexbates/Tamari
-        description: "Fully-featured recipe manager web application built using Python"
+        description: "Recipes, meal plans, lists, and a built-in catalog"
       - url: https://github.com/cooklang/CookCLI
+        description: "Command-line Cooklang tools with a built-in recipe site"
       - url: https://github.com/jt196/vanilla-cookbook
+        description: "Parses recipe text, scales it, and converts units"
       - url: https://github.com/karlomikus/bar-assistant
-        description: "Catalog of bottles, recipes, and ingredients at home"
+        description: "Cocktail recipes, bottles, and ingredients at home"
       - url: https://github.com/kassner/whattocook
         description: "Suggests a recipe from ingredients you have"
       - url: https://github.com/managemeals/manage-meals-web
+        description: "Web frontend for the ManageMeals recipe API"
       - url: https://github.com/mealie-recipes/mealie
-        description: "Recipe manager and meal planner"
+        description: "Recipe manager, meal planner, and shopping list"
       - url: https://github.com/mikebgrep/fork.recipes
+        description: "Recipe site for ForkApi, with plans and shopping lists"
       - url: https://github.com/reaper47/recipya
-        description: "Recipe manager for a household"
+        description: "Household recipe manager; the Go repository will be archived"
       - url: https://github.com/MadeInPierre/cuicuit
-        description: "Recipes and a meal plan"
+        description: "Early app that imports recipes and builds a shopping list"
   - name: Remote Access
     repos:
       - url: https://github.com/m1k1o/neko
@@ -2617,6 +2640,7 @@ categories:
       - url: https://github.com/gethopp/hopp
         description: "Screen sharing for remote pair programming"
       - url: https://github.com/SunshineStream/Sunshine
+        description: "Hosts a game stream for Moonlight clients"
       - url: https://github.com/apache/guacamole-server
         description: "Server side of the Guacamole remote desktop gateway"
       - url: https://github.com/butlerx/wetty
@@ -2627,7 +2651,7 @@ categories:
         description: "Exposes a local service through a relay"
       - url: https://github.com/firezone/firezone
       - url: https://github.com/fosrl/pangolin
-        description: "WireGuard access to apps on your network"
+        description: "Role-based access to private apps over WireGuard"
       - url: https://github.com/gravitational/teleport
         description: "Access gateway for SSH, Kubernetes, and apps"
       - url: https://github.com/hectorm/cardea
@@ -2645,11 +2669,13 @@ categories:
       - url: https://github.com/warp-tech/warpgate
         description: "Bastion for SSH, HTTPS, databases, and remote desktops"
       - url: https://github.com/wg-easy/wg-easy
+        description: "WireGuard VPN with a web UI to manage clients"
       - url: https://github.com/Ylianst/MeshCentral
         description: "Complete web-based remote monitoring and management web site"
       - url: https://github.com/rustdesk/rustdesk
         description: "Remote desktop you can host yourself"
       - url: https://github.com/trailofbits/algo
+        description: "Ansible scripts for a personal WireGuard and IPsec VPN"
       - url: https://github.com/hwdsl2/setup-ipsec-vpn
         description: "Installer for an IPsec VPN server"
       - url: https://github.com/Azumi67/WG_Panel
