@@ -2707,14 +2707,14 @@ categories:
             description: "Search engine for text and vectors"
           - url: https://github.com/qdrant/qdrant
             description: "Vector database for search"
+          - url: https://github.com/yacy/yacy_search_server
+            description: "Peer-to-peer web search engine"
       - name: Metasearch
         repos:
           - url: https://github.com/neon-mmd/websurfx
             description: "Metasearch engine that respects privacy"
           - url: https://github.com/searxng/searxng
             description: "Metasearch that aggregates other search engines"
-          - url: https://github.com/yacy/yacy_search_server
-            description: "Peer-to-peer web search engine"
           - url: https://github.com/theotherp/nzbhydra2
             description: "Metasearch for Usenet indexers and torrent trackers"
   - name: Security
