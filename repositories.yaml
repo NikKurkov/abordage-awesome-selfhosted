@@ -1982,6 +1982,8 @@ categories:
           - url: https://github.com/benkaiser/stretto
           - url: https://github.com/blackcandy-org/blackcandy
             description: "Music streaming server for a personal collection"
+          - url: https://github.com/Arthi-chaud/Meelo
+            description: "Music server built for collectors"
           - url: https://github.com/clangen/musikcube
             description: "Terminal music player and streaming server"
           - url: https://github.com/dpipstudio/botwave
@@ -2127,8 +2129,6 @@ categories:
             description: "Tracks movies and series you watch"
       - name: Multimedia
         repos:
-          - url: https://github.com/Arthi-chaud/Meelo
-            description: "Music server built for collectors"
           - url: https://github.com/bhj/KaraokeEternal
             description: "Hosts a karaoke party and queues songs from phones"
           - url: https://github.com/bluenviron/mediamtx
@@ -2141,8 +2141,6 @@ categories:
             description: "UPnP media server for a home network"
           - url: https://github.com/jellyfin/jellyfin
             description: "Streams your media library to players and apps"
-          - url: https://github.com/MacWarrior/clipbucket-v5
-            description: "Video sharing site you run, in the style of YouTube"
           - url: https://github.com/MayaPosch/NymphCast
             description: "Streams audio and video across rooms"
           - url: https://github.com/mcgeezy/relaytv
@@ -2215,6 +2213,8 @@ categories:
           - url: https://github.com/calzoneman/sync
           - url: https://github.com/Chocobozzz/PeerTube
             description: "Federated video hosting, streamed peer to peer"
+          - url: https://github.com/MacWarrior/clipbucket-v5
+            description: "Video sharing site you run, in the style of YouTube"
           - url: https://github.com/datarhei/restreamer
             description: "Restreamer is a complete streaming server solution"
           - url: https://github.com/hauxir/rapidbay
