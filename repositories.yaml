@@ -2040,8 +2040,6 @@ categories:
             description: "Searches the arr apps for missing media"
           - url: https://github.com/Jackett/Jackett
             description: "Proxies tracker searches for Sonarr, Radarr, and others"
-          - url: https://github.com/kieraneglin/pinchflat
-            description: "Downloads YouTube channels and playlists on a schedule"
           - url: https://github.com/lardbit/nefarious
             description: "Downloads movies and TV, with an optional VPN"
           - url: https://github.com/Lidarr/Lidarr
@@ -2080,6 +2078,8 @@ categories:
             description: "Video downloader for YouTube and other sites (web UI for yt-dlp)"
           - url: https://github.com/DialmasterOrg/Youtarr
             description: "Downloads and organizes YouTube videos"
+          - url: https://github.com/kieraneglin/pinchflat
+            description: "Downloads YouTube channels and playlists on a schedule"
           - url: https://github.com/EgalitarianMonkey/hometube
             description: "Downloads videos into a Plex or Jellyfin library"
           - url: https://github.com/franklioxygen/MyTube
