@@ -1538,10 +1538,11 @@ categories:
           - url: https://github.com/andrii-kryvoviaz/slink
             description: "Image hosting and sharing platform with private links"
           - url: https://github.com/axeloz/filesharing
+            description: "Sends a file bundle with a preview link and a download link"
           - url: https://github.com/chibisafe/chibisafe
             description: "Uploads files and shares them by link, with folders and tags"
           - url: https://github.com/Depado/goploader
-            description: "Easy file sharing with server-side encryption, curl/httpie/wget"
+            description: "Shares files from a terminal client or the browser"
           - url: https://github.com/diced/zipline
             description: "Uploads images and files, and shortens URLs"
           - url: https://github.com/dutchcoders/transfer.sh
@@ -1549,7 +1550,7 @@ categories:
           - url: https://github.com/eikek/sharry
             description: "Shares a file by link, or lets others upload to you"
           - url: https://github.com/FlintSH/Flare
-            description: "File sharing with expiry"
+            description: "Hosts screenshots, pastes, and short links"
           - url: https://github.com/Forceu/gokapi
             description: "File sharing with expiry and encryption"
           - url: https://github.com/hariharjeevan/cheezypizza
@@ -1557,9 +1558,9 @@ categories:
           - url: https://github.com/HaschekSolutions/pictshare
             description: "Image host with resizing"
           - url: https://github.com/ihexxa/quickshare
-            description: "Quick and file sharing between different devices, built with Go"
+            description: "Shares files between different devices"
           - url: https://github.com/keven1024/015
-            description: "Temporary file sharing platform"
+            description: "Accepts a one-time upload of a file or a text"
           - url: https://github.com/nokonoko/uguu
             description: "Temporary file host, with no account required"
           - url: https://github.com/onionshare/onionshare
@@ -1580,8 +1581,9 @@ categories:
           - url: https://github.com/Tanq16/local-content-share
             description: "Shares files on the local network"
           - url: https://github.com/TobySuch/Shifter
+            description: "Uploads files and returns a link that expires"
           - url: https://github.com/TuroYT/snowshare
-            description: "Secure file and link sharing platform built with Next.js, Prisma"
+            description: "Shares files, links, and pastes, and the link can expire"
           - url: https://github.com/damian-krychowski/plikshare
             description: "File sharing on disk or S3"
   - name: Games
@@ -1592,21 +1594,21 @@ categories:
             description: "Game server management panel built in Rust"
           - url: https://github.com/easy-wi/developer
           - url: https://github.com/gameap/gameap
-            description: "Free and game server management panel"
+            description: "Deploys and manages game servers from one binary"
           - url: https://github.com/GameServerManagers/LinuxGSM
             description: "Installs and runs game servers from the shell"
           - url: https://github.com/macarooni-man/auto-mcs
           - url: https://github.com/pelican/panel
-            description: "Panel for running game servers"
+            description: "Game server panel in the Pterodactyl ecosystem, on Docker"
           - url: https://github.com/pterodactyl/panel
             description: "Panel for running game servers"
           - url: https://github.com/pufferpanel/pufferpanel
-            description: "Game server management panel, designed for both small"
+            description: "Manages many game servers and hands each user their own"
           - url: https://github.com/sbpp/sourcebans-pp
           - url: https://github.com/MCSManager/MCSManager
             description: "Panel for Minecraft and other game servers"
           - url: https://github.com/pyrohost/pyrodactyl
-            description: "Panel for game servers"
+            description: "Pterodactyl panel rebuilt for a smaller, faster interface"
           - url: https://github.com/anefzaoui/minecraft-server-manager
             description: "Control panel for Minecraft servers"
           - url: https://github.com/fpsacha/zomboid-control-panel
@@ -1616,9 +1618,13 @@ categories:
           - url: https://github.com/a1ex4/ownfoil
             description: "Nintendo Switch library manager and shop"
           - url: https://github.com/Accessory/minus_games
+            description: "Sends games from a home server and runs them on a client"
           - url: https://github.com/Chnapy/PKVault
+            description: "Stores Pokemon, edits saves, and keeps a Pokedex"
           - url: https://github.com/Drop-OSS/drop
+            description: "Distributes games without DRM from your server"
           - url: https://github.com/gameyfin/gameyfin
+            description: "Scans game folders and serves the library in the browser"
           - url: https://github.com/gaseous-project/gaseous-server
             description: "ROM library with a browser emulator"
           - url: https://github.com/JMBeresford/retrom
@@ -1626,6 +1632,7 @@ categories:
           - url: https://github.com/RiDDiX/RetroArr
             description: "Game library for PC and older consoles"
           - url: https://github.com/rommapp/romm
+            description: "Scans a ROM library and plays it in the browser"
           - url: https://github.com/sam1am/backlogia
             description: "Catalog of your game library"
           - url: https://github.com/Maikboarder/Playerr
@@ -1634,37 +1641,46 @@ categories:
         repos:
           - url: https://github.com/abrenaut/posio
           - url: https://github.com/Anuken/Mindustry
+            description: "Automation tower defense RTS"
           - url: https://github.com/ddnet/ddnet
+            description: "Teeworlds mod based on DDRace"
           - url: https://github.com/doublespeakgames/adarkroom
           - url: https://github.com/HasangerGames/suroi
             description: "2D battle royale game inspired by surviv.io"
           - url: https://github.com/lichess-org/lila
           - url: https://github.com/luanti-org/luanti
-            description: "Luanti (formerly Minetest) is an voxel game-creation platform"
+            description: "Voxel game engine for mods and new games, formerly Minetest"
           - url: https://github.com/multitheftauto/mtasa-blue
           - url: https://github.com/OpenTTD/OpenTTD
             description: "Simulation game based upon Transport Tycoon Deluxe"
           - url: https://github.com/piqueserver/piqueserver
+            description: "Ace of Spades 0.75 server, based on PySnip"
           - url: https://github.com/Ralex91/Razzia
+            description: "Multiplayer quiz you host yourself for a small event"
           - url: https://github.com/redeclipse/base
           - url: https://github.com/scribble-rs/scribble.rs
-            description: "Free and privacy respecting pictionary game - Play"
+            description: "Pictionary in the browser, with no account"
           - url: https://github.com/TeamHypersomnia/Hypersomnia
-            description: "Multiplayer top-down shooter made from scratch in C++"
+            description: "Multiplayer shooter for duels and clan matches"
           - url: https://github.com/wesnoth/wesnoth
+            description: "Turn-based high-fantasy strategy, solo or multiplayer"
           - url: https://github.com/ZeroK-RTS/Zero-K
+            description: "RTS with physical projectiles, on the Spring engine"
   - name: Genealogy
     repos:
       - url: https://github.com/fisharebest/webtrees
+        description: "Records a family tree in the browser, and imports GEDCOM"
       - url: https://github.com/genea-app/genea-app
         description: "Visually build and edit family trees online"
       - url: https://github.com/geneweb/geneweb
-        description: "Free (as in free speech) genealogy software with a web interface"
+        description: "Genealogy you run locally or on the web, with GEDCOM"
       - url: https://github.com/gramps-project/gramps-web-api
       - url: https://github.com/MGeurts/genealogy
         description: "Free and family tree PHP application to record family members"
       - url: https://github.com/gramps-project/gramps
+        description: "Genealogy program for hobby and professional use"
       - url: https://github.com/qiaoshouqing/familytree
+        description: "Draws a family tree and stores a record for each person"
   - name: Groupware
     repos:
       - url: https://github.com/Alinto/sogo
