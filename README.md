@@ -706,10 +706,10 @@ Free software you run on your own server instead of a hosted service. This aweso
 **XMPP Servers**
 
 - XMPP server for instant messaging [processone/ejabberd](https://github.com/processone/ejabberd) ☆`6,758`
-- XMPP server licensed under the Apache License [igniterealtime/Openfire](https://github.com/igniterealtime/Openfire) ☆`3,073`
+- Real-time collaboration server over XMPP [igniterealtime/Openfire](https://github.com/igniterealtime/Openfire) ☆`3,073`
 - XMPP server for instant messaging [esl/MongooseIM](https://github.com/esl/MongooseIM) ☆`1,761`
-- Image builder for Snikket server [snikket-im/snikket-server](https://github.com/snikket-im/snikket-server) ☆`484`
-- Highly optimized, extremely modular and very flexible XMPP/Jabber [tigase/tigase-server](https://github.com/tigase/tigase-server) ☆`357`
+- Docker images for the Snikket messaging service [snikket-im/snikket-server](https://github.com/snikket-im/snikket-server) ☆`484`
+- Modular XMPP server written in Java [tigase/tigase-server](https://github.com/tigase/tigase-server) ☆`357`
 ## Conferences
 
 - Event management for conferences and meetings [indico/indico](https://github.com/indico/indico) ☆`2,137`
@@ -722,57 +722,57 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="business--erp"></a>
 **ERP**
 
-- Odoo. Open Source Apps To Grow Your Business. [odoo/odoo](https://github.com/odoo/odoo) ☆`56,365`
-- Free and Open Source Enterprise Resource Planning (ERP) [frappe/erpnext](https://github.com/frappe/erpnext) ☆`41,968`
-- Free and Open Source ERP software [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) ☆`12,350`
+- Suite of business apps for CRM, warehouse, and HR [odoo/odoo](https://github.com/odoo/odoo) ☆`56,365`
+- Invoices, stock, and people in one system [frappe/erpnext](https://github.com/frappe/erpnext) ☆`41,968`
+- ERP on Laravel for accounting, stock, and HR [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) ☆`12,350`
 - Business platform for ERP, CRM, and HR [ever-co/gauzy](https://github.com/ever-co/gauzy) ☆`8,933`
-- Dolibarr ERP CRM is a software package to manage your company [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) ☆`7,941`
-- ERP for orders, inventory, and accounting [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) ☆`1,177`
+- ERP and CRM for invoices, orders, and stock [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) ☆`7,941`
+- ERP in Java for orders, products, and accounting [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) ☆`1,177`
 
 <a id="business--crm"></a>
 **CRM**
 
-- The open alternative to Salesforce, designed for AI. [twentyhq/twenty](https://github.com/twentyhq/twenty) ☆`61,998`
-- Personal CRM for relationships and notes [monicahq/monica](https://github.com/monicahq/monica) ☆`25,956`
-- Krayin CRM is Free & CRM Built with Laravel for Customer, Lead [krayin/laravel-crm](https://github.com/krayin/laravel-crm) ☆`24,294`
-- ERP and CRM for invoices and leads [idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm) ☆`8,987`
-- SuiteCRM - Open source CRM for the world [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) ☆`5,898`
-- EspoCRM – Open Source CRM Application [espocrm/espocrm](https://github.com/espocrm/espocrm) ☆`3,707`
-- Low-code platform [cortezaproject/corteza](https://github.com/cortezaproject/corteza) ☆`2,198`
-- CRM your AI agents can read and update: companies, people [relaticle/relaticle](https://github.com/relaticle/relaticle) ☆`1,960`
-- CRM for sales and customer accounts [oroinc/crm-application](https://github.com/oroinc/crm-application) ☆`1,016`
+- CRM you build and version with your stack [twentyhq/twenty](https://github.com/twentyhq/twenty) ☆`61,998`
+- Personal CRM for people and the things you own [monicahq/monica](https://github.com/monicahq/monica) ☆`25,956`
+- CRM on Laravel for a full customer lifecycle [krayin/laravel-crm](https://github.com/krayin/laravel-crm) ☆`24,294`
+- ERP and CRM for invoices, quotes, and accounting [idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm) ☆`8,987`
+- Enterprise CRM that you host yourself [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) ☆`5,898`
+- CRM for leads, contacts, and sales [espocrm/espocrm](https://github.com/espocrm/espocrm) ☆`3,707`
+- Low-code platform for CRM and workflows [cortezaproject/corteza](https://github.com/cortezaproject/corteza) ☆`2,198`
+- CRM that AI agents can read and update [relaticle/relaticle](https://github.com/relaticle/relaticle) ☆`1,960`
+- OroCRM edition without the shop modules [oroinc/crm-application](https://github.com/oroinc/crm-application) ☆`1,016`
 - CRM with tasks, email, and analytics [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) ☆`659`
-- GroupOffice groupware and CRM [Intermesh/groupoffice](https://github.com/Intermesh/groupoffice) ☆`290`
+- Groupware and CRM for an organization [Intermesh/groupoffice](https://github.com/Intermesh/groupoffice) ☆`290`
 - CRM with custom modules and fields [iceburgcrm/iceburgcrm](https://github.com/iceburgcrm/iceburgcrm) ☆`228`
 ## Dashboards
 
-- A self-hosted dashboard that puts all your feeds in one place [glanceapp/glance](https://github.com/glanceapp/glance) ☆`38,534`
+- Dashboard that gathers your feeds in one place [glanceapp/glance](https://github.com/glanceapp/glance) ☆`38,534`
 - Dashboard of apps, configured in YAML [gethomepage/homepage](https://github.com/gethomepage/homepage) ☆`33,986`
-- Personal dashboard built for you [lissy93/dashy](https://github.com/lissy93/dashy) ☆`27,176`
-- A very simple static homepage for your server. [homer-dashboard/homer](https://github.com/homer-dashboard/homer) ☆`11,784`
-- An Application dashboard and launcher [linuxserver/Heimdall](https://github.com/linuxserver/Heimdall) ☆`9,436`
+- Homepage dashboard for a homelab [lissy93/dashy](https://github.com/lissy93/dashy) ☆`27,176`
+- Static homepage for your server [homer-dashboard/homer](https://github.com/homer-dashboard/homer) ☆`11,784`
+- Dashboard and launcher for your web apps [linuxserver/Heimdall](https://github.com/linuxserver/Heimdall) ☆`9,436`
 - Start page for your services [pawelmalak/flame](https://github.com/pawelmalak/flame) ☆`6,694`
 - Dashboard of your apps, arranged by drag and drop [homarr-labs/homarr](https://github.com/homarr-labs/homarr) ☆`5,513`
 - Page of links, like a self-run Linktree [LinkStackOrg/LinkStack](https://github.com/LinkStackOrg/LinkStack) ☆`3,977`
-- A lightweight DIY Linktree alternative. [sethcottle/littlelink](https://github.com/sethcottle/littlelink) ☆`3,150`
-- Minimalistic flexible homepage [hywax/mafl](https://github.com/hywax/mafl) ☆`762`
-- A nice Docker homepage [notclickable-jordan/starbase-80](https://github.com/notclickable-jordan/starbase-80) ☆`566`
+- Link page with ready-made branded buttons [sethcottle/littlelink](https://github.com/sethcottle/littlelink) ☆`3,150`
+- Homepage you arrange for your services [hywax/mafl](https://github.com/hywax/mafl) ☆`762`
+- Homepage for services, not tied to Docker [notclickable-jordan/starbase-80](https://github.com/notclickable-jordan/starbase-80) ☆`566`
 - Start page and bookmark dashboard [soulteary/flare](https://github.com/soulteary/flare) ☆`178`
 - Start page that lists links and small custom pages [kodehat/portkey](https://github.com/kodehat/portkey) ☆`185`
-- Digital Signage Software - Device and Content Management [garlic-signage/garlic-hub](https://github.com/garlic-signage/garlic-hub) ☆`151`
-- Open-source customizable homelab dashboard [Turbootzz/Nimbus](https://github.com/Turbootzz/Nimbus) ☆`138`
-- A plug-and-play dashboard for all your self-hosted services [Coyenn/iso](https://github.com/Coyenn/iso) ☆`161`
-- Hubleys Brave New Dashboard [knrdl/hubleys-dashboard](https://github.com/knrdl/hubleys-dashboard) ☆`123`
-- Landing page for services and dashboards [adinhodovic/compass](https://github.com/adinhodovic/compass) ☆`107`
+- Manages signage screens, content, and playlists [garlic-signage/garlic-hub](https://github.com/garlic-signage/garlic-hub) ☆`151`
+- Homelab dashboard with live health checks [Turbootzz/Nimbus](https://github.com/Turbootzz/Nimbus) ☆`138`
+- Dashboard for your services, from one config file [Coyenn/iso](https://github.com/Coyenn/iso) ☆`161`
+- Dashboard of links, one page per user [knrdl/hubleys-dashboard](https://github.com/knrdl/hubleys-dashboard) ☆`123`
+- Landing page that discovers services on its own [adinhodovic/compass](https://github.com/adinhodovic/compass) ☆`107`
 ## Databases
 
 - Database diagram editor and SQL generator [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) ☆`40,494`
-- Database diagram editor in the browser [chartdb/chartdb](https://github.com/chartdb/chartdb) ☆`23,211`
-- AI Spreadsheet for Business [teableio/teable](https://github.com/teableio/teable) ☆`22,069`
-- Financial transactions database designed for mission [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) ☆`17,654`
+- Visualizes a database schema from one query [chartdb/chartdb](https://github.com/chartdb/chartdb) ☆`23,211`
+- Team database of tables, views, and an API [teableio/teable](https://github.com/teableio/teable) ☆`22,069`
+- Database for financial transactions [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) ☆`17,654`
 - Spreadsheet database for a team [apitable/apitable](https://github.com/apitable/apitable) ☆`15,688`
 - Reviews and controls changes to your databases [bytebase/bytebase](https://github.com/bytebase/bytebase) ☆`14,776`
-- An open source multi-tool for exploring and publishing data [simonw/datasette](https://github.com/simonw/datasette) ☆`11,855`
+- Publishes a dataset as a site and an API [simonw/datasette](https://github.com/simonw/datasette) ☆`11,855`
 - Database management in a single PHP file [vrana/adminer](https://github.com/vrana/adminer) ☆`7,983`
 - Database you build in the browser, without code [baserow/baserow](https://github.com/baserow/baserow) ☆`6,454`
 - Database studio in the browser [outerbase/studio](https://github.com/outerbase/studio) ☆`6,016`
@@ -2025,13 +2025,13 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Issue tracker for a software team [makeplane/plane](https://github.com/makeplane/plane) ☆`63,884`
 1. Design and prototype tool for product teams [penpot/penpot](https://github.com/penpot/penpot) ☆`63,273`
 1. A black hole for Internet advertisements [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ☆`62,602`
-1. The open alternative to Salesforce, designed for AI. [twentyhq/twenty](https://github.com/twentyhq/twenty) ☆`61,998`
+1. CRM you build and version with your stack [twentyhq/twenty](https://github.com/twentyhq/twenty) ☆`61,998`
 1. Lightning-fast search engine API bringing AI-powered hybrid [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) ☆`60,159`
 1. The Free Software Media System - Server Backend & API [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) ☆`60,107`
 1. Git hosting on your own server [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,533`
 1. Backend for auth, databases, and storage [appwrite/appwrite](https://github.com/appwrite/appwrite) ☆`58,937`
 1. Notes app that syncs across your devices [laurent22/joplin](https://github.com/laurent22/joplin) ☆`57,483`
-1. Odoo. Open Source Apps To Grow Your Business. [odoo/odoo](https://github.com/odoo/odoo) ☆`56,365`
+1. Suite of business apps for CRM, warehouse, and HR [odoo/odoo](https://github.com/odoo/odoo) ☆`56,365`
 1. Publishing platform for memberships and subscriptions [TryGhost/Ghost](https://github.com/TryGhost/Ghost) ☆`55,997`
 1. API gateway for LLM providers [QuantumNous/new-api](https://github.com/QuantumNous/new-api) ☆`53,063`
 1. Panel for Xray proxy inbounds [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) ☆`51,320`
@@ -2062,7 +2062,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. The Internet Computer! Free, Open-Source, and Self-Hostable. [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,330`
 1. Schedules social posts and shows analytics [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,284`
 1. QBittorrent BitTorrent client [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,248`
-1. Free and Open Source Enterprise Resource Planning (ERP) [frappe/erpnext](https://github.com/frappe/erpnext) ☆`41,968`
+1. Invoices, stock, and people in one system [frappe/erpnext](https://github.com/frappe/erpnext) ☆`41,968`
 1. Collection of handy online tools for developers, with great UX. [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ☆`41,456`
 1. Collects analytics, errors, and session replays [PostHog/posthog](https://github.com/PostHog/posthog) ☆`41,428`
 1. Builds internal tools and admin panels [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) ☆`41,374`
@@ -2081,7 +2081,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Container UI for Docker, Swarm, Podman, and Kubernetes [portainer/portainer](https://github.com/portainer/portainer) ☆`38,977`
 1. Deploys applications, databases, and servers [Dokploy/dokploy](https://github.com/Dokploy/dokploy) ☆`38,948`
 1. Knowledge base and chat UI for local models [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) ☆`38,718`
-1. A self-hosted dashboard that puts all your feeds in one place [glanceapp/glance](https://github.com/glanceapp/glance) ☆`38,534`
+1. Dashboard that gathers your feeds in one place [glanceapp/glance](https://github.com/glanceapp/glance) ☆`38,534`
 1. Answers from the web on your hardware and cites sources [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) ☆`38,446`
 1. Answers from your documents and the web, and runs agents [khoj-ai/khoj](https://github.com/khoj-ai/khoj) ☆`38,381`
 1. Traces and evaluates LLM applications [langfuse/langfuse](https://github.com/langfuse/langfuse) ☆`38,339`
