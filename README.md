@@ -887,6 +887,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Inbox for GitHub notifications, with an archived state [octobox/octobox](https://github.com/octobox/octobox) ☆`4,495`
 - Code and document review [reviewboard/reviewboard](https://github.com/reviewboard/reviewboard) ☆`1,739`
 - Code review for Git, with inline comments [GerritCodeReview/gerrit](https://github.com/GerritCodeReview/gerrit) ☆`1,246`
+- Applies rules to Git pushes over HTTP and SSH [finos/git-proxy](https://github.com/finos/git-proxy) ☆`274`
 - Manages Git, Mercurial, and Subversion repositories [scm-manager/scm-manager](https://github.com/scm-manager/scm-manager) ☆`191`
 - Minimal Git server run from one configuration file [mcarbonne/minimal-git-server](https://github.com/mcarbonne/minimal-git-server) ☆`51`
 
@@ -1397,6 +1398,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Finds TV episodes and files them with metadata [pymedusa/Medusa](https://github.com/pymedusa/Medusa) ☆`2,006`
 - Downloads movies and TV, with an optional VPN [lardbit/nefarious](https://github.com/lardbit/nefarious) ☆`1,320`
 - Translates subtitle files to a chosen language [lingarr-translate/lingarr](https://github.com/lingarr-translate/lingarr) ☆`924`
+- Requests audiobooks for a media server [markbeep/AudioBookRequest](https://github.com/markbeep/AudioBookRequest) ☆`733`
 - Downloads Plex media from another server to yours [Reaparr/Reaparr](https://github.com/Reaparr/Reaparr) ☆`703`
 - Removes media that nobody has watched [rfsbraz/deleterr](https://github.com/rfsbraz/deleterr) ☆`338`
 - Searches the arr apps for missing media [av1155/houndarr](https://github.com/av1155/houndarr) ☆`316`
@@ -1944,44 +1946,42 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Forward Proxies**
 
 - Panel for Xray proxy inbounds [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) ☆`51,403`
-- Interactive HTTP and HTTPS proxy [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) ☆`47,391`
-- GO Simple Tunnel - a simple tunnel written in golang [ginuerzh/gost](https://github.com/ginuerzh/gost) ☆`18,293`
-- Forward proxy for HTTP, HTTPS, and SOCKS [snail007/goproxy](https://github.com/snail007/goproxy) ☆`17,157`
-- Proxy server to bypass Cloudflare protection [FlareSolverr/FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) ☆`16,433`
-- Outline Server, developed by Jigsaw [OutlineFoundation/outline-server](https://github.com/OutlineFoundation/outline-server) ☆`6,263`
-- Tinyproxy - a light-weight HTTP/HTTPS proxy daemon for POSIX [tinyproxy/tinyproxy](https://github.com/tinyproxy/tinyproxy) ☆`6,093`
-- HTTP(S)/WS(S)/TCP Tunnels to localhost using only SSH. [antoniomika/sish](https://github.com/antoniomika/sish) ☆`4,827`
-- Proxy and load balancer, now in maintenance [bytedance/g3](https://github.com/bytedance/g3) ☆`896`
-- Deploy custom push protections and policies on top of Git [finos/git-proxy](https://github.com/finos/git-proxy) ☆`274`
+- Interactive proxy that intercepts HTTP and WebSockets [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) ☆`47,391`
+- Security tunnel for HTTP and SOCKS, now in maintenance [ginuerzh/gost](https://github.com/ginuerzh/gost) ☆`18,293`
+- HTTP, HTTPS, and SOCKS proxy, forward or reverse [snail007/goproxy](https://github.com/snail007/goproxy) ☆`17,157`
+- Proxy that solves Cloudflare and DDoS-GUARD checks [FlareSolverr/FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) ☆`16,433`
+- Shadowsocks proxy with an API for access keys [OutlineFoundation/outline-server](https://github.com/OutlineFoundation/outline-server) ☆`6,263`
+- Small HTTP and HTTPS proxy [tinyproxy/tinyproxy](https://github.com/tinyproxy/tinyproxy) ☆`6,093`
+- SSH tunnels for HTTP, WebSocket, and TCP [antoniomika/sish](https://github.com/antoniomika/sish) ☆`4,827`
+- Generic proxy, now in maintenance [bytedance/g3](https://github.com/bytedance/g3) ☆`896`
 - SOCKS5 proxy server [nskondratev/socks5-proxy-server](https://github.com/nskondratev/socks5-proxy-server) ☆`143`
-- Web proxy through your own server [halitsever/girici-web-proxy](https://github.com/halitsever/girici-web-proxy) ☆`126`
+- Web proxy, a Node.js alternative to php-proxy [halitsever/girici-web-proxy](https://github.com/halitsever/girici-web-proxy) ☆`126`
 ## Wikis
 
-- Wiki.js | Next Generation Open Source Wiki [requarks/wiki](https://github.com/requarks/wiki) ☆`29,451`
+- Wiki for a small project or many editors [requarks/wiki](https://github.com/requarks/wiki) ☆`29,451`
 - Wiki and documentation for a team [docmost/docmost](https://github.com/docmost/docmost) ☆`22,595`
 - Wiki that runs as a single HTML file [TiddlyWiki/TiddlyWiki5](https://github.com/TiddlyWiki/TiddlyWiki5) ☆`8,720`
 - Wiki engine for collaborative sites [wikimedia/mediawiki](https://github.com/wikimedia/mediawiki) ☆`5,254`
-- The DokuWiki Open Source Wiki Engine [dokuwiki/dokuwiki](https://github.com/dokuwiki/dokuwiki) ☆`4,758`
-- Markdown powered Knowledgebase Wiki for Node.js [ryanlelek/Raneto](https://github.com/ryanlelek/Raneto) ☆`2,906`
+- Wiki engine [dokuwiki/dokuwiki](https://github.com/dokuwiki/dokuwiki) ☆`4,758`
+- Markdown knowledge base stored as files [ryanlelek/Raneto](https://github.com/ryanlelek/Raneto) ☆`2,906`
 - Knowledge base for internal and customer docs [documize/community](https://github.com/documize/community) ☆`2,421`
-- A wiki using HAppS, pandoc, and git [jgm/gitit](https://github.com/jgm/gitit) ☆`2,282`
-- Main repository of the zim desktop wiki project [zim-desktop-wiki/zim-desktop-wiki](https://github.com/zim-desktop-wiki/zim-desktop-wiki) ☆`2,207`
+- Wiki that stores pages in Git, Darcs, or Mercurial [jgm/gitit](https://github.com/jgm/gitit) ☆`2,282`
+- Desktop wiki stored as plain text files [zim-desktop-wiki/zim-desktop-wiki](https://github.com/zim-desktop-wiki/zim-desktop-wiki) ☆`2,207`
 - Wiki application for Django sites [django-wiki/django-wiki](https://github.com/django-wiki/django-wiki) ☆`1,945`
-- A minimalistic wiki powered by python, markdown and git. [redimp/otterwiki](https://github.com/redimp/otterwiki) ☆`1,595`
-- The XWiki platform [xwiki/xwiki-platform](https://github.com/xwiki/xwiki-platform) ☆`1,344`
-- Flat-file wiki [perber/leafwiki](https://github.com/perber/leafwiki) ☆`1,275`
+- Wiki in Markdown, with history kept in Git [redimp/otterwiki](https://github.com/redimp/otterwiki) ☆`1,595`
+- Wiki platform you build applications on [xwiki/xwiki-platform](https://github.com/xwiki/xwiki-platform) ☆`1,344`
+- Wiki in one Go binary, with Markdown on disk [perber/leafwiki](https://github.com/perber/leafwiki) ☆`1,275`
 - Flat-file wiki in a single Go binary [leomoon-studios/wiki-go](https://github.com/leomoon-studios/wiki-go) ☆`634`
-- Just a databaseless markdown flat-file wiki [Zavy86/WikiDocs](https://github.com/Zavy86/WikiDocs) ☆`535`
-- Text::Amuse-based publishing platform [melmothx/amusewiki](https://github.com/melmothx/amusewiki) ☆`221`
-- Team wiki in Markdown [zcag/tela](https://github.com/zcag/tela) ☆`108`
-- ⧉ light-weight experimental wiki [vincent-peugnet/wcms](https://github.com/vincent-peugnet/wcms) ☆`59`
-- WackoWiki is a light and handy Wiki-engine. [WackoWiki/wackowiki](https://github.com/WackoWiki/wackowiki) ☆`55`
+- Markdown wiki with no database [Zavy86/WikiDocs](https://github.com/Zavy86/WikiDocs) ☆`535`
+- Publishes sites from Amuse markup stored in Git [melmothx/amusewiki](https://github.com/melmothx/amusewiki) ☆`221`
+- Team wiki in Markdown that agents can read and write [zcag/tela](https://github.com/zcag/tela) ☆`108`
+- Mix of a wiki, notes, and a small website [vincent-peugnet/wcms](https://github.com/vincent-peugnet/wcms) ☆`59`
+- Light multilingual wiki with page rights [WackoWiki/wackowiki](https://github.com/WackoWiki/wackowiki) ☆`55`
 ## Wishlists
 
-- Requests audiobooks for a media server [markbeep/AudioBookRequest](https://github.com/markbeep/AudioBookRequest) ☆`733`
-- Wishlists you share with friends and family [cmintey/wishlist](https://github.com/cmintey/wishlist) ☆`718`
+- Shared wishlists where friends claim a gift [cmintey/wishlist](https://github.com/cmintey/wishlist) ☆`718`
 - Christmas lists for families [Wingysam/Christmas-Community](https://github.com/Wingysam/Christmas-Community) ☆`425`
-- Shared wishlists that hide claimed gifts [wishthis/wishthis](https://github.com/wishthis/wishthis) ☆`310`
+- Creates and shares wishlists for any occasion [wishthis/wishthis](https://github.com/wishthis/wishthis) ☆`310`
 - Shared wishlists that hide claimed gifts [aunefyren/poenskelisten](https://github.com/aunefyren/poenskelisten) ☆`219`
 
 
@@ -2051,7 +2051,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Aggregates many sources and serves them as RSS [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) ☆`47,590`
 1. Knowledge workspace for notes and documents [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) ☆`47,587`
 1. File server with resumable uploads and WebDAV [9001/copyparty](https://github.com/9001/copyparty) ☆`47,579`
-1. Interactive HTTP and HTTPS proxy [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) ☆`47,391`
+1. Interactive proxy that intercepts HTTP and WebSockets [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) ☆`47,391`
 1. Team chat with voice calls and federation [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ☆`46,636`
 1. Implementation of the Tailscale control server [juanfont/headscale](https://github.com/juanfont/headscale) ☆`46,610`
 1. Resumes, cover letters, and job applications [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ☆`46,451`
@@ -2100,15 +2100,15 @@ Free software you run on your own server instead of a hosted service. This aweso
 > Updated in the last two months, and still under the star threshold. Newest first.
 
 1. Production schedule for a manufacturing team [Kymr10n/orkyo-community](https://github.com/Kymr10n/orkyo-community) ☆`5`
-1. Django backend for Helium - Student Planner [inertlabs/platform](https://github.com/inertlabs/platform) ☆`12`
-1. Your open source wine cellar inventory manager [CellarBoss/cellarboss](https://github.com/CellarBoss/cellarboss) ☆`9`
-1. API for Onloc. Manages all of your precious location data. [onloc-app/onloc-api](https://github.com/onloc-app/onloc-api) ☆`11`
+1. API and workers for the Helium student planner [inertlabs/platform](https://github.com/inertlabs/platform) ☆`12`
+1. Tracks wines, bottles, and where they are stored [CellarBoss/cellarboss](https://github.com/CellarBoss/cellarboss) ☆`9`
+1. Stores and returns the locations of your devices [onloc-app/onloc-api](https://github.com/onloc-app/onloc-api) ☆`11`
 1. Light home automation application [javalikescript/lha](https://github.com/javalikescript/lha) ☆`13`
-1. File transfer solution with end-to-end encryption. [sE2EEnd/sE2EEnd](https://github.com/sE2EEnd/sE2EEnd) ☆`12`
+1. Shares files the server cannot read [sE2EEnd/sE2EEnd](https://github.com/sE2EEnd/sE2EEnd) ☆`12`
 1. Publishes lists of items for a person or a team [jeffrpowell/listaway](https://github.com/jeffrpowell/listaway) ☆`11`
-1. The simplest way to test your APIs and webhooks [jesusnoseq/request-inbox](https://github.com/jesusnoseq/request-inbox) ☆`6`
-1. Open-source, local-first data catalog that runs from static files [datannur/datannur](https://github.com/datannur/datannur) ☆`4`
-1. Amgix (a-MAG-ix) is a modular distributed hybrid search system [amgix/amgix-server](https://github.com/amgix/amgix-server) ☆`12`
+1. Collects HTTP requests so you can inspect them [jesusnoseq/request-inbox](https://github.com/jesusnoseq/request-inbox) ☆`6`
+1. Data catalog that runs from static files [datannur/datannur](https://github.com/datannur/datannur) ☆`4`
+1. Ingests data and serves hybrid search over one API [amgix/amgix-server](https://github.com/amgix/amgix-server) ☆`12`
 
 
 
