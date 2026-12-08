@@ -936,6 +936,8 @@ categories:
             description: "ERP and CRM for invoices, orders, and stock"
           - url: https://github.com/apache/ofbiz-framework
             description: "ERP in Java for orders, products, and accounting"
+          - url: https://github.com/ledgersmb/LedgerSMB
+            description: "Double-entry accounting and ERP for a small business"
           - url: https://github.com/frappe/erpnext
             description: "Invoices, stock, and people in one system"
           - url: https://github.com/odoo/odoo
@@ -2338,8 +2340,6 @@ categories:
             description: "Tracks bank history, balances, and spending tags"
           - url: https://github.com/mayswind/ezbookkeeping
             description: "Personal finance log"
-          - url: https://github.com/mybucks-online/app
-            description: "Browser crypto wallet from a passphrase and PIN"
           - url: https://github.com/nymanjens/facto
             description: "Tracks family transactions and internal debts"
           - url: https://github.com/Receipt-Wrangler/receipt-wrangler
@@ -2384,8 +2384,6 @@ categories:
             description: "Stores vouchers and coupons"
           - url: https://github.com/SolidInvoice/SolidInvoice
             description: "Quotes, invoices, and recurring billing"
-          - url: https://github.com/ledgersmb/LedgerSMB
-            description: "Double-entry accounting and ERP for a small business"
           - url: https://github.com/midday-ai/midday
             description: "Invoices, time tracking, and files"
           - url: https://github.com/vas3k/TaxHacker
@@ -2408,6 +2406,8 @@ categories:
             description: "Cryptocurrency payment processor"
           - url: https://github.com/SatSale/SatSale
             description: "Bitcoin payment processor"
+          - url: https://github.com/mybucks-online/app
+            description: "Browser crypto wallet from a passphrase and PIN"
   - name: Network
     repos:
       - url: https://github.com/lancachenet/monolithic
@@ -2428,8 +2428,6 @@ categories:
         description: "Discovers network devices and alerts on changes"
       - url: https://github.com/openspeedtest/Speed-Test
         description: "HTML5 speed test you host yourself"
-      - url: https://github.com/re-Director/re-director
-        description: "Redirects domains and shortens URLs"
       - url: https://github.com/seriousm4x/UpSnap
         description: "Wakes and shuts down LAN machines from a web page"
       - url: https://github.com/aceberg/WatchYourLAN
@@ -2801,6 +2799,8 @@ categories:
       - url: https://github.com/thedevs-network/kutt
       - url: https://github.com/YOURLS/YOURLS
         description: "URL shortener in PHP"
+      - url: https://github.com/re-Director/re-director
+        description: "Redirects domains and shortens URLs"
       - url: https://github.com/flyfish-dev/shortlink
         description: "Short links and QR codes"
   - name: Utilities
