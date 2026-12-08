@@ -789,10 +789,13 @@ categories:
           - url: https://github.com/flarum/flarum
             description: "Forum software for a website community"
           - url: https://github.com/loomio/loomio
+            description: "Groups discuss a proposal and vote on it"
           - url: https://github.com/mybb/mybb
+            description: "Forum software written in PHP"
           - url: https://github.com/NodeBB/NodeBB
             description: "Forum on Node.js with real-time discussions"
           - url: https://github.com/NuSkooler/enigma-bbs
+            description: "BBS software you run on Node.js"
           - url: https://github.com/phpbb/phpbb
             description: "Bulletin board for a web community"
           - url: https://github.com/rafalp/Misago
@@ -800,48 +803,63 @@ categories:
           - url: https://github.com/SimpleMachines/SMF
             description: "Forum software for a web community"
           - url: https://github.com/flaskbb/flaskbb
+            description: "Forum in Python, built with Flask"
       - name: Networks
         repos:
           - url: https://github.com/gitroomhq/postiz-app
+            description: "Schedules social posts and shows analytics"
           - url: https://github.com/Socioboard-developers/Socioboard-5.0
           - url: https://github.com/buddypress/BuddyPress
             description: "Social features for a WordPress site"
           - url: https://github.com/carlnewton/habitat
-            description: "Free and social platform for local communities"
+            description: "Social platform for a local community"
           - url: https://github.com/diaspora/diaspora
+            description: "Distributed social network built for privacy"
           - url: https://github.com/Elgg/Elgg
+            description: "Framework for building social websites"
           - url: https://github.com/friendica/friendica
+            description: "Social network that reaches the fediverse"
           - url: https://github.com/humhub/humhub
             description: "Social network for a company or community"
           - url: https://github.com/importantimport/hatsu
             description: "ActivityPub bridge for a static site"
           - url: https://github.com/jaywink/socialhome
           - url: https://github.com/LemmyNet/lemmy
+            description: "Federated forum for links and discussions"
           - url: https://github.com/mastodon/mastodon
+            description: "Federated microblog for text, photos, and video"
           - url: https://github.com/misskey-dev/misskey
             description: "Federated social network"
           - url: https://github.com/movim/movim
+            description: "Blogging and chat on top of XMPP"
           - url: https://github.com/opensource-socialnetwork/opensource-socialnetwork
-            description: "Social Network (OSSN) is a social"
+            description: "Social network you host yourself"
           - url: https://github.com/pixelfed/pixelfed
+            description: "Federated network for sharing photos"
       - name: Comments
         repos:
           - url: https://github.com/ArtalkJS/Artalk
             description: "Comment system for a blog or website"
           - url: https://github.com/coralproject/talk
+            description: "Comment platform with moderation tools"
           - url: https://github.com/isso-comments/isso
+            description: "Comment server meant to replace Disqus"
           - url: https://github.com/umputun/remark42
+            description: "Embeds comments in a blog or article"
           - url: https://github.com/walinejs/waline
+            description: "Comment system with its own backend"
           - url: https://github.com/twikoojs/twikoo
-            description: "Comment system with a lean backend"
+            description: "Comment system you embed in a site"
           - url: https://github.com/devrsi0n/chirpy
-            description: "Comment system for static sites"
+            description: "Comment system built to skip tracking"
       - name: Questions
         repos:
           - url: https://github.com/apache/answer
             description: "Question-and-answer site for a team or community"
           - url: https://github.com/codidact/qpixel
+            description: "Question site that hosts many communities"
           - url: https://github.com/Erudika/scoold
+            description: "Team question site inspired by Stack Overflow"
       - name: Video Calls
         repos:
           - url: https://github.com/mumble-voip/mumble
@@ -849,29 +867,35 @@ categories:
           - url: https://github.com/bigbluebutton/bigbluebutton
             description: "Virtual classroom for live teaching"
           - url: https://github.com/jech/galene
+            description: "Videoconference server that is easy to run"
           - url: https://github.com/jitsi/jitsi-meet
             description: "Video meetings in the browser"
           - url: https://github.com/jitsi/jitsi-videobridge
             description: "WebRTC video router for meetings"
           - url: https://github.com/meetecho/janus-gateway
+            description: "General-purpose WebRTC server"
           - url: https://github.com/miroslavpejic85/mirotalk
             description: "Peer-to-peer video calls in the browser"
           - url: https://github.com/miroslavpejic85/mirotalkc2c
             description: "One-to-one video calls in the browser"
           - url: https://github.com/miroslavpejic85/mirotalksfu
-            description: "WebRTC video conferencing platform for real-time"
+            description: "Video meetings routed by a media server"
           - url: https://github.com/mynaparrot/plugNmeet-server
             description: "Video conferencing on LiveKit"
           - url: https://github.com/apache/openmeetings
+            description: "Video meetings with a shared whiteboard"
           - url: https://github.com/livekit/livekit
+            description: "WebRTC server for voice, video, and AI"
       - name: Webmail
         repos:
           - url: https://github.com/cypht-org/cypht
             description: "All your email, from all your accounts, in one place"
           - url: https://github.com/roundcube/roundcubemail
+            description: "Browser mail client for IMAP accounts"
           - url: https://github.com/the-djmaze/snappymail
+            description: "Webmail client forked from RainLoop"
           - url: https://github.com/bulwarkmail/webmail
-            description: "Webmail client for JMAP"
+            description: "Webmail client for Stalwart over JMAP"
           - url: https://github.com/kurrier-org/kurrier
             description: "Webmail with calendar and contacts"
       - name: XMPP Servers
