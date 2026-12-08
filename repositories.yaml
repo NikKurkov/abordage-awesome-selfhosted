@@ -1985,9 +1985,11 @@ categories:
           - url: https://github.com/clangen/musikcube
             description: "Terminal music player and streaming server"
           - url: https://github.com/dpipstudio/botwave
+            description: "Broadcasts audio over FM from a Raspberry Pi"
           - url: https://github.com/epoupon/lms
             description: "Streams a music collection, with Subsonic and MusicBrainz"
           - url: https://github.com/FoxxMD/multi-scrobbler
+            description: "Sends what you play from many sources to many services"
           - url: https://github.com/IrosTheBeggar/mStream
             description: "Streams a music library in the browser, with transcoding"
           - url: https://github.com/izderadicka/audioserve
@@ -1995,6 +1997,7 @@ categories:
           - url: https://github.com/koel/koel
             description: "Streams a music library, with playlists, radio, and podcasts"
           - url: https://github.com/LibreTime/libretime
+            description: "Runs an online or over-the-air radio station"
           - url: https://github.com/lms-community/slimserver
             description: "Server for Squeezebox and compatible players"
           - url: https://github.com/moode-player/moode
@@ -2010,6 +2013,7 @@ categories:
             description: "Subsonic music server with folder and tag browsing"
           - url: https://github.com/snapcast/snapcast
           - url: https://github.com/spl0k/supysonic
+            description: "Subsonic music server written in Python"
           - url: https://github.com/swingmx/swingmusic
             description: "Music player for audio files on disk"
           - url: https://github.com/TheWicklowWolf/Lidify
@@ -2023,8 +2027,9 @@ categories:
           - url: https://github.com/madeofpendletonwool/PinePods
             description: "Podcast server for a household"
           - url: https://github.com/madiele/vod2pod-rss
-            description: "Vod2Pod-RSS converts a YouTube or Twitch channel into a podcast"
+            description: "Turns a YouTube or Twitch channel into a podcast"
           - url: https://github.com/SamTV12345/PodFetch
+            description: "Downloads podcasts and plays them in the browser"
           - url: https://github.com/akhilrex/podgrab
             description: "Podcast downloader and library"
       - name: Managers
@@ -2034,37 +2039,49 @@ categories:
           - url: https://github.com/av1155/houndarr
             description: "Searches the arr apps for missing media"
           - url: https://github.com/Jackett/Jackett
+            description: "Proxies tracker searches for Sonarr, Radarr, and others"
           - url: https://github.com/kieraneglin/pinchflat
+            description: "Downloads YouTube channels and playlists on a schedule"
           - url: https://github.com/lardbit/nefarious
+            description: "Downloads movies and TV, with an optional VPN"
           - url: https://github.com/Lidarr/Lidarr
+            description: "Grabs music from Usenet and BitTorrent"
           - url: https://github.com/lingarr-translate/lingarr
             description: "Translates subtitle files to a chosen language"
           - url: https://github.com/morpheus65535/bazarr
             description: "Downloads subtitles for Sonarr and Radarr"
           - url: https://github.com/Ombi-app/Ombi
+            description: "Lets people request movies, shows, and music"
           - url: https://github.com/Prowlarr/Prowlarr
             description: "Indexer manager for the arr apps"
           - url: https://github.com/pymedusa/Medusa
-            description: "Automatic Video Library Manager for TV Shows"
+            description: "Finds TV episodes and files them with metadata"
           - url: https://github.com/Radarr/Radarr
+            description: "Grabs movies from Usenet and BitTorrent"
           - url: https://github.com/Reaparr/Reaparr
+            description: "Downloads Plex media from another server to yours"
           - url: https://github.com/rfsbraz/deleterr
             description: "Removes media that nobody has watched"
           - url: https://github.com/sabnzbd/sabnzbd
+            description: "Downloads, checks, and unpacks Usenet files"
           - url: https://github.com/seerr-team/seerr
             description: "Media requests for Jellyfin, Plex, and Emby"
           - url: https://github.com/Sonarr/Sonarr
+            description: "Grabs new TV episodes from Usenet and BitTorrent"
           - url: https://github.com/Tautulli/Tautulli
+            description: "Monitors a Plex server and what people watch"
           - url: https://github.com/peach-mitao/peach
+            description: "Scrapes video metadata and manages the local library"
       - name: Downloaders
         repos:
           - url: https://github.com/pyload/pyload
+            description: "Manages downloads from file hosts, with a web UI"
           - url: https://github.com/alexta69/metube
             description: "Video downloader for YouTube and other sites (web UI for yt-dlp)"
           - url: https://github.com/DialmasterOrg/Youtarr
             description: "Downloads and organizes YouTube videos"
           - url: https://github.com/EgalitarianMonkey/hometube
-            description: "Friendly video downloader managing single video URL"
+            description: "Downloads videos into a Plex or Jellyfin library"
           - url: https://github.com/franklioxygen/MyTube
             description: "Downloads and plays video from several sites"
           - url: https://github.com/henriquesebastiao/downtify
@@ -2072,17 +2089,20 @@ categories:
           - url: https://github.com/hyeonsangjeon/youtube-dl-nas
             description: "Download queue for video, audio, and subtitles"
           - url: https://github.com/imputnet/cobalt
+            description: "Downloads a public file from a pasted link"
           - url: https://github.com/meeb/tubesync
           - url: https://github.com/nbr23/youtube-dl-server
             description: "Web UI that downloads YouTube videos to the server"
           - url: https://github.com/neosy/elengrab
             description: "Downloads and plays video from many sites"
           - url: https://github.com/TheWicklowWolf/ChannelTube
-            description: "Download Video or Audio from YouTube channels on a schedule"
+            description: "Syncs YouTube channels to disk with yt-dlp"
           - url: https://github.com/TheWicklowWolf/LidaTube
+            description: "Finds missing Lidarr albums and downloads them with yt-dlp"
           - url: https://github.com/Totonyus/ydl_api_ng
             description: "API that downloads video with yt-dlp"
           - url: https://github.com/yt-dlp/yt-dlp
+            description: "Command-line downloader for audio and video from many sites"
           - url: https://github.com/Evil0ctal/Douyin_TikTok_Download_API
             description: "API for Douyin and TikTok downloads"
           - url: https://github.com/loveisbl1nd/linksift
@@ -2090,7 +2110,9 @@ categories:
       - name: Watchlists
         repos:
           - url: https://github.com/ignisda/ryot
+            description: "Tracks books, shows, games, and workouts"
           - url: https://github.com/FuzzyGrim/Yamtrack
+            description: "Tracks movies, shows, anime, manga, and games"
           - url: https://github.com/emlopezr/trackwatch
             description: "Alerts when artists you follow release music"
           - url: https://github.com/golmenero/ratelog
