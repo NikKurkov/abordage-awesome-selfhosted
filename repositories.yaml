@@ -1671,12 +1671,13 @@ categories:
       - url: https://github.com/fisharebest/webtrees
         description: "Records a family tree in the browser, and imports GEDCOM"
       - url: https://github.com/genea-app/genea-app
-        description: "Visually build and edit family trees online"
+        description: "Edits a GEDCOM family tree in the browser, with no server"
       - url: https://github.com/geneweb/geneweb
         description: "Genealogy you run locally or on the web, with GEDCOM"
       - url: https://github.com/gramps-project/gramps-web-api
+        description: "REST API that reads and edits a Gramps family tree"
       - url: https://github.com/MGeurts/genealogy
-        description: "Free and family tree PHP application to record family members"
+        description: "Records family members and their relationships"
       - url: https://github.com/gramps-project/gramps
         description: "Genealogy program for hobby and professional use"
       - url: https://github.com/qiaoshouqing/familytree
@@ -1684,12 +1685,13 @@ categories:
   - name: Groupware
     repos:
       - url: https://github.com/Alinto/sogo
-        description: "Very fast and scalable collaboration suite (groupware)"
+        description: "Mail, calendar, and contacts, over IMAP, CalDAV, and CardDAV"
       - url: https://github.com/colanode/colanode
         description: "Local-first workspace for team collaboration"
       - url: https://github.com/EGroupware/egroupware
         description: "Groupware for calendars, mail, and files"
       - url: https://github.com/tine-groupware/tine
+        description: "Groupware for a company, plus add-ons for the team"
       - url: https://github.com/tracim/tracim
         description: "Files, pages, and threads for a team"
       - url: https://github.com/agorakit/agorakit
@@ -1708,12 +1710,13 @@ categories:
       - url: https://github.com/dreeveapp/dreeve
         description: "Dashboard for sports and fitness files"
       - url: https://github.com/openemr/openemr
-        description: "Most popular electronic health records and medical practice"
+        description: "Electronic health records, scheduling, and billing"
       - url: https://github.com/SamR1/FitTrackee
         description: "Log of runs, rides, and other outdoor activities"
       - url: https://github.com/TraceApps/nutritrace
         description: "Nutrition log that stays on your server"
       - url: https://github.com/wger-project/wger
+        description: "Tracks workouts, diet, and body weight"
       - url: https://github.com/jovandeginste/workout-tracker
         description: "Workout log with maps and statistics"
       - url: https://github.com/Cawlumm/lyftr
@@ -1732,16 +1735,21 @@ categories:
       - url: https://github.com/emqx/emqx
         description: "MQTT broker for IoT devices"
       - url: https://github.com/FlowFuse/flowfuse
+        description: "Hosts Node-RED for a team, with remote deployment"
       - url: https://github.com/GladysAssistant/Gladys
+        description: "Smart home assistant that runs on your own machine"
       - url: https://github.com/home-assistant/core
         description: "Home automation that runs in your house"
       - url: https://github.com/homebridge/homebridge
+        description: "Bridges devices into HomeKit and Matter, with plugins"
       - url: https://github.com/ioBroker/ioBroker
+        description: "Connects building devices through adapters and logs data"
       - url: https://github.com/javalikescript/lha
       - url: https://github.com/Koenkk/zigbee2mqtt
-        description: "Zigbee to MQTT bridge, get rid of your proprietary Zigbee"
+        description: "Uses Zigbee devices without the vendor bridge, over MQTT"
       - url: https://github.com/node-red/node-red
       - url: https://github.com/openhab/openhab-core
+        description: "Framework of bundles that the openHAB distribution runs"
       - url: https://github.com/openremote/core
         description: "IoT platform for devices and rules"
       - url: https://github.com/solectrus/solectrus
@@ -1761,12 +1769,13 @@ categories:
   - name: Human Resources
     repos:
       - url: https://github.com/chiefonboarding/ChiefOnboarding
-        description: "Free and employee onboarding platform"
+        description: "Onboards a new hire in Slack or in the dashboard"
       - url: https://github.com/Admidio/admidio
-        description: "Free user management system for websites of organizations and groups"
+        description: "Manages club members, groups, roles, and events"
       - url: https://github.com/frappe/hrms
+        description: "Manages employees, leave, onboarding, and payroll"
       - url: https://github.com/minthcm/minthcm
-        description: "Human resources platform"
+        description: "HR system you host and connect to your own agents"
       - url: https://github.com/galette/galette
         description: "Membership management for an association"
       - url: https://github.com/hitobito/hitobito
