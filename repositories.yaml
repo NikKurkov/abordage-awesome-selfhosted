@@ -130,6 +130,8 @@ categories:
             description: "Collects analytics, errors, and session replays"
           - url: https://github.com/Openpanel-dev/openpanel
             description: "Product analytics for events and funnels"
+          - url: https://github.com/operational-co/operational.co
+            description: "Tracks signups, webhooks, and cron jobs, then notifies you"
       - name: Reports
         repos:
           - url: https://github.com/apache/druid
@@ -2758,11 +2760,7 @@ categories:
             description: "Backend for notes, contacts, passwords, and records"
           - url: https://github.com/HabitRPG/habitica
             description: "Habit tracker styled as a role-playing game"
-          - url: https://github.com/operational-co/operational.co
-            description: "Tracks signups, webhooks, and cron jobs, then notifies you"
           - url: https://github.com/apankrat/nullboard
-          - url: https://github.com/BaldissaraMatheus/Tasks.md
-            description: "Board of cards and lanes, stored as Markdown files"
           - url: https://github.com/chrisvel/tududi
             description: "Organizes tasks, notes, and projects"
           - url: https://github.com/donetick/donetick
@@ -2785,8 +2783,6 @@ categories:
             description: "To-do list, time tracker and daily planner"
           - url: https://github.com/TracksApp/tracks
             description: "Task manager in the getting-things-done style"
-          - url: https://github.com/Voldrix/Tellor
-            description: "Single-user kanban that imports Trello boards"
           - url: https://github.com/will-be-done/will-be-done
             description: "Places tasks on a weekly timeline and works offline"
           - url: https://github.com/daya0576/beaverhabits
@@ -2799,9 +2795,13 @@ categories:
         repos:
           - url: https://github.com/kanbn/kan
             description: "Kanban boards with Trello import, labels, and comments"
+          - url: https://github.com/Voldrix/Tellor
+            description: "Single-user kanban that imports Trello boards"
           - url: https://github.com/kanboard/kanboard
           - url: https://github.com/mattermost-community/focalboard
             description: "Boards for tasks, in the style of Trello"
+          - url: https://github.com/BaldissaraMatheus/Tasks.md
+            description: "Board of cards and lanes, stored as Markdown files"
           - url: https://github.com/wekan/wekan
             description: "Kanban board for a person or a team"
           - url: https://github.com/RARgames/4gaBoards
