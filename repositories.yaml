@@ -1904,21 +1904,25 @@ categories:
       - url: https://github.com/cncjs/cncjs
         description: "Web-based interface for CNC milling controller running Grbl, Marlin"
       - url: https://github.com/fluidd-core/fluidd
+        description: "Klipper web interface that can manage several printers"
       - url: https://github.com/LinuxCNC/linuxcnc
         description: "Controls mills, lathes, and other machine tools"
       - url: https://github.com/mainsail-crew/mainsail
-        description: "Popular web interface for managing and controlling 3D"
+        description: "Lightweight web interface for a Klipper printer"
       - url: https://github.com/manyfold3d/manyfold
+        description: "Manages a collection of 3D models for printing"
       - url: https://github.com/OctoPrint/OctoPrint
+        description: "Web interface for controlling a consumer 3D printer"
       - url: https://github.com/Kymr10n/orkyo-community
         description: "Production schedule for a manufacturing team"
       - url: https://github.com/Klipper3d/klipper
+        description: "3D-printer firmware that plans motion on a host computer"
       - url: https://github.com/t0nyz0/BambuBoard
         description: "Status board for Bambu 3D printers"
   - name: Maps
     repos:
       - url: https://github.com/GIScience/openrouteservice
-        description: "Route planner api with plenty of features"
+        description: "Routes, reachability areas, and travel-time matrices"
       - url: https://github.com/graphhopper/graphhopper
         description: "Routing engine for distance and directions"
       - url: https://github.com/knrdl/bicimon
@@ -1927,10 +1931,15 @@ categories:
       - url: https://github.com/nextgis/nextgisweb
         description: "Web GIS for maps and geospatial data"
       - url: https://github.com/noandrea/geo2tz
+        description: "Returns the time zone for a latitude and longitude"
       - url: https://github.com/openstreetmap/openstreetmap-website
+        description: "Website and API for editing OpenStreetMap"
       - url: https://github.com/opentripplanner/OpenTripPlanner
+        description: "Plans transit trips plus walking and cycling"
       - url: https://github.com/osm-search/Nominatim
+        description: "Searches OpenStreetMap by name and by address"
       - url: https://github.com/Project-OSRM/osrm-backend
+        description: "Finds the fastest route on OpenStreetMap data"
       - url: https://github.com/open-geocode-rs/open-geocode
         description: "Geocoder you run yourself"
   - name: Travel
@@ -1938,16 +1947,21 @@ categories:
       - url: https://github.com/Freika/dawarich
         description: "Location history in place of Google Timeline"
       - url: https://github.com/itskovacs/trip
+        description: "Maps points of interest and plans multi-day trips"
       - url: https://github.com/johanohly/AirTrail
+        description: "Tracks your flights and shows them on a map"
       - url: https://github.com/onloc-app/onloc-api
       - url: https://github.com/open-wanderer/wanderer
-        description: "Trail catalogue that makes your GPS data searchable wanderer"
+        description: "Trail database for recorded tracks, search, and sharing"
       - url: https://github.com/owntracks/recorder
+        description: "Stores location data published by the OwnTracks apps"
       - url: https://github.com/seanmorley15/AdventureLog
+        description: "Logs visits and plans trips on one map"
       - url: https://github.com/liketrek/TREK
         description: "Travel planner with shared bookings"
       - url: https://github.com/pbogre/jetlog
       - url: https://github.com/rohitkumbhar/surmai
+        description: "Organizes a family trip and the files that go with it"
       - url: https://github.com/affromero/flight-finder
         description: "Tracks flight, hotel, and rental prices"
   - name: Media
@@ -1956,9 +1970,10 @@ categories:
         repos:
           - url: https://github.com/sergree/matchering
           - url: https://github.com/Yooooomi/your_spotify
+            description: "Tracks what you play on Spotify and charts it"
           - url: https://github.com/advplyr/audiobookshelf
           - url: https://github.com/agersant/polaris
-            description: "Music streaming application, designed to let you enjoy your music"
+            description: "Streams a large music collection to a browser or phone"
           - url: https://github.com/ampache/ampache
             description: "Web based audio/video streaming application and file manager"
           - url: https://github.com/AzuraCast/AzuraCast
@@ -1966,27 +1981,33 @@ categories:
           - url: https://github.com/beetbox/beets
           - url: https://github.com/benkaiser/stretto
           - url: https://github.com/blackcandy-org/blackcandy
+            description: "Music streaming server for a personal collection"
           - url: https://github.com/clangen/musikcube
             description: "Terminal music player and streaming server"
           - url: https://github.com/dpipstudio/botwave
           - url: https://github.com/epoupon/lms
-            description: "Music streaming software: access your music collection from anywhere"
+            description: "Streams a music collection, with Subsonic and MusicBrainz"
           - url: https://github.com/FoxxMD/multi-scrobbler
           - url: https://github.com/IrosTheBeggar/mStream
+            description: "Streams a music library in the browser, with transcoding"
           - url: https://github.com/izderadicka/audioserve
             description: "Serves audiobooks from folders on disk"
           - url: https://github.com/koel/koel
+            description: "Streams a music library, with playlists, radio, and podcasts"
           - url: https://github.com/LibreTime/libretime
           - url: https://github.com/lms-community/slimserver
             description: "Server for Squeezebox and compatible players"
           - url: https://github.com/moode-player/moode
+            description: "Raspberry Pi audio player with a web interface for MPD"
           - url: https://github.com/mopidy/mopidy
           - url: https://github.com/music-assistant/server
             description: "Music library that plays to your speakers"
           - url: https://github.com/MusicPlayerDaemon/MPD
+            description: "Plays music on the server and accepts remote control"
           - url: https://github.com/navidrome/navidrome
+            description: "Streams a music collection to a browser or a phone"
           - url: https://github.com/sentriz/gonic
-            description: "Music streaming server / free-software subsonic server API"
+            description: "Subsonic music server with folder and tag browsing"
           - url: https://github.com/snapcast/snapcast
           - url: https://github.com/spl0k/supysonic
           - url: https://github.com/swingmx/swingmusic
@@ -1994,6 +2015,7 @@ categories:
           - url: https://github.com/TheWicklowWolf/Lidify
             description: "Music recommendations from your library"
           - url: https://github.com/jeffvli/feishin
+            description: "Desktop and web player for Navidrome, Jellyfin, and Subsonic"
           - url: https://github.com/ParsonLabs/parson
             description: "Music server for a folder of files"
       - name: Podcasts
