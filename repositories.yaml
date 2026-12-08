@@ -1212,8 +1212,6 @@ categories:
             description: "Project management for teams and organizations"
           - url: https://github.com/Paca-AI/paca
             description: "Project board where people and agents share tasks"
-          - url: https://github.com/RARgames/4gaBoards
-            description: "Kanban boards for tasks"
           - url: https://github.com/usekaneo/kaneo
             description: "Project board with list, calendar, and Gantt views"
           - url: https://github.com/aranticlabs/bugpin
@@ -1222,8 +1220,6 @@ categories:
             description: "Web bug tracker used by many projects"
           - url: https://github.com/mantisbt/mantisbt
             description: "Tracks software bugs and their details"
-          - url: https://github.com/rustrak/rustrak
-            description: "Error tracker that speaks the Sentry protocol"
           - url: https://github.com/git-bug/git-bug
           - url: https://github.com/redmine/redmine
             description: "Web application for project management"
@@ -2092,6 +2088,8 @@ categories:
           - url: https://github.com/influxdata/telegraf
             description: "Collects metrics and writes them to a database"
           - url: https://github.com/jaegertracing/jaeger
+          - url: https://github.com/rustrak/rustrak
+            description: "Error tracker that speaks the Sentry protocol"
           - url: https://github.com/netdata/netdata
             description: "Live metrics, logs, and traces from your machines"
           - url: https://github.com/openobserve/openobserve
@@ -2548,6 +2546,8 @@ categories:
             description: "Boards for tasks, in the style of Trello"
           - url: https://github.com/wekan/wekan
             description: "FLOSS kanban, built with Meteor"
+          - url: https://github.com/RARgames/4gaBoards
+            description: "Kanban boards for tasks"
           - url: https://github.com/basecamp/fizzy
   - name: Ticketing
     repos:
