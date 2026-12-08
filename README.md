@@ -164,8 +164,8 @@ Free software you run on your own server instead of a hosted service. This aweso
 ## Agriculture
 
 - Shared inventory and care log for plants [danielbrendel/hortusfox-web](https://github.com/danielbrendel/hortusfox-web) ☆`1,705`
-- Manages a farm, plans the work, and keeps records [farmOS/farmOS](https://github.com/farmOS/farmOS) ☆`1,397`
 - Marketplace for local food producers [openfoodfoundation/openfoodnetwork](https://github.com/openfoodfoundation/openfoodnetwork) ☆`1,309`
+- Manages a farm, plans the work, and keeps records [farmOS/farmOS](https://github.com/farmOS/farmOS) ☆`1,397`
 - Orders and stock for a member-run food coop [foodcoops/foodsoft](https://github.com/foodcoops/foodsoft) ☆`361`
 - Web shop for food coops and local shops [foodcoopshop/foodcoopshop](https://github.com/foodcoopshop/foodcoopshop) ☆`124`
 - Members and deliveries for a food community [csa-admin-org/csa-admin](https://github.com/csa-admin-org/csa-admin) ☆`83`
@@ -1201,8 +1201,8 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Dashboard for sports and fitness files [dreeveapp/dreeve](https://github.com/dreeveapp/dreeve) ☆`2,238`
 - Workout log with maps and statistics [jovandeginste/workout-tracker](https://github.com/jovandeginste/workout-tracker) ☆`1,256`
 - Log of runs, rides, and other outdoor activities [SamR1/FitTrackee](https://github.com/SamR1/FitTrackee) ☆`1,179`
-- Laboratory information system for clinics [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) ☆`303`
 - Nutrition log that stays on your server [TraceApps/nutritrace](https://github.com/TraceApps/nutritrace) ☆`433`
+- Laboratory information system for clinics [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) ☆`303`
 - Log for workouts and progress [Cawlumm/lyftr](https://github.com/Cawlumm/lyftr) ☆`383`
 - Collects medical records from patient portals [cfu288/mere-medical](https://github.com/cfu288/mere-medical) ☆`330`
 - Menstrual cycle tracker [ovumcy/ovumcy-web](https://github.com/ovumcy/ovumcy-web) ☆`149`
