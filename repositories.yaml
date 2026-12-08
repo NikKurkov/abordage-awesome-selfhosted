@@ -1183,6 +1183,8 @@ categories:
         repos:
           - url: https://github.com/GerritCodeReview/gerrit
             description: "Code review for Git, with inline comments"
+          - url: https://github.com/finos/git-proxy
+            description: "Applies rules to Git pushes over HTTP and SSH"
           - url: https://github.com/gitbucket/gitbucket
             description: "Git platform on Scala, compatible with the GitHub API"
           - url: https://github.com/go-gitea/gitea
@@ -2066,6 +2068,8 @@ categories:
             description: "Downloads subtitles for Sonarr and Radarr"
           - url: https://github.com/Ombi-app/Ombi
             description: "Lets people request movies, shows, and music"
+          - url: https://github.com/markbeep/AudioBookRequest
+            description: "Requests audiobooks for a media server"
           - url: https://github.com/Prowlarr/Prowlarr
             description: "Indexer manager for the arr apps"
           - url: https://github.com/pymedusa/Medusa
@@ -3022,8 +3026,6 @@ categories:
             description: "SSH tunnels for HTTP, WebSocket, and TCP"
           - url: https://github.com/bytedance/g3
             description: "Generic proxy, now in maintenance"
-          - url: https://github.com/finos/git-proxy
-            description: "Applies rules to Git pushes over HTTP and SSH"
           - url: https://github.com/nskondratev/socks5-proxy-server
           - url: https://github.com/OutlineFoundation/outline-server
             description: "Shadowsocks proxy with an API for access keys"
@@ -3087,8 +3089,6 @@ categories:
         description: "Shared wishlists that hide claimed gifts"
       - url: https://github.com/cmintey/wishlist
         description: "Shared wishlists where friends claim a gift"
-      - url: https://github.com/markbeep/AudioBookRequest
-        description: "Requests audiobooks for a media server"
       - url: https://github.com/wishthis/wishthis
         description: "Creates and shares wishlists for any occasion"
       - url: https://github.com/Wingysam/Christmas-Community
