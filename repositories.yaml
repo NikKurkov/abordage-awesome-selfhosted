@@ -1284,8 +1284,6 @@ categories:
             description: "Tracks books you have read and want to read"
           - url: https://github.com/booklore-app/booklore
             description: "Reads, annotates, and shares an ebook library"
-          - url: https://github.com/Atsumeru-xyz/Atsumeru
-            description: "Serves manga, comics, and light novels"
           - url: https://github.com/bndct-devops/tome
             description: "Ebook library server with built-in reader, KOReader sync, OPDS feed"
           - url: https://github.com/crocodilestick/Calibre-Web-Automated
@@ -1320,6 +1318,8 @@ categories:
             description: "Library for ebooks, comics, and audiobooks"
           - url: https://github.com/Kareadita/Kavita
             description: "Server for comics, manga, and books"
+          - url: https://github.com/Atsumeru-xyz/Atsumeru
+            description: "Serves manga, comics, and light novels"
           - url: https://github.com/stumpapp/stump
             description: "Server for comics, manga, and books"
           - url: https://github.com/C9Glax/tranga
