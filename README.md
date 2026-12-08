@@ -232,6 +232,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Product analytics for events and funnels [Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel) ☆`7,363`
 - Product analytics and customer engagement [Countly/countly-server](https://github.com/Countly/countly-server) ☆`5,929`
 - Analytics for mobile, desktop, and web apps [aptabase/aptabase](https://github.com/aptabase/aptabase) ☆`1,890`
+- Tracks signups, webhooks, and cron jobs, then notifies you [operational-co/operational.co](https://github.com/operational-co/operational.co) ☆`479`
 
 <a id="analytics--reports"></a>
 **Reports**
@@ -1804,71 +1805,70 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Backend for notes, contacts, passwords, and records [Volmarg/personal-management-system](https://github.com/Volmarg/personal-management-system) ☆`4,204`
 - Organizes tasks, notes, and projects [chrisvel/tududi](https://github.com/chrisvel/tududi) ☆`3,607`
 - Chores and recurring tasks for a household [donetick/donetick](https://github.com/donetick/donetick) ☆`2,816`
-- A self-hosted, Markdown file based task management board [BaldissaraMatheus/Tasks.md](https://github.com/BaldissaraMatheus/Tasks.md) ☆`2,228`
-- A self-hosted habit tracking app without "Goals" [daya0576/beaverhabits](https://github.com/daya0576/beaverhabits) ☆`1,870`
-- Tracks is a GTD web application, built with Ruby on Rails [TracksApp/tracks](https://github.com/TracksApp/tracks) ☆`1,240`
-- Operational - tool to track important events and receive [operational-co/operational.co](https://github.com/operational-co/operational.co) ☆`479`
+- Habit tracker without a goals feature [daya0576/beaverhabits](https://github.com/daya0576/beaverhabits) ☆`1,870`
+- Task manager in the getting-things-done style [TracksApp/tracks](https://github.com/TracksApp/tracks) ☆`1,240`
 - Task planner that keeps data on your device [hamsterbase/tasks](https://github.com/hamsterbase/tasks) ☆`348`
-- Habit tracker with no account and no ads [Jinjinov/OpenHabitTracker](https://github.com/Jinjinov/OpenHabitTracker) ☆`313`
-- Weekly task planner that works offline [will-be-done/will-be-done](https://github.com/will-be-done/will-be-done) ☆`229`
-- Your tiny todo list [maxpozdeev/mytinytodo](https://github.com/maxpozdeev/mytinytodo) ☆`204`
-- Your day, at a glance [krelltunez/dayGLANCE](https://github.com/krelltunez/dayGLANCE) ☆`198`
-- Run your own self-hosted Habitica instance [headcounter/shabitica](https://github.com/headcounter/shabitica) ☆`191`
-- Shared tasks, notes, and polls [super-productivity/plainspace](https://github.com/super-productivity/plainspace) ☆`142`
-- List editor for power users, backed by a self-hosted server [nymanjens/piga](https://github.com/nymanjens/piga) ☆`119`
-- Minimalist single-user kanban todo app. Can import from Trello. (LAMP) [Voldrix/Tellor](https://github.com/Voldrix/Tellor) ☆`16`
+- Notes, tasks, and habits, with no account [Jinjinov/OpenHabitTracker](https://github.com/Jinjinov/OpenHabitTracker) ☆`313`
+- Places tasks on a weekly timeline and works offline [will-be-done/will-be-done](https://github.com/will-be-done/will-be-done) ☆`229`
+- Small to-do list [maxpozdeev/mytinytodo](https://github.com/maxpozdeev/mytinytodo) ☆`204`
+- Day planner with visual time blocks [krelltunez/dayGLANCE](https://github.com/krelltunez/dayGLANCE) ☆`198`
+- Habitica fork with no third-party services [headcounter/shabitica](https://github.com/headcounter/shabitica) ☆`191`
+- Shared tasks, notes, polls, and reminders [super-productivity/plainspace](https://github.com/super-productivity/plainspace) ☆`142`
+- Edits lists of tasks, with tags and keyboard shortcuts [nymanjens/piga](https://github.com/nymanjens/piga) ☆`119`
 
 <a id="tasks--boards"></a>
 **Boards**
 
 - Boards for tasks, in the style of Trello [mattermost-community/focalboard](https://github.com/mattermost-community/focalboard) ☆`26,578`
-- FLOSS kanban, built with Meteor [wekan/wekan](https://github.com/wekan/wekan) ☆`21,188`
+- Kanban board for a person or a team [wekan/wekan](https://github.com/wekan/wekan) ☆`21,188`
 - Kanban project management software [kanboard/kanboard](https://github.com/kanboard/kanboard) ☆`9,998`
-- Kanban as it should be. Not as it has been. [basecamp/fizzy](https://github.com/basecamp/fizzy) ☆`8,335`
-- The open source Trello alternative. [kanbn/kan](https://github.com/kanbn/kan) ☆`6,124`
+- Kanban board for issues and ideas [basecamp/fizzy](https://github.com/basecamp/fizzy) ☆`8,335`
+- Kanban boards with Trello import, labels, and comments [kanbn/kan](https://github.com/kanbn/kan) ☆`6,124`
+- Board of cards and lanes, stored as Markdown files [BaldissaraMatheus/Tasks.md](https://github.com/BaldissaraMatheus/Tasks.md) ☆`2,228`
 - Kanban boards for tasks [RARgames/4gaBoards](https://github.com/RARgames/4gaBoards) ☆`743`
+- Single-user kanban that imports Trello boards [Voldrix/Tellor](https://github.com/Voldrix/Tellor) ☆`16`
 ## Ticketing
 
 - Customer support inbox and live chat [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) ☆`41,154`
 - Helpdesk for support tickets [uvdesk/community-skeleton](https://github.com/uvdesk/community-skeleton) ☆`19,705`
 - IT asset management and helpdesk [glpi-project/glpi](https://github.com/glpi-project/glpi) ☆`6,721`
-- Zammad is a web based open source helpdesk/customer support system. [zammad/zammad](https://github.com/zammad/zammad) ☆`6,183`
+- Helpdesk for email, chat, phone, and social media [zammad/zammad](https://github.com/zammad/zammad) ☆`6,183`
 - Shared inbox and help desk [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) ☆`4,695`
-- Support ticket system [osTicket/osTicket](https://github.com/osTicket/osTicket) ☆`4,026`
-- Modern, Streamlined, Free and Open Source Customer Service Software [frappe/helpdesk](https://github.com/frappe/helpdesk) ☆`3,534`
-- Customer support desk in a single binary [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) ☆`3,270`
-- Request Tracker, an enterprise-grade issue tracking system [bestpractical/rt](https://github.com/bestpractical/rt) ☆`1,178`
-- Client, asset, and ticket tracker for an IT shop [itflow-org/itflow](https://github.com/itflow-org/itflow) ☆`1,087`
+- Tickets from email, phone, and web forms [osTicket/osTicket](https://github.com/osTicket/osTicket) ☆`4,026`
+- Ticket desk with automation for customer questions [frappe/helpdesk](https://github.com/frappe/helpdesk) ☆`3,534`
+- Email, live chat, and WhatsApp desk in one binary [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) ☆`3,270`
+- Issue and ticket tracking for a support team [bestpractical/rt](https://github.com/bestpractical/rt) ☆`1,178`
+- Tickets, assets, contracts, and billing for an IT shop [itflow-org/itflow](https://github.com/itflow-org/itflow) ☆`1,087`
 - Live chat and a shared inbox [useopendesk/opendesk](https://github.com/useopendesk/opendesk) ☆`525`
-- Ticket system for a support desk [RotherOSS/otobo](https://github.com/RotherOSS/otobo) ☆`347`
+- Ticketing fork of OTRS, with a knowledge base [RotherOSS/otobo](https://github.com/RotherOSS/otobo) ☆`347`
 ## Time Tracking
 
-- Best free and automated time tracker [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) ☆`19,969`
-- Modern open-source time-tracking app [solidtime-io/solidtime](https://github.com/solidtime-io/solidtime) ☆`9,163`
-- Time tracking from screen activity [JerryZLiu/Dayflow](https://github.com/JerryZLiu/Dayflow) ☆`7,552`
+- Records what you do and keeps the time log [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) ☆`19,969`
+- Time tracking by project for freelancers and agencies [solidtime-io/solidtime](https://github.com/solidtime-io/solidtime) ☆`9,163`
+- Turns Mac screen activity into a timeline of the day [JerryZLiu/Dayflow](https://github.com/JerryZLiu/Dayflow) ☆`7,552`
 - Time tracking for teams and freelancers [kimai/kimai](https://github.com/kimai/kimai) ☆`5,205`
-- Backend for coding-time statistics [muety/wakapi](https://github.com/muety/wakapi) ☆`4,485`
-- Tag your time, get the insight [almarklein/timetagger](https://github.com/almarklein/timetagger) ☆`1,823`
+- WakaTime-compatible backend for coding statistics [muety/wakapi](https://github.com/muety/wakapi) ☆`4,485`
+- Time tracker that uses tags instead of projects [almarklein/timetagger](https://github.com/almarklein/timetagger) ☆`1,823`
 - Command-line time tracker [GothenburgBitFactory/timewarrior](https://github.com/GothenburgBitFactory/timewarrior) ☆`1,677`
-- Time tracking and invoicing for freelancers [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker) ☆`652`
+- Time tracking and Peppol invoicing for freelancers and teams [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker) ☆`652`
 - Time tracking for freelancers and small teams [titraio/titra](https://github.com/titraio/titra) ☆`498`
-- The Swiss army knife of code time tracking. [0PandaDEV/ziit](https://github.com/0PandaDEV/ziit) ☆`262`
-- Editor time tracking on your server [Rtarun3606k/TakaTime](https://github.com/Rtarun3606k/TakaTime) ☆`105`
+- Coding-time dashboard, an alternative to WakaTime [0PandaDEV/ziit](https://github.com/0PandaDEV/ziit) ☆`262`
+- WakaTime alternative with a dashboard inside the editor [Rtarun3606k/TakaTime](https://github.com/Rtarun3606k/TakaTime) ☆`105`
 ## URL Shorteners
 
-- URL shortener in PHP [YOURLS/YOURLS](https://github.com/YOURLS/YOURLS) ☆`12,323`
-- Free Modern URL Shortener. [thedevs-network/kutt](https://github.com/thedevs-network/kutt) ☆`11,239`
-- The definitive self-hosted URL shortener [shlinkio/shlink](https://github.com/shlinkio/shlink) ☆`5,464`
+- URL shortener with stats, analytics, and plugins [YOURLS/YOURLS](https://github.com/YOURLS/YOURLS) ☆`12,323`
+- URL shortener with custom domains and statistics [thedevs-network/kutt](https://github.com/thedevs-network/kutt) ☆`11,239`
+- Shortens URLs on a domain you choose [shlinkio/shlink](https://github.com/shlinkio/shlink) ☆`5,464`
 - Shortens and organizes links [yourselfhosted/slash](https://github.com/yourselfhosted/slash) ☆`3,193`
-- Shortens URLs on your own domain [SinTan1729/chhoto-url](https://github.com/SinTan1729/chhoto-url) ☆`1,039`
-- Short links and QR codes [flyfish-dev/shortlink](https://github.com/flyfish-dev/shortlink) ☆`170`
+- Small URL shortener with no extra features [SinTan1729/chhoto-url](https://github.com/SinTan1729/chhoto-url) ☆`1,039`
+- Short links and QR codes whose target you can change [flyfish-dev/shortlink](https://github.com/flyfish-dev/shortlink) ☆`170`
 - URL shortener with little tracking [sjdonado/bit](https://github.com/sjdonado/bit) ☆`116`
 - Redirects domains and shortens URLs [re-Director/re-director](https://github.com/re-Director/re-director) ☆`50`
 ## Utilities
 
-- Collection of handy online tools for developers, with great UX. [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ☆`41,456`
+- Tools for developers and IT work, in the browser [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ☆`41,456`
 - Encodes, decodes, and analyzes data in the browser [gchq/CyberChef](https://github.com/gchq/CyberChef) ☆`36,693`
-- Self-hosted online file converter. Supports 1000+ formats [C4illin/ConvertX](https://github.com/C4illin/ConvertX) ☆`19,838`
+- Converts files across more than a thousand formats [C4illin/ConvertX](https://github.com/C4illin/ConvertX) ☆`19,838`
 - Hassle-Free Way to Self-Host Google Fonts [majodev/google-webfonts-helper](https://github.com/majodev/google-webfonts-helper) ☆`13,092`
 - Resizes and converts images on request [imgproxy/imgproxy](https://github.com/imgproxy/imgproxy) ☆`11,238`
 - Collection of small tools in the browser [iib0011/omni-tools](https://github.com/iib0011/omni-tools) ☆`10,863`
@@ -2063,7 +2063,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Schedules social posts and shows analytics [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,284`
 1. BitTorrent client in Qt [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,300`
 1. Invoices, stock, and people in one system [frappe/erpnext](https://github.com/frappe/erpnext) ☆`41,968`
-1. Collection of handy online tools for developers, with great UX. [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ☆`41,456`
+1. Tools for developers and IT work, in the browser [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ☆`41,456`
 1. Collects analytics, errors, and session replays [PostHog/posthog](https://github.com/PostHog/posthog) ☆`41,428`
 1. Builds internal tools and admin panels [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) ☆`41,374`
 1. Builds admin panels and internal tools [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) ☆`41,352`
