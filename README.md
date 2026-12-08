@@ -1269,6 +1269,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Workspace for notes, wikis, and projects [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ☆`80,115`
 - Knowledge workspace for notes and documents [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) ☆`47,587`
+- Hierarchical notes for a large personal knowledge base [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) ☆`39,361`
 - Stores and organizes documentation [BookStackApp/BookStack](https://github.com/BookStackApp/BookStack) ☆`19,161`
 - Collaborative editor for a team's documents [suitenumerique/docs](https://github.com/suitenumerique/docs) ☆`17,026`
 - Malleable knowledge base for you and your team [silverbulletmd/silverbullet](https://github.com/silverbulletmd/silverbullet) ☆`6,755`
@@ -1617,45 +1618,44 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Notes, captured quickly and kept on your server [usememos/memos](https://github.com/usememos/memos) ☆`64,939`
 - Notes app that syncs across your devices [laurent22/joplin](https://github.com/laurent22/joplin) ☆`57,518`
-- Build your personal knowledge base with Trilium Notes [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) ☆`39,361`
 - Notes encrypted on the client [streetwriters/notesnook](https://github.com/streetwriters/notesnook) ☆`15,020`
 - Card notes with an AI assistant [blinkospace/blinko](https://github.com/blinkospace/blinko) ☆`11,280`
-- HedgeDoc - Ideas grow better together [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) ☆`7,544`
+- Collaborative markdown notes in real time [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) ☆`7,544`
 - Notes client with end-to-end encryption [standardnotes/app](https://github.com/standardnotes/app) ☆`6,751`
-- Database-less note taking web app that utilises a flat folder [dullage/flatnotes](https://github.com/dullage/flatnotes) ☆`3,290`
-- But alternative for managing your personal, file based, notes [fccview/jotty](https://github.com/fccview/jotty) ☆`2,067`
-- Markdown note-taking web application designed for simplicity [brufdev/many-notes](https://github.com/brufdev/many-notes) ☆`1,100`
-- Note Mark is a lighting fast, web-based Markdown notes app. [enchant97/note-mark](https://github.com/enchant97/note-mark) ☆`780`
+- Markdown notes stored as files, with search and tags [dullage/flatnotes](https://github.com/dullage/flatnotes) ☆`3,290`
+- Checklists and notes, with optional encryption [fccview/jotty](https://github.com/fccview/jotty) ☆`2,067`
+- Markdown notes in vaults, also saved as files [brufdev/many-notes](https://github.com/brufdev/many-notes) ☆`1,100`
+- Markdown notes in folders, with sharing [enchant97/note-mark](https://github.com/enchant97/note-mark) ☆`780`
 - Notes in the style of Google Keep [ericerkz/kept](https://github.com/ericerkz/kept) ☆`624`
-- Encrypted Diary Web-App [PhiTux/DailyTxT](https://github.com/PhiTux/DailyTxT) ☆`520`
-- Server ecosystem for Standard Notes; fully self-hostable. [standardnotes/server](https://github.com/standardnotes/server) ☆`488`
-- Plainpad - Self Hosted Note Taking App [alextselegidis/plainpad](https://github.com/alextselegidis/plainpad) ☆`454`
+- Encrypted diary for daily entries [PhiTux/DailyTxT](https://github.com/PhiTux/DailyTxT) ☆`520`
+- Server for the Standard Notes clients [standardnotes/server](https://github.com/standardnotes/server) ☆`488`
+- Takes notes and keeps them on your server [alextselegidis/plainpad](https://github.com/alextselegidis/plainpad) ☆`454`
 - Notes stored as Markdown files [lyfie-org/papyra](https://github.com/lyfie-org/papyra) ☆`162`
-- Markdown notes taking app with live preview, document encryption [albertasaftei/plumio](https://github.com/albertasaftei/plumio) ☆`142`
+- Markdown notes with live preview and document encryption [albertasaftei/plumio](https://github.com/albertasaftei/plumio) ☆`142`
 - Short notes on your own server [bretzel-app/crumbs](https://github.com/bretzel-app/crumbs) ☆`135`
-- Open-source collaborative worldbuilding and writing app [Tenebrie/neverkin](https://github.com/Tenebrie/neverkin) ☆`27`
+- Collaborative writing for a fictional world [Tenebrie/neverkin](https://github.com/Tenebrie/neverkin) ☆`27`
 ## Office
 
-- The HTML Presentation Framework [hakimel/reveal.js](https://github.com/hakimel/reveal.js) ☆`72,722`
-- One-of-a-kind resume builder that keeps [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ☆`46,451`
-- Etherpad: A modern really-real-time collaborative document editor. [ether/etherpad](https://github.com/ether/etherpad) ☆`18,653`
-- Grist is the evolution of spreadsheets. [gristlabs/grist-core](https://github.com/gristlabs/grist-core) ☆`12,174`
-- Collaborative office suite, end-to-end encrypted and open-source. [cryptpad/cryptpad](https://github.com/cryptpad/cryptpad) ☆`8,126`
+- HTML slides you write and present in the browser [hakimel/reveal.js](https://github.com/hakimel/reveal.js) ☆`72,722`
+- Resumes, cover letters, and job applications [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ☆`46,451`
+- Collaborative document editor in real time [ether/etherpad](https://github.com/ether/etherpad) ☆`18,653`
+- Spreadsheet backed by a relational database [gristlabs/grist-core](https://github.com/gristlabs/grist-core) ☆`12,174`
+- Collaborative office suite, encrypted end to end [cryptpad/cryptpad](https://github.com/cryptpad/cryptpad) ☆`8,126`
 - Editors for documents, spreadsheets, and slides [ONLYOFFICE/DocumentServer](https://github.com/ONLYOFFICE/DocumentServer) ☆`7,201`
-- Bento, the office suite that fits in a file [nyblnet/bento](https://github.com/nyblnet/bento) ☆`5,739`
+- Slide deck that is a single HTML file [nyblnet/bento](https://github.com/nyblnet/bento) ☆`5,739`
 ## Credentials
 
 
 <a id="credentials--password-managers"></a>
 **Password Managers**
 
-- Unofficial Bitwarden compatible server written in Rust [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) ☆`72,263`
-- Bitwarden infrastructure/backend (API, database, Docker, etc). [bitwarden/server](https://github.com/bitwarden/server) ☆`20,804`
+- Server compatible with Bitwarden clients [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) ☆`72,263`
+- API and database for Bitwarden clients [bitwarden/server](https://github.com/bitwarden/server) ☆`20,804`
 - Password manager for a team [passbolt/passbolt_api](https://github.com/passbolt/passbolt_api) ☆`6,268`
-- Stateless open source password manager [lesspass/lesspass](https://github.com/lesspass/lesspass) ☆`6,098`
+- Derives passwords from a master password and stores none [lesspass/lesspass](https://github.com/lesspass/lesspass) ☆`6,098`
 - Stores TOTP accounts and shows their codes [Bubka/2FAuth](https://github.com/Bubka/2FAuth) ☆`4,277`
 - Password manager with email aliases [aliasvault/aliasvault](https://github.com/aliasvault/aliasvault) ☆`3,648`
-- Password manager for a team [nilsteampassnet/TeamPass](https://github.com/nilsteampassnet/TeamPass) ☆`1,912`
+- Team password manager with folder access control [nilsteampassnet/TeamPass](https://github.com/nilsteampassnet/TeamPass) ☆`1,912`
 - Team password manager [passwordcockpit/passwordcockpit](https://github.com/passwordcockpit/passwordcockpit) ☆`138`
 - Shared credential manager [pinkpixel-dev/keyper](https://github.com/pinkpixel-dev/keyper) ☆`117`
 - Password manager you host yourself [Liso-Vault/liso](https://github.com/Liso-Vault/liso) ☆`105`
@@ -1667,13 +1667,13 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Stores secrets, certificates, and access policies [Infisical/infisical](https://github.com/Infisical/infisical) ☆`33,141`
 - Stores and distributes secrets [openbao/openbao](https://github.com/openbao/openbao) ☆`9,515`
 - One-time links for passwords and files [pglombardo/PasswordPusher](https://github.com/pglombardo/PasswordPusher) ☆`3,270`
-- Secure sharing of secrets, passwords and files [jhaals/yopass](https://github.com/jhaals/yopass) ☆`3,266`
+- Shares a secret by link, once or until expiry [jhaals/yopass](https://github.com/jhaals/yopass) ☆`3,266`
 - Link that shows a secret once, then deletes it [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret) ☆`3,005`
-- Encrypted/remote secret manager [jdx/fnox](https://github.com/jdx/fnox) ☆`2,463`
-- One-Time-Secret sharing platform with a symmetric 256bit AES encryption [Luzifer/ots](https://github.com/Luzifer/ots) ☆`818`
+- Loads secrets from files or secret stores into the environment [jdx/fnox](https://github.com/jdx/fnox) ☆`2,463`
+- Encrypts a secret in the browser and deletes it after one read [Luzifer/ots](https://github.com/Luzifer/ots) ☆`818`
 - One-time secret messages stored in Vault [algolia/sup3rS3cretMes5age](https://github.com/algolia/sup3rS3cretMes5age) ☆`569`
-- One-time encrypted password/secret sharing [AndrewPaglusch/FlashPaper](https://github.com/AndrewPaglusch/FlashPaper) ☆`532`
-- Share sensitive info without leaving a trace in your chat logs [smallwat3r/shhh](https://github.com/smallwat3r/shhh) ☆`419`
+- Shares an encrypted secret once [AndrewPaglusch/FlashPaper](https://github.com/AndrewPaglusch/FlashPaper) ☆`532`
+- Shares a secret without leaving it in the chat log [smallwat3r/shhh](https://github.com/smallwat3r/shhh) ☆`419`
 - One-time links for secrets and files [shingrus/1time.io](https://github.com/shingrus/1time.io) ☆`151`
 ## Pastebins
 
@@ -2015,8 +2015,8 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Dashboards and alerts for metrics you already store [grafana/grafana](https://github.com/grafana/grafana) ☆`78,523`
 1. Explores data and builds charts [apache/superset](https://github.com/apache/superset) ☆`75,833`
 1. Headless CMS with an API for your content [strapi/strapi](https://github.com/strapi/strapi) ☆`73,677`
-1. The HTML Presentation Framework [hakimel/reveal.js](https://github.com/hakimel/reveal.js) ☆`72,722`
-1. Unofficial Bitwarden compatible server written in Rust [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) ☆`72,263`
+1. HTML slides you write and present in the browser [hakimel/reveal.js](https://github.com/hakimel/reveal.js) ☆`72,722`
+1. Server compatible with Bitwarden clients [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) ☆`72,263`
 1. Chat with your documents, for several users [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) ☆`68,991`
 1. Collects metrics on a schedule and alerts on rules [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,292`
 1. Platform for deploying apps on your own servers [coollabsio/coolify](https://github.com/coollabsio/coolify) ☆`68,028`
@@ -2054,7 +2054,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Interactive HTTP and HTTPS proxy [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) ☆`47,391`
 1. Team chat with voice calls and federation [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ☆`46,636`
 1. Implementation of the Tailscale control server [juanfont/headscale](https://github.com/juanfont/headscale) ☆`46,610`
-1. One-of-a-kind resume builder that keeps [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ☆`46,451`
+1. Resumes, cover letters, and job applications [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ☆`46,451`
 1. Next.js CMS that installs inside your app [payloadcms/payload](https://github.com/payloadcms/payload) ☆`46,171`
 1. Routes each payment to one of many processors [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ☆`45,979`
 1. Self-hosted game stream host for Moonlight. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,525`
@@ -2075,7 +2075,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Sends product and agent messages to many channels [novuhq/novu](https://github.com/novuhq/novu) ☆`40,474`
 1. Metasearch that aggregates other search engines [searxng/searxng](https://github.com/searxng/searxng) ☆`40,296`
 1. Team chat for an organization [mattermost/mattermost](https://github.com/mattermost/mattermost) ☆`39,826`
-1. Build your personal knowledge base with Trilium Notes [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) ☆`39,361`
+1. Hierarchical notes for a large personal knowledge base [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) ☆`39,361`
 1. DNS server that blocks ads and trackers network-wide [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ☆`39,135`
 1. Git hosting, CI, and development environments [harness/harness](https://github.com/harness/harness) ☆`39,049`
 1. Container UI for Docker, Swarm, Podman, and Kubernetes [portainer/portainer](https://github.com/portainer/portainer) ☆`38,977`
