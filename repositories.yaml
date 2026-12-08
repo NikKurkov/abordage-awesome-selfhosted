@@ -1788,11 +1788,15 @@ categories:
       - url: https://github.com/authelia/authelia
         description: "Single sign-on and multi-factor portal for web apps"
       - url: https://github.com/goauthentik/authentik
+        description: "Signs users in with SAML, OAuth, LDAP, and RADIUS"
       - url: https://github.com/kanidm/kanidm
+        description: "Stores users and signs them in for your other apps"
       - url: https://github.com/keycloak/keycloak
         description: "Identity and access management for applications"
       - url: https://github.com/lldap/lldap
+        description: "LDAP login server with a web page for users"
       - url: https://github.com/zitadel/zitadel
+        description: "Signs users in with passkeys, OIDC, SAML, and SCIM"
       - url: https://github.com/logto-io/logto
         description: "Login and user management service"
       - url: https://github.com/oauth2-proxy/oauth2-proxy
@@ -1800,19 +1804,22 @@ categories:
       - url: https://github.com/casdoor/casdoor
         description: "Identity service for SSO and users"
       - url: https://github.com/apereo/cas
+        description: "Single sign-on over CAS, SAML, OAuth, and OpenID"
   - name: Inventory
     repos:
       - url: https://github.com/benjaminjonard/koillection
         description: "Catalog for collections of any kind"
       - url: https://github.com/CellarBoss/cellarboss
       - url: https://github.com/Donkie/Spoolman
+        description: "Tracks 3D-printer filament spools and how much is left"
       - url: https://github.com/Epic-Breakfast-Productions/OpenQuarterMaster
         description: "Inventory manager for parts and stock"
       - url: https://github.com/grocy/grocy
         description: "Groceries and household stock for a home"
       - url: https://github.com/inventree/InvenTree
+        description: "Tracks parts and stock, with a web UI and an API"
       - url: https://github.com/Kyonew/DVinyl
-        description: "Collection management platform for collectors"
+        description: "Catalogs records, books, films, games, and other things"
       - url: https://github.com/Part-DB/Part-DB-server
         description: "Inventory for electronic parts"
       - url: https://github.com/sysadminsmedia/homebox
@@ -1822,7 +1829,9 @@ categories:
       - url: https://github.com/GreaterWMS/GreaterWMS
         description: "Warehouse management for stock and orders"
       - url: https://github.com/DumbWareio/DumbAssets
+        description: "Tracks assets, their parts, warranties, and upkeep"
       - url: https://github.com/lmmendes/attic
+        description: "Catalogs what a household owns, and where it sits"
       - url: https://github.com/dadaloop82/EverShelf
         description: "Pantry tracker with expiry dates"
       - url: https://github.com/Inventoros/Inventoros
@@ -1830,16 +1839,19 @@ categories:
   - name: Knowledge
     repos:
       - url: https://github.com/elabftw/elabftw
-        description: "Most popular electronic lab notebook for research labs"
+        description: "Lab notebook for experiments, plus a database of lab objects"
       - url: https://github.com/alephdata/aleph
-        description: "Search and browse documents and data; find the people and companies"
+        description: "Searches documents and structured data, and the people in them"
       - url: https://github.com/b310-digital/teammapper
         description: "Shared mind maps for a team"
       - url: https://github.com/BookStackApp/BookStack
+        description: "Stores and organizes documentation"
       - url: https://github.com/docat-org/docat
+        description: "Hosts documentation projects, each in several versions"
       - url: https://github.com/gamosoft/NoteDiscovery
+        description: "Writes and organizes markdown notes on your server"
       - url: https://github.com/marmotdata/marmot
-        description: "Knowledgehouse for your company"
+        description: "Catalogs tables, dashboards, and pipelines, and their owners"
       - url: https://github.com/michaelstaake/LibreKB
         description: "Knowledge base in PHP and MySQL"
       - url: https://github.com/ontola/atomic-server
@@ -1855,9 +1867,11 @@ categories:
   - name: Language
     repos:
       - url: https://github.com/languagetool-org/languagetool
+        description: "Checks style and grammar in more than 25 languages"
       - url: https://github.com/LibreTranslate/LibreTranslate
-        description: "Free and Machine Translation API"
+        description: "Translates text with Argos, not Google or Azure"
       - url: https://github.com/svdC1/mirumoji
+        description: "Tools for learning Japanese through immersion"
   - name: Learning
     repos:
       - url: https://github.com/KL-Psychological-Methodology/ESMira
@@ -1865,18 +1879,24 @@ categories:
       - url: https://github.com/chamilo/chamilo-lms
         description: "Learning platform for courses and classes"
       - url: https://github.com/DOMjudge/domjudge
+        description: "Runs a programming contest with ICPC and IOI scoring"
       - url: https://github.com/GibbonEdu/core
         description: "School management for teachers, students, and parents"
       - url: https://github.com/gunet/openeclass
+        description: "Course site that stores and presents teaching materials"
       - url: https://github.com/ILIAS-eLearning/ILIAS
-        description: "GitHub repository for official ILIAS release branches"
+        description: "Learning management system for courses on the web"
       - url: https://github.com/inducer/relate
+        description: "Courseware that grades code, with a calendar and grade book"
       - url: https://github.com/inertlabs/platform
       - url: https://github.com/INGInious/INGInious
-        description: "Secure and automated exercises assessment platform using your own"
+        description: "Grades student code in Docker, for Moodle or edX too"
       - url: https://github.com/instructure/canvas-lms
+        description: "Learning management system from Instructure"
       - url: https://github.com/OpenOLAT/OpenOLAT
+        description: "Web system for teaching, tests, and communication"
       - url: https://github.com/moodle/moodle
+        description: "Learning site for teachers, administrators, and students"
       - url: https://github.com/Selleo/mentingo
         description: "Learning platform you host yourself"
   - name: Manufacturing
