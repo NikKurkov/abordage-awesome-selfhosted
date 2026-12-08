@@ -373,14 +373,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Event pages and ticket sales [HiEventsDev/Hi.Events](https://github.com/HiEventsDev/Hi.Events) ☆`4,226`
 - Ticket shop for conferences and concerts [pretix/pretix](https://github.com/pretix/pretix) ☆`2,592`
-- Selfhosted tournament system [evroon/bracket](https://github.com/evroon/bracket) ☆`1,763`
+- Single elimination, round-robin, and Swiss tournaments [evroon/bracket](https://github.com/evroon/bracket) ☆`1,763`
 - Reserves tickets and tracks who attends an event [alfio-event/alf.io](https://github.com/alfio-event/alf.io) ☆`1,635`
-- Self-destructing, shareable, no-registration event pages [lowercasename/gathio](https://github.com/lowercasename/gathio) ☆`468`
-- Event page with RSVPs [polaroi8d/cactoide](https://github.com/polaroi8d/cactoide) ☆`397`
+- Federated event pages with Fediverse RSVPs [lowercasename/gathio](https://github.com/lowercasename/gathio) ☆`468`
+- Federated RSVP pages with no account and an iCal feed [polaroi8d/cactoide](https://github.com/polaroi8d/cactoide) ☆`397`
 - Events and tickets on your own site [classiebit/eventmie](https://github.com/classiebit/eventmie) ☆`188`
 - Lists upcoming events and offers an iCal feed [aaronpk/Meetable](https://github.com/aaronpk/Meetable) ☆`173`
 - Event tickets and memberships for venues [letsrevel/revel-backend](https://github.com/letsrevel/revel-backend) ☆`123`
-- Publishes events and sells tickets [eventschedule/eventschedule](https://github.com/eventschedule/eventschedule) ☆`108`
+- Publishes a calendar, takes RSVPs, and sells tickets [eventschedule/eventschedule](https://github.com/eventschedule/eventschedule) ☆`108`
 - Sells tickets without a per-ticket fee [chobbledotcom/tickets](https://github.com/chobbledotcom/tickets) ☆`38`
 ## Bookmarks
 
@@ -1680,61 +1680,61 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Pastebin where the server cannot read the text [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) ☆`8,795`
 - Pastebin and file drop [szabodanika/microbin](https://github.com/szabodanika/microbin) ☆`4,674`
 - Pastebin powered by Git, alternative to Github Gist [thomiceli/opengist](https://github.com/thomiceli/opengist) ☆`3,426`
-- A code snippet storage solution written in React & node.js [jordan-dalby/ByteStash](https://github.com/jordan-dalby/ByteStash) ☆`2,585`
-- A minimal file upload/pastebin service. [orhun/rustypaste](https://github.com/orhun/rustypaste) ☆`1,231`
-- Wastebin is a pastebin [matze/wastebin](https://github.com/matze/wastebin) ☆`893`
-- The Django project driving dpaste.org [DarrenOfficial/dpaste](https://github.com/DarrenOfficial/dpaste) ☆`640`
+- Stores code snippets and filters by language or text [jordan-dalby/ByteStash](https://github.com/jordan-dalby/ByteStash) ☆`2,585`
+- File upload and pastebin with expiry and short URLs [orhun/rustypaste](https://github.com/orhun/rustypaste) ☆`1,231`
+- Pastebin with highlighting and password-encrypted pastes [matze/wastebin](https://github.com/matze/wastebin) ☆`893`
+- Pastebin that rejects snippets with blocked links [DarrenOfficial/dpaste](https://github.com/DarrenOfficial/dpaste) ☆`640`
 - Pastebin that encrypts text in the browser [WardPearce/paaster](https://github.com/WardPearce/paaster) ☆`570`
-- Pastefy is an feature-rich Open Source self-hostable Pastebin. [interaapps/pastefy](https://github.com/interaapps/pastefy) ☆`465`
-- Pastebin with file sharing [Zhoros/SuperBin](https://github.com/Zhoros/SuperBin) ☆`193`
-- Spacebin: text sharing for the final frontier [lukewhrit/spacebin](https://github.com/lukewhrit/spacebin) ☆`167`
-- Yet another pastebin [rhee876527/chiyogami](https://github.com/rhee876527/chiyogami) ☆`81`
-- Single user snippet manager web app. [MohamedElashri/snipo](https://github.com/MohamedElashri/snipo) ☆`77`
-- An easy-to-use pastebin for self-hosters. [querwurzel/BinPastes](https://github.com/querwurzel/BinPastes) ☆`19`
-- !3 is a simple, secure and open source paste sharing platform. [not-three/main](https://github.com/not-three/main) ☆`17`
+- Pastebin with accounts, folders, and file previews [interaapps/pastefy](https://github.com/interaapps/pastefy) ☆`465`
+- Pastebin, file sharing, and a URL shortener [Zhoros/SuperBin](https://github.com/Zhoros/SuperBin) ☆`193`
+- Pastebin with browser-encrypted pastes and collections [lukewhrit/spacebin](https://github.com/lukewhrit/spacebin) ☆`167`
+- Pastebin with accounts, expiry, and client-side encryption [rhee876527/chiyogami](https://github.com/rhee876527/chiyogami) ☆`81`
+- Single-user snippet manager with a master password [MohamedElashri/snipo](https://github.com/MohamedElashri/snipo) ☆`77`
+- Pastebin with search, expiry, and client-side encryption [querwurzel/BinPastes](https://github.com/querwurzel/BinPastes) ☆`19`
+- Encrypts pastes and files in the browser [not-three/main](https://github.com/not-three/main) ☆`17`
 ## Polls
 
 
 <a id="polls--surveys"></a>
 **Surveys**
 
-- The Open Source Qualtrics Alternative [formbricks/formbricks](https://github.com/formbricks/formbricks) ☆`13,345`
-- Open-Source Form Builder [heyform/heyform](https://github.com/heyform/heyform) ☆`9,103`
-- Open platform to collect and prioritize feedback [getfider/fider](https://github.com/getfider/fider) ☆`4,671`
-- Beautiful Open-Source Form Builder [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) ☆`4,058`
-- LimeSurvey - A, survey platform [LimeSurvey/LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) ☆`3,812`
-- Survey builder for forms [didi/xiaoju-survey](https://github.com/didi/xiaoju-survey) ☆`3,809`
-- The ultimate tool to interact with your audience [ClaperCo/Claper](https://github.com/ClaperCo/Claper) ☆`840`
-- Listen to your users during product development with ClearFlask [clearflask/clearflask](https://github.com/clearflask/clearflask) ☆`455`
-- A web application for scheduling meetings and general polling. [fsinfuhh/Bitpoll](https://github.com/fsinfuhh/Bitpoll) ☆`321`
+- Runs in-app, website, link, and email surveys [formbricks/formbricks](https://github.com/formbricks/formbricks) ☆`13,345`
+- Builds conversational forms, surveys, quizzes, and polls [heyform/heyform](https://github.com/heyform/heyform) ☆`9,103`
+- Collects feature requests and suggestions [getfider/fider](https://github.com/getfider/fider) ☆`4,671`
+- Form builder with logic, analytics, and embeds [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) ☆`4,058`
+- Surveys with skip logic, templates, and many languages [LimeSurvey/LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) ☆`3,812`
+- Questionnaires, exams, polls, and quizzes with analysis [didi/xiaoju-survey](https://github.com/didi/xiaoju-survey) ☆`3,809`
+- Polls, quizzes, Q&A, and captions on a slide deck [ClaperCo/Claper](https://github.com/ClaperCo/Claper) ☆`840`
+- Collects product feedback from users [clearflask/clearflask](https://github.com/clearflask/clearflask) ☆`455`
+- Polls on dates, times, and general questions [fsinfuhh/Bitpoll](https://github.com/fsinfuhh/Bitpoll) ☆`321`
 ## Radio
 
-- Logbook for amateur radio contacts [wavelog/wavelog](https://github.com/wavelog/wavelog) ☆`607`
-- Web-based amateur radio logging application built with PHP and MySQL [magicbug/Cloudlog](https://github.com/magicbug/Cloudlog) ☆`577`
+- Cloudlog fork that logs amateur radio contacts [wavelog/wavelog](https://github.com/wavelog/wavelog) ☆`607`
+- Logs amateur radio contacts from a browser [magicbug/Cloudlog](https://github.com/magicbug/Cloudlog) ☆`577`
 ## Recipes
 
-- Recipe manager and meal planner [mealie-recipes/mealie](https://github.com/mealie-recipes/mealie) ☆`14,109`
-- Recipe Management CLI + embedded web-server in one binary [cooklang/cookcli](https://github.com/cooklang/cookcli) ☆`1,465`
-- Catalog of bottles, recipes, and ingredients at home [karlomikus/bar-assistant](https://github.com/karlomikus/bar-assistant) ☆`1,123`
+- Recipe manager, meal planner, and shopping list [mealie-recipes/mealie](https://github.com/mealie-recipes/mealie) ☆`14,109`
+- Command-line Cooklang tools with a built-in recipe site [cooklang/cookcli](https://github.com/cooklang/cookcli) ☆`1,465`
+- Cocktail recipes, bottles, and ingredients at home [karlomikus/bar-assistant](https://github.com/karlomikus/bar-assistant) ☆`1,123`
 - Shared recipes, meal plans, and shopping lists [julianpoy/RecipeSage](https://github.com/julianpoy/RecipeSage) ☆`1,028`
-- Recipe manager for a household [reaper47/recipya](https://github.com/reaper47/recipya) ☆`415`
-- Recipes and a meal plan [MadeInPierre/cuicuit](https://github.com/MadeInPierre/cuicuit) ☆`180`
-- A deceptively simple recipe manager. [jt196/vanilla-cookbook](https://github.com/jt196/vanilla-cookbook) ☆`158`
-- Fully-featured recipe manager web application built using Python [alexbates/Tamari](https://github.com/alexbates/Tamari) ☆`150`
-- Recipe manager frontend [managemeals/manage-meals-web](https://github.com/managemeals/manage-meals-web) ☆`64`
+- Household recipe manager; the Go repository will be archived [reaper47/recipya](https://github.com/reaper47/recipya) ☆`415`
+- Early app that imports recipes and builds a shopping list [MadeInPierre/cuicuit](https://github.com/MadeInPierre/cuicuit) ☆`180`
+- Parses recipe text, scales it, and converts units [jt196/vanilla-cookbook](https://github.com/jt196/vanilla-cookbook) ☆`158`
+- Recipes, meal plans, lists, and a built-in catalog [alexbates/Tamari](https://github.com/alexbates/Tamari) ☆`150`
+- Web frontend for the ManageMeals recipe API [managemeals/manage-meals-web](https://github.com/managemeals/manage-meals-web) ☆`64`
 - Suggests a recipe from ingredients you have [kassner/whattocook](https://github.com/kassner/whattocook) ☆`75`
-- Web application that manage food recipes with simplicity [mikebgrep/fork.recipes](https://github.com/mikebgrep/fork.recipes) ☆`69`
+- Recipe site for ForkApi, with plans and shopping lists [mikebgrep/fork.recipes](https://github.com/mikebgrep/fork.recipes) ☆`69`
 ## Remote Access
 
 - Remote desktop you can host yourself [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) ☆`133,908`
 - Exposes a local service through a relay [fatedier/frp](https://github.com/fatedier/frp) ☆`111,090`
 - Implementation of the Tailscale control server [juanfont/headscale](https://github.com/juanfont/headscale) ☆`46,610`
-- Self-hosted game stream host for Moonlight. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,525`
+- Hosts a game stream for Moonlight clients [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,525`
 - WireGuard network with identity-based access [netbirdio/netbird](https://github.com/netbirdio/netbird) ☆`31,600`
-- Set up a personal VPN in the cloud [trailofbits/algo](https://github.com/trailofbits/algo) ☆`30,500`
+- Ansible scripts for a personal WireGuard and IPsec VPN [trailofbits/algo](https://github.com/trailofbits/algo) ☆`30,500`
 - Installer for an IPsec VPN server [hwdsl2/setup-ipsec-vpn](https://github.com/hwdsl2/setup-ipsec-vpn) ☆`29,215`
-- The easiest way to run WireGuard VPN + Web-based Admin UI. [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) ☆`27,703`
-- WireGuard access to apps on your network [fosrl/pangolin](https://github.com/fosrl/pangolin) ☆`24,155`
+- WireGuard VPN with a web UI to manage clients [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) ☆`27,703`
+- Role-based access to private apps over WireGuard [fosrl/pangolin](https://github.com/fosrl/pangolin) ☆`24,155`
 - A self hosted virtual browser that runs in docker and uses WebRTC. [m1k1o/neko](https://github.com/m1k1o/neko) ☆`22,780`
 - Access gateway for SSH, Kubernetes, and apps [gravitational/teleport](https://github.com/gravitational/teleport) ☆`21,173`
 - Self-hosted, plugin-based server management. [Termix-SSH/Termix](https://github.com/Termix-SSH/Termix) ☆`16,209`
@@ -2057,7 +2057,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Resumes, cover letters, and job applications [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ☆`46,451`
 1. Next.js CMS that installs inside your app [payloadcms/payload](https://github.com/payloadcms/payload) ☆`46,171`
 1. Routes each payment to one of many processors [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ☆`45,979`
-1. Self-hosted game stream host for Moonlight. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,525`
+1. Hosts a game stream for Moonlight clients [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,525`
 1. API gateway for HTTP, LLM, and MCP traffic [Kong/kong](https://github.com/Kong/kong) ☆`44,462`
 1. Keeps files, apps, and games in the browser [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,330`
 1. Schedules social posts and shows analytics [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,284`
@@ -2095,7 +2095,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 ---
 
-## 🌱 11 rising
+## 🌱 10 rising
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
@@ -2109,7 +2109,6 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. The simplest way to test your APIs and webhooks [jesusnoseq/request-inbox](https://github.com/jesusnoseq/request-inbox) ☆`6`
 1. Open-source, local-first data catalog that runs from static files [datannur/datannur](https://github.com/datannur/datannur) ☆`4`
 1. Amgix (a-MAG-ix) is a modular distributed hybrid search system [amgix/amgix-server](https://github.com/amgix/amgix-server) ☆`12`
-1. Reads UART, I2C, and 1-Wire sensors in the browser [WeSpeakEnglish/polluSensWeb](https://github.com/WeSpeakEnglish/polluSensWeb) ☆`14`
 
 
 
