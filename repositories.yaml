@@ -2319,12 +2319,13 @@ categories:
           - url: https://github.com/afaneca/myfin
             description: "Budget and a forecast of income and spending"
           - url: https://github.com/algirdasc/expensave
-            description: "Personal and family expense tracking and budgeting application"
+            description: "Tracks expenses and budgets for a person or a family"
           - url: https://github.com/beancount/fava
             description: "Web interface for Beancount double-entry books"
           - url: https://github.com/econumo/econumo
-            description: "Econumo - A personal and family budgeting app with multi-currency"
+            description: "Budgets for a person or a family, in several currencies"
           - url: https://github.com/eitchtee/WYGIWYH
+            description: "Tracks spending for the current month and sets savings aside"
           - url: https://github.com/ellite/wallos
             description: "Tracks the subscriptions you pay"
           - url: https://github.com/firefly-iii/firefly-iii
@@ -2334,16 +2335,21 @@ categories:
           - url: https://github.com/kantorge/yaffa
             description: "Personal finance, aimed at long-term planning"
           - url: https://github.com/kresusapp/kresus
+            description: "Tracks bank history, balances, and spending tags"
           - url: https://github.com/mayswind/ezbookkeeping
             description: "Personal finance log"
           - url: https://github.com/mybucks-online/app
+            description: "Browser crypto wallet from a passphrase and PIN"
           - url: https://github.com/nymanjens/facto
+            description: "Tracks family transactions and internal debts"
           - url: https://github.com/Receipt-Wrangler/receipt-wrangler
+            description: "Scans receipts and splits them in a group"
           - url: https://github.com/simonwep/ocular
             description: "Budget tracker"
           - url: https://github.com/spiral-project/ihatemoney
+            description: "Tracks shared spending and who owes whom"
           - url: https://github.com/teelur/budget-board
-            description: "App for tracking monthly spending and working towards financial"
+            description: "Tracks monthly spending, accounts, and savings goals"
           - url: https://github.com/TheAxelander/OpenBudgeteer
             description: "Budgeting by the bucket method"
           - url: https://github.com/we-promise/sure
@@ -2355,6 +2361,7 @@ categories:
           - url: https://github.com/ananthakumaran/paisa
             description: "Personal finance tracker with reports"
           - url: https://github.com/k3nd0x/piglet
+            description: "Manages the budget of a household"
           - url: https://github.com/Smile-QWQ/SubTracker
             description: "Subscription tracker with reminders"
       - name: Billing
@@ -2366,16 +2373,19 @@ categories:
           - url: https://github.com/getlago/lago
             description: "Usage-based billing and metering"
           - url: https://github.com/InvoicePlane/InvoicePlane
-            description: "Application for managing your invoices, clients"
+            description: "Invoices, quotes, clients, and payments"
           - url: https://github.com/InvoiceShelf/InvoiceShelf
             description: "Invoices and expenses for a small business"
           - url: https://github.com/juspay/hyperswitch
-            description: "Composable payments platform PCI compliant SaaS and Self-host"
+            description: "Routes each payment to one of many processors"
           - url: https://github.com/killbill/killbill
+            description: "Bills subscriptions and collects the payments"
           - url: https://github.com/l4rm4nd/VoucherVault
-            description: "Django web application to store and manage vouchers, coupons"
+            description: "Stores vouchers and coupons"
           - url: https://github.com/SolidInvoice/SolidInvoice
+            description: "Quotes, invoices, and recurring billing"
           - url: https://github.com/ledgersmb/LedgerSMB
+            description: "Double-entry accounting and ERP for a small business"
           - url: https://github.com/midday-ai/midday
             description: "Invoices, time tracking, and files"
           - url: https://github.com/vas3k/TaxHacker
@@ -2393,7 +2403,7 @@ categories:
           - url: https://github.com/depayfi/widgets
             description: "Crypto payment widgets for a website"
           - url: https://github.com/Drakkar-Software/OctoBot
-            description: "Free crypto trading bot to automate AI, Grid, DCA"
+            description: "Trades crypto on grid, DCA, and other strategies"
           - url: https://github.com/vsys-host/shkeeper.io
             description: "Cryptocurrency payment processor"
           - url: https://github.com/SatSale/SatSale
@@ -2401,26 +2411,27 @@ categories:
   - name: Network
     repos:
       - url: https://github.com/lancachenet/monolithic
-        description: "Monolithic lancache service capable of caching all CDNs"
+        description: "Caches game downloads on the LAN"
       - url: https://github.com/alexjustesen/speedtest-tracker
-        description: "Speedtest Tracker is a application that monitors"
+        description: "Schedules speed tests and alerts when the line slows"
       - url: https://github.com/deepspace2/plugnpin
         description: "Adds Docker containers to Pi-hole and a reverse proxy"
       - url: https://github.com/Gibus21250/Wakupator
         description: "Automatically starts machines based on incoming traffic"
       - url: https://github.com/gnmyt/myspeed
-        description: "Speed test analysis software that shows your internet speed for up"
+        description: "Records speed tests on a schedule and charts them"
       - url: https://github.com/jason5ng32/MyIP
         description: "Shows your IP address and network details"
       - url: https://github.com/librespeed/speedtest
-        description: "Speed Test for HTML5 and more"
+        description: "Measures download, upload, ping, and jitter in the browser"
       - url: https://github.com/netalertx/NetAlertX
-        description: "Centralized network visibility and continuous asset discovery"
+        description: "Discovers network devices and alerts on changes"
       - url: https://github.com/openspeedtest/Speed-Test
         description: "HTML5 speed test you host yourself"
       - url: https://github.com/re-Director/re-director
+        description: "Redirects domains and shortens URLs"
       - url: https://github.com/seriousm4x/UpSnap
-        description: "Wake on lan web app written with SvelteKit, Go and PocketBase"
+        description: "Wakes and shuts down LAN machines from a web page"
       - url: https://github.com/aceberg/WatchYourLAN
         description: "Scans the LAN and lists devices"
       - url: https://github.com/xoriin/NetMap
