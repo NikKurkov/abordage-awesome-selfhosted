@@ -1735,22 +1735,22 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Installer for an IPsec VPN server [hwdsl2/setup-ipsec-vpn](https://github.com/hwdsl2/setup-ipsec-vpn) ☆`29,215`
 - WireGuard VPN with a web UI to manage clients [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) ☆`27,703`
 - Role-based access to private apps over WireGuard [fosrl/pangolin](https://github.com/fosrl/pangolin) ☆`24,155`
-- A self hosted virtual browser that runs in docker and uses WebRTC. [m1k1o/neko](https://github.com/m1k1o/neko) ☆`22,780`
+- Streams a shared browser or desktop over WebRTC [m1k1o/neko](https://github.com/m1k1o/neko) ☆`22,780`
 - Access gateway for SSH, Kubernetes, and apps [gravitational/teleport](https://github.com/gravitational/teleport) ☆`21,173`
-- Self-hosted, plugin-based server management. [Termix-SSH/Termix](https://github.com/Termix-SSH/Termix) ☆`16,209`
+- Manages hosts, with SSH, files, and plugins [Termix-SSH/Termix](https://github.com/Termix-SSH/Termix) ☆`16,209`
 - Low-latency screen sharing over WebRTC [screego/server](https://github.com/screego/server) ☆`10,768`
-- Blazing-fast remote access [firezone/firezone](https://github.com/firezone/firezone) ☆`9,219`
+- Identity-based WireGuard access to private resources [firezone/firezone](https://github.com/firezone/firezone) ☆`9,219`
 - Bastion for SSH, HTTPS, databases, and remote desktops [warp-tech/warpgate](https://github.com/warp-tech/warpgate) ☆`8,442`
-- Complete web-based remote monitoring and management web site [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral) ☆`7,844`
-- Terminal in the browser over SSH [butlerx/wetty](https://github.com/butlerx/wetty) ☆`5,491`
+- Remote desktop, terminal, and files through an installed agent [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral) ☆`7,844`
+- Browser terminal over HTTP, with an SSH option [butlerx/wetty](https://github.com/butlerx/wetty) ☆`5,491`
 - Zero-trust network for your services [openziti/ziti](https://github.com/openziti/ziti) ☆`4,528`
 - Server side of the Guacamole remote desktop gateway [apache/guacamole-server](https://github.com/apache/guacamole-server) ☆`4,075`
-- Web SSH & Telnet (WebSSH & WebTelnet client) [nirui/sshwifty](https://github.com/nirui/sshwifty) ☆`3,132`
+- SSH and Telnet client in the browser [nirui/sshwifty](https://github.com/nirui/sshwifty) ☆`3,132`
 - SSH access to machines behind NAT [shellhub-io/shellhub](https://github.com/shellhub-io/shellhub) ☆`2,264`
 - Screen sharing for remote pair programming [gethopp/hopp](https://github.com/gethopp/hopp) ☆`755`
-- SSH session manager [Priyanshu-1622/skiff](https://github.com/Priyanshu-1622/skiff) ☆`174`
+- SSH manager that keeps commands, output, and file diffs [Priyanshu-1622/skiff](https://github.com/Priyanshu-1622/skiff) ☆`174`
 - Panel for WireGuard and AmneziaWG [Azumi67/WG_Panel](https://github.com/Azumi67/WG_Panel) ☆`105`
-- SSH server and gateway for standard SSH clients: OIDC Device [engity-com/bifroest](https://github.com/engity-com/bifroest) ☆`91`
+- SSH gateway for standard clients, with OIDC and recording [engity-com/bifroest](https://github.com/engity-com/bifroest) ☆`91`
 - SSH bastion that records sessions [hectorm/cardea](https://github.com/hectorm/cardea) ☆`39`
 ## Search
 
@@ -1758,40 +1758,40 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="search--engines"></a>
 **Engines**
 
-- Lightning-fast search engine API bringing AI-powered hybrid [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) ☆`60,159`
+- Search engine for full-text, semantic, and hybrid queries [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) ☆`60,159`
 - Vector database for search [qdrant/qdrant](https://github.com/qdrant/qdrant) ☆`35,923`
 - Search engine for text and vectors [typesense/typesense](https://github.com/typesense/typesense) ☆`27,209`
-- Open source distributed and RESTful search engine. [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) ☆`14,124`
+- Search and observability suite for unstructured data [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) ☆`14,124`
 - Search database for text and vectors [manticoresoftware/manticoresearch](https://github.com/manticoresoftware/manticoresearch) ☆`12,116`
-- Your own search engine [asciimoo/nogon](https://github.com/asciimoo/nogon) ☆`6,436`
-- Apache Solr open-source search software [apache/solr](https://github.com/apache/solr) ☆`1,714`
-- Enterprise search you install on your server [codelibs/fess](https://github.com/codelibs/fess) ☆`1,160`
+- Search engine for pages you visit and files you keep [asciimoo/nogon](https://github.com/asciimoo/nogon) ☆`6,436`
+- Peer-to-peer web search engine [yacy/yacy_search_server](https://github.com/yacy/yacy_search_server) ☆`4,121`
+- Full-text, vector, and geospatial search on Lucene [apache/solr](https://github.com/apache/solr) ☆`1,714`
+- Crawls sites, files, and databases, then searches them [codelibs/fess](https://github.com/codelibs/fess) ☆`1,160`
 
 <a id="search--metasearch"></a>
 **Metasearch**
 
 - Metasearch that aggregates other search engines [searxng/searxng](https://github.com/searxng/searxng) ☆`40,296`
-- Peer-to-peer web search engine [yacy/yacy_search_server](https://github.com/yacy/yacy_search_server) ☆`4,121`
-- Usenet meta search [theotherp/nzbhydra2](https://github.com/theotherp/nzbhydra2) ☆`1,763`
+- Metasearch for Usenet indexers and torrent trackers [theotherp/nzbhydra2](https://github.com/theotherp/nzbhydra2) ☆`1,763`
 - Metasearch engine that respects privacy [neon-mmd/websurfx](https://github.com/neon-mmd/websurfx) ☆`1,237`
 ## Security
 
-- Weighs the soul of incoming HTTP requests to stop AI crawlers [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) ☆`24,692`
+- Challenges HTTP clients to stop scraper bots [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) ☆`24,692`
 - Web application firewall for sites you host [chaitin/SafeLine](https://github.com/chaitin/SafeLine) ☆`23,559`
 - Daemon to ban hosts that cause multiple authentication errors [fail2ban/fail2ban](https://github.com/fail2ban/fail2ban) ☆`19,205`
 - Detects threats and responds on your hosts [wazuh/wazuh](https://github.com/wazuh/wazuh) ☆`18,129`
 - Detects attacks and shares blocklists [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) ☆`15,977`
-- Open-source and cloud-native Web Application Firewall (WAF) [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb) ☆`11,371`
+- Web application firewall and reverse proxy on NGINX [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb) ☆`11,371`
 - Web application firewall engine [owasp-modsecurity/ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) ☆`9,911`
-- Certificate authority for automated TLS [smallstep/certificates](https://github.com/smallstep/certificates) ☆`9,142`
+- Issues TLS and SSH certificates, and serves ACME [smallstep/certificates](https://github.com/smallstep/certificates) ☆`9,142`
 - Antivirus engine for trojans, viruses, and other malware [Cisco-Talos/clamav](https://github.com/Cisco-Talos/clamav) ☆`7,821`
-- Network Intrusion Detection System, Intrusion Prevention System [OISF/suricata](https://github.com/OISF/suricata) ☆`7,001`
-- Modular and decentralised honeypot [thinkst/opencanary](https://github.com/thinkst/opencanary) ☆`3,164`
-- Honeypot that imitates services and talks to attackers [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) ☆`2,287`
-- Industry-leading free, AI and semantic technology Web Application [Safe3/uusec-waf](https://github.com/Safe3/uusec-waf) ☆`1,724`
-- It replaces other captcha methods with a and spam protection solution [mosparo/mosparo](https://github.com/mosparo/mosparo) ☆`319`
-- SIEM and web application firewall [fabriziosalmi/wildbox](https://github.com/fabriziosalmi/wildbox) ☆`133`
-- Honeypot platform [andreicscs/HoneyWire](https://github.com/andreicscs/HoneyWire) ☆`121`
+- Detects intrusions, blocks them, and monitors traffic [OISF/suricata](https://github.com/OISF/suricata) ☆`7,001`
+- Multi-protocol honeypot that alerts when someone connects [thinkst/opencanary](https://github.com/thinkst/opencanary) ☆`3,164`
+- Deploys decoy services and records attacker actions [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) ☆`2,287`
+- Web application firewall with semantic and runtime checks [Safe3/uusec-waf](https://github.com/Safe3/uusec-waf) ☆`1,724`
+- Checks form fields against rules and blocks spam [mosparo/mosparo](https://github.com/mosparo/mosparo) ☆`319`
+- Threat feeds, AWS posture checks, and vulnerability tracking [fabriziosalmi/wildbox](https://github.com/fabriziosalmi/wildbox) ☆`133`
+- Tripwires and decoys that alert on contact [andreicscs/HoneyWire](https://github.com/andreicscs/HoneyWire) ☆`121`
 ## Tasks
 
 
@@ -1800,8 +1800,8 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - To-do list, time tracker and daily planner [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) ☆`24,441`
 - Habit tracker styled as a role-playing game [HabitRPG/habitica](https://github.com/HabitRPG/habitica) ☆`14,355`
-- The task manager you actually own. [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) ☆`6,297`
-- Your web application for managing personal data. [Volmarg/personal-management-system](https://github.com/Volmarg/personal-management-system) ☆`4,204`
+- Task manager you install yourself [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) ☆`6,297`
+- Backend for notes, contacts, passwords, and records [Volmarg/personal-management-system](https://github.com/Volmarg/personal-management-system) ☆`4,204`
 - Organizes tasks, notes, and projects [chrisvel/tududi](https://github.com/chrisvel/tududi) ☆`3,607`
 - Chores and recurring tasks for a household [donetick/donetick](https://github.com/donetick/donetick) ☆`2,816`
 - A self-hosted, Markdown file based task management board [BaldissaraMatheus/Tasks.md](https://github.com/BaldissaraMatheus/Tasks.md) ☆`2,228`
@@ -2027,7 +2027,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. DNS sinkhole that blocks ads for the whole network [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ☆`62,602`
 1. CRM you build and version with your stack [twentyhq/twenty](https://github.com/twentyhq/twenty) ☆`61,998`
 1. Streams your media library to players and apps [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) ☆`60,258`
-1. Lightning-fast search engine API bringing AI-powered hybrid [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) ☆`60,159`
+1. Search engine for full-text, semantic, and hybrid queries [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) ☆`60,159`
 1. Git hosting on your own server [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,533`
 1. Backend for auth, databases, and storage [appwrite/appwrite](https://github.com/appwrite/appwrite) ☆`58,937`
 1. Notes app that syncs across your devices [laurent22/joplin](https://github.com/laurent22/joplin) ☆`57,518`
